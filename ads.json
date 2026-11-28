@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-28T00:14:22Z",
+ "generated_at": "2026-11-28T13:34:29Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 320,
    "site_listing": 309,
-   "site_extra": 11,
+   "site_extra": 2,
    "not_live": 8,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 817
+   "count": 814
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -7466,6 +7466,215 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-26"
+  },
+  {
+   "id": "ejm:13074",
+   "source": "ejm",
+   "institution": "University College Dublin",
+   "title": "Lecturer/Assistant Professor (above the bar) in Environmental Economics and Poli",
+   "location": "Belfield, IE",
+   "continent": "Europe",
+   "fields": [
+    "Other"
+   ],
+   "position_types": [
+    "Lecturer"
+   ],
+   "section": null,
+   "deadline": "2027-01-04",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13074",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:13077",
+   "source": "ejm",
+   "institution": "University of Oxford",
+   "title": "Sir John Hicks Professorship of Economics",
+   "location": "Oxford, GB",
+   "continent": "Europe",
+   "fields": [
+    "Any field"
+   ],
+   "position_types": [
+    "Full Professor"
+   ],
+   "section": null,
+   "deadline": "2027-01-11",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13077",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:13078",
+   "source": "ejm",
+   "institution": "University of Luxembourg",
+   "title": "Associate or Full Professor in Finance",
+   "location": "Luxembourg, LU",
+   "continent": "Europe",
+   "fields": [
+    "Finance"
+   ],
+   "position_types": [
+    "Associate Professor",
+    "Full Professor"
+   ],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13078",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:13079",
+   "source": "ejm",
+   "institution": "Université Libre de Bruxelles",
+   "title": "Full-Time Academic Position in Machine Learning, Data Analytics & AI",
+   "location": "Brussels, BE",
+   "continent": "Europe",
+   "fields": [
+    "Econometrics",
+    "Computational Economics",
+    "Operations Research",
+    "Statistics"
+   ],
+   "position_types": [
+    "Assistant Professor",
+    "Associate Professor",
+    "Full Professor"
+   ],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13079",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:13080",
+   "source": "ejm",
+   "institution": "CY Cergy Paris Université",
+   "title": "Postdoctoral Researcher – Industrial Organization (ANR Thin Markets)",
+   "location": "Cergy-Pontoise, FR",
+   "continent": "Europe",
+   "fields": [
+    "Industrial Organization"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2026-12-07",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13080",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:13081",
+   "source": "ejm",
+   "institution": "University of Luxembourg",
+   "title": "Assistant Professor in Finance",
+   "location": "Luxembourg, LU",
+   "continent": "Europe",
+   "fields": [
+    "Finance"
+   ],
+   "position_types": [
+    "Assistant Professor"
+   ],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13081",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:13082",
+   "source": "ejm",
+   "institution": "University of British Columbia - Okanagan Campus",
+   "title": "Economics - Lecturer",
+   "location": "Kelowna, CA",
+   "continent": "North America",
+   "fields": [
+    "Any field"
+   ],
+   "position_types": [
+    "Lecturer"
+   ],
+   "section": null,
+   "deadline": "2027-01-31",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13082",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:13083",
+   "source": "ejm",
+   "institution": "Bank of Canada",
+   "title": "PhD Researcher (2026-2027 PhD Job Market)",
+   "location": "Ottawa, CA",
+   "continent": "North America",
+   "fields": [
+    "Finance",
+    "International Finance/Macro",
+    "Macroeconomics; Monetary",
+    "Other"
+   ],
+   "position_types": [
+    "Other nonacademic"
+   ],
+   "section": null,
+   "deadline": "2027-04-30",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13083",
+   "link_status": "ok",
+   "predoc": true,
+   "senior": false,
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:13084",
+   "source": "ejm",
+   "institution": "Banco de la República",
+   "title": "Economist / Researcher",
+   "location": "Bogota, CO",
+   "continent": "Latin America",
+   "fields": [
+    "International Finance/Macro",
+    "Macroeconomics; Monetary",
+    "Public Economics"
+   ],
+   "position_types": [
+    "Other nonacademic"
+   ],
+   "section": null,
+   "deadline": "2027-07-21",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13084",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-27"
   },
   {
    "id": "joe:111477855",
@@ -18498,83 +18707,6 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "joe:111477986",
-   "source": "joe",
-   "institution": "Tecnologico de Monterrey",
-   "title": "Research Professor in Economics",
-   "location": "Mexico City, Mexico",
-   "continent": "Latin America",
-   "fields": [
-    "D9 Micro-Based Behavioral Economics",
-    "E7 Macro-Based Behavioral Economics",
-    "G0 General",
-    "G4 Behavioral Finance"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2027-01-31",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477986",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-09-30"
-  },
-  {
-   "id": "joe:111477995",
-   "source": "joe",
-   "institution": "Tecnologico de Monterrey",
-   "title": "Research Professor in Economics",
-   "location": "Monterrey, Mexico",
-   "continent": "Latin America",
-   "fields": [
-    "A1 General Economics",
-    "D0 General",
-    "E6 Macroeconomic Policy, Macroeconomic Aspects of Public Finance, and General Outlook",
-    "E7 Macro-Based Behavioral Economics",
-    "F1 Trade",
-    "F3 International Finance",
-    "F4 Macroeconomic Aspects of International Trade and Finance",
-    "G0 General",
-    "H0 General",
-    "I1 Health",
-    "P0 General",
-    "R0 General",
-    "R1 General Regional Economics"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2027-01-31",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477995",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-09-30"
-  },
-  {
-   "id": "joe:111478166",
-   "source": "joe",
-   "institution": "Tecnologico de Monterrey",
-   "title": "Research Professor in Economics",
-   "location": "Monterrey, Mexico",
-   "continent": "Latin America",
-   "fields": [
-    "C0 General",
-    "C1 Econometric and Statistical Methods and Methodology:  General",
-    "D0 General"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2027-01-31",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478166",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-10-13"
-  },
-  {
    "id": "joe:111477659",
    "source": "joe",
    "institution": "Tecnologico de Monterrey",
@@ -25069,42 +25201,6 @@
    "first_seen": "2026-11-28"
   },
   {
-   "id": "ejm:13084",
-   "source": "ejm",
-   "institution": "Banco de la República",
-   "title": "Economist / Researcher",
-   "location": "Bogota, CO",
-   "continent": "Latin America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-07-21",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13084",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:13083",
-   "source": "ejm",
-   "institution": "Bank of Canada",
-   "title": "PhD Researcher (2026-2027 PhD Job Market)",
-   "location": "Ottawa, CA",
-   "continent": "North America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-04-30",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13083",
-   "link_status": "ok",
-   "predoc": true,
-   "senior": false,
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "ejm:13088",
    "source": "ejm",
    "institution": "Department of Economics, Ca' Foscari University Venice",
@@ -25121,132 +25217,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-28"
-  },
-  {
-   "id": "ejm:13082",
-   "source": "ejm",
-   "institution": "Economics, Philosophy and Political Science, University of British Columbia - Okanagan Campus",
-   "title": "Lecturer, Economics",
-   "location": "Kelowna, CA",
-   "continent": "North America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-31",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13082",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:13077",
-   "source": "ejm",
-   "institution": "Economics, University of Oxford",
-   "title": "Full Professor, Economics",
-   "location": "Oxford, GB",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-11",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13077",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:13074",
-   "source": "ejm",
-   "institution": "School of Economics, University College Dublin",
-   "title": "Lecturer, Economics",
-   "location": "Belfield, IE",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-04",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13074",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:13078",
-   "source": "ejm",
-   "institution": "Faculty of Law, Economics and Finance, University of Luxembourg",
-   "title": "Associate Professor/Full Professor, Finance",
-   "location": "Luxembourg, LU",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13078",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:13079",
-   "source": "ejm",
-   "institution": "Solvay Brussels School Economics and Management, Université Libre de Bruxelles",
-   "title": "Assistant Professor/Associate Professor/Full Professor, Computational Economics/Econometrics/Operations Research/Statistics",
-   "location": "Brussels, BE",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13079",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:13081",
-   "source": "ejm",
-   "institution": "Faculty of Law, Economics and Finance, University of Luxembourg",
-   "title": "Assistant Professor, Finance",
-   "location": "Luxembourg, LU",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13081",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:13080",
-   "source": "ejm",
-   "institution": "THEMA (Theorie Economique, Modelisation et Applications), CY Cergy Paris Université",
-   "title": "Postdoctoral Scholar, Industrial Organization",
-   "location": "Cergy-Pontoise, FR",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-07",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13080",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-27"
   }
  ]
 }
