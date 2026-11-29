@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-29T03:15:17Z",
+ "generated_at": "2026-11-29T13:45:16Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 320,
-   "site_listing": 309,
+   "count": 322,
+   "site_listing": 310,
    "site_extra": 2,
-   "not_live": 8,
+   "not_live": 9,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 814
+   "count": 813
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -1812,30 +1812,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-09-28"
-  },
-  {
-   "id": "ejm:12720",
-   "source": "ejm",
-   "institution": "University of Warwick",
-   "title": "Assistant / Associate / Full Professor",
-   "location": "Coventry, GB",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-29",
-   "posted": "2026-10-01",
-   "url": "https://econjobmarket.org/positions/12720",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
   },
   {
    "id": "ejm:12722",
@@ -7675,6 +7651,86 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:13085",
+   "source": "ejm",
+   "institution": "Bocconi University",
+   "title": "Post-Doc Researcher in Environmental & Behavioral Economics - Università Bocconi",
+   "location": "Milano, IT",
+   "continent": "Europe",
+   "fields": [
+    "Environmental; Energy; Ag. Econ",
+    "Finance",
+    "Behavioral Economics",
+    "Applied microeconomics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2026-12-30",
+   "posted": "2026-11-28",
+   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13085",
+   "link_status": "not_live",
+   "source_url": "https://econjobmarket.org/positions/13085",
+   "text": "Bocconi University invites applications for a postdoctoral research position within an ERC-funded project at the intersection of environmental and behavioral economics. The successful candidate will work directly with the Principal Investigator and join a team conducting large-scale empirical research on markets and the environment.\n\nBocconi University invites applications for a postdoctoral research position in environmental and behavioral economics within an ERC-funded research team.\n\nThe project investigates how markets can help address environmental challenges when participants face information frictions and behavioral biases. It combines large-scale field experiments, administrative data, and original surveys to design and evaluate interventions and assess their welfare implications. Research topics include carbon offsets, air pollution, and the role of artificial intelligence in helping market participants evaluate complex environmental claims.\n\nThe successful candidate will work directly with the Principal Investigator and serve as Task Leader for research on air pollution and heat exposure. This work examines how people respond to environmental health risks, how well they understand these risks, and how public policies can be designed to protect them.\n\nKey responsibilities include:\n\n• Analyzing large administrative datasets on responses to air pollution and heat.\n\n• Designing and conducting surveys and survey experiments on perceptions of environmental health risks.\n\n• Assessing the welfare effects of policies and compensation schemes that account for environmental risks.\n\n• Coauthoring research papers and presenting findings at international conferences and seminars.\n\n• Coordinating and supervising research assistants.\n\nThe position offers opportunities to coauthor publications arising from the project and sufficient time to pursue independent research. There are no teaching obligations.\n\nThis is the second of two postdoctoral positions in the ERC project M4E. A separate call for a position focused on the project’s field experiments is open at https://jobmarket.unibocconi.eu/?id=1029. Candidates may apply to both positions and must submit a separate application for each.\n\nQuestions about the position can be sent to Prof. Matthias Rodemeier at matthias.rodemeier@unibocconi.it.",
+   "links": [
+    "https://jobmarket.unibocconi.eu/?id=1029"
+   ],
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "ejm:13086",
+   "source": "ejm",
+   "institution": "University of Cologne",
+   "title": "Postdoc Applied Economics",
+   "location": "Cologne, DE",
+   "continent": "Europe",
+   "fields": [
+    "Development; Growth",
+    "Industrial Organization",
+    "International Trade",
+    "Labor; Demographic Economics",
+    "Applied microeconomics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2026-12-10",
+   "posted": "2026-11-28",
+   "url": "https://econjobmarket.org/positions/13086",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "ejm:13088",
+   "source": "ejm",
+   "institution": "Ca' Foscari University Venice",
+   "title": "Postdoctoral Scholar in Talent Economics",
+   "location": "Venice, IT",
+   "continent": "Europe",
+   "fields": [
+    "Development; Growth",
+    "Labor; Demographic Economics",
+    "Applied microeconomics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2026-12-23",
+   "posted": "2026-11-28",
+   "url": "https://econjobmarket.org/positions/13088",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-28"
   },
   {
    "id": "joe:111477855",
@@ -13887,26 +13943,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-30"
-  },
-  {
-   "id": "joe:111478459",
-   "source": "joe",
-   "institution": "London School of Economics",
-   "title": "Assistant Professor in Management",
-   "location": "London, United Kingdom",
-   "continent": "Europe",
-   "fields": [
-    "00 00 - Default: Any Field"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-11-27",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478459",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-11-02"
   },
   {
    "id": "joe:111478416",
@@ -25183,40 +25219,40 @@
    "first_seen": "2026-09-30"
   },
   {
-   "id": "ejm:13086",
-   "source": "ejm",
-   "institution": "Department of Economics, University of Cologne",
-   "title": "Postdoctoral Scholar, Applied microeconomics/Development; Growth/Industrial Organization/International Trade/Labor; Demographic Economics",
-   "location": "Cologne, DE",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-10",
-   "posted": "2026-11-28",
-   "url": "https://econjobmarket.org/positions/13086",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "ejm:13088",
+   "id": "ejm:13092",
    "source": "ejm",
    "institution": "Department of Economics, Ca' Foscari University Venice",
-   "title": "Postdoctoral Scholar, Applied microeconomics/Development; Growth/Labor; Demographic Economics",
+   "title": "Assistant Professor, Economics",
    "location": "Venice, IT",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2026-12-23",
-   "posted": "2026-11-28",
-   "url": "https://econjobmarket.org/positions/13088",
+   "deadline": "2026-12-31",
+   "posted": "2026-11-29",
+   "url": "https://econjobmarket.org/positions/13092",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "ejm:12720",
+   "source": "ejm",
+   "institution": "Warwick Business School, University of Warwick",
+   "title": "Assistant Professor/Associate Professor/Full Professor, Finance",
+   "location": "Coventry, GB",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-29",
+   "posted": "2026-10-01",
+   "url": "https://econjobmarket.org/positions/12720",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-30"
   }
  ]
 }
