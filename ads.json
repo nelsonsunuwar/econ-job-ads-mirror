@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:00:14Z",
+ "generated_at": "2026-12-04T19:25:57Z",
  "sources": {
   "ejm": {
    "status": "ok",
@@ -11,7 +11,7 @@
   },
   "joe": {
    "status": "ok",
-   "count": 831
+   "count": 834
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -6771,6 +6771,29 @@
    "first_seen": "2026-11-19"
   },
   {
+   "id": "joe:111478668",
+   "source": "joe",
+   "institution": "Banco de la República (Colombian Central Bank)",
+   "title": "Economist / Researcher",
+   "location": "Bogotá, Colombia",
+   "continent": "Latin America",
+   "fields": [
+    "E Macroeconomics and Monetary Economics",
+    "F3 International Finance",
+    "F4 Macroeconomic Aspects of International Trade and Finance",
+    "H Public Economics"
+   ],
+   "position_types": [],
+   "section": "Full-Time Nonacademic",
+   "deadline": "2027-06-02",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478668",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "joe:111478571",
    "source": "joe",
    "institution": "Banco de México",
@@ -12991,6 +13014,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-11-11"
+  },
+  {
+   "id": "joe:111478701",
+   "source": "joe",
+   "institution": "Meta Platforms, Inc",
+   "title": "Research Scientist",
+   "location": "Menlo Park, United States; Seattle, United States; New York, United States",
+   "continent": "North America",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "Full-Time Nonacademic",
+   "deadline": "2027-03-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478701",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "joe:111477934",
@@ -21185,6 +21228,27 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-09-08"
+  },
+  {
+   "id": "joe:111478667",
+   "source": "joe",
+   "institution": "University of Los Andes",
+   "title": "Assistant or Associate Professor",
+   "location": "Bogotá. D.C., Colombia",
+   "continent": "Latin America",
+   "fields": [
+    "M1 Business Administration",
+    "Z0 General"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-09",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478667",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "joe:111477678",
