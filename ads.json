@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-05T03:48:30Z",
+ "generated_at": "2026-12-05T13:43:41Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 264,
    "site_listing": 252,
-   "site_extra": 0,
+   "site_extra": 4,
    "not_live": 7,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 834
+   "count": 833
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -28,33 +28,6 @@
   "UNITED STATES MINOR OUTLYING ISLANDS"
  ],
  "ads": [
-  {
-   "id": "ejm:12225",
-   "source": "ejm",
-   "institution": "Indian Institute of Science Education and Research Bhopal",
-   "title": "Assistant Professor / Associate Professor / Professor /",
-   "location": "Bhopal, IN",
-   "continent": "Asia",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor",
-    "Visiting Assistant Professor",
-    "Visiting Associate Professor",
-    "Visiting Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-05",
-   "posted": "2025-12-06",
-   "url": "https://econjobmarket.org/positions/12225",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-08-30"
-  },
   {
    "id": "ejm:12271",
    "source": "ejm",
@@ -1243,36 +1216,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-09-19"
-  },
-  {
-   "id": "ejm:12685",
-   "source": "ejm",
-   "institution": "Federal Reserve Bank of St. Louis",
-   "title": "Economist",
-   "location": "St. Louis, US",
-   "continent": "North America",
-   "fields": [
-    "Development; Growth",
-    "Econometrics",
-    "Finance",
-    "Industrial Organization",
-    "International Finance/Macro",
-    "International Trade",
-    "Labor; Demographic Economics",
-    "Macroeconomics; Monetary",
-    "Public Economics"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-05",
-   "posted": "2026-10-01",
-   "url": "https://econjobmarket.org/positions/12685",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-01"
   },
   {
    "id": "ejm:12691",
@@ -2772,33 +2715,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ejm:12847",
-   "source": "ejm",
-   "institution": "Universitat de les Illes Balears",
-   "title": "Assistant or Associate Professor, Universitat de les Illes Balears",
-   "location": "Palma de Mallorca, ES",
-   "continent": "Europe",
-   "fields": [
-    "Finance",
-    "Business Economics",
-    "Accounting",
-    "Management, General",
-    "Marketing"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-05",
-   "posted": "2026-10-16",
-   "url": "https://econjobmarket.org/positions/12847",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-17"
   },
   {
    "id": "ejm:12848",
@@ -4892,29 +4808,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-14"
-  },
-  {
-   "id": "ejm:13021",
-   "source": "ejm",
-   "institution": "Collegio Carlo Alberto",
-   "title": "Assistant Professor",
-   "location": "Torino, IT",
-   "continent": "Europe",
-   "fields": [
-    "Finance",
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-05",
-   "posted": "2026-11-23",
-   "url": "https://econjobmarket.org/positions/13021",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-15"
   },
   {
    "id": "ejm:13023",
@@ -20735,26 +20628,6 @@
    "first_seen": "2026-08-30"
   },
   {
-   "id": "joe:111478490",
-   "source": "joe",
-   "institution": "University of Colorado Boulder",
-   "title": "Assistant Teaching Professor",
-   "location": "Boulder, United States",
-   "continent": "North America",
-   "fields": [
-    "M Business Administration and Business Economics; Marketing; Accounting; Personnel Economics"
-   ],
-   "position_types": [],
-   "section": "US: Other Academic (Visiting or Temporary)",
-   "deadline": "2026-12-04",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478490",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-11-11"
-  },
-  {
    "id": "joe:111477865",
    "source": "joe",
    "institution": "University of Cyprus",
@@ -24315,6 +24188,78 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ejm:12847",
+   "source": "ejm",
+   "institution": "Departament d'Economia de l'Empresa, Universitat de les Illes Balears",
+   "title": "Assistant Professor/Associate Professor, Accounting/Business Economics/Finance/Management, General/Marketing",
+   "location": "Palma De Mallorca, ES",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-05",
+   "posted": "2026-10-16",
+   "url": "https://econjobmarket.org/positions/12847",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-17"
+  },
+  {
+   "id": "ejm:12685",
+   "source": "ejm",
+   "institution": "All departments, Federal Reserve Bank of St. Louis",
+   "title": "Economist",
+   "location": "St. Louis, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-05",
+   "posted": "2026-10-01",
+   "url": "https://econjobmarket.org/positions/12685",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-01"
+  },
+  {
+   "id": "ejm:12225",
+   "source": "ejm",
+   "institution": "Department of Economic Sciences, Indian Institute of Science Education and Research Bhopal",
+   "title": "Assistant Professor / Associate Professor / Professor /",
+   "location": "Bhopal, IN",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-05",
+   "posted": "2025-12-06",
+   "url": "https://econjobmarket.org/positions/12225",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-08-30"
+  },
+  {
+   "id": "ejm:13021",
+   "source": "ejm",
+   "institution": "Economics, Finance & Statistics, Collegio Carlo Alberto",
+   "title": "Assistant Professor, Economics",
+   "location": "Torino, IT",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-05",
+   "posted": "2026-11-23",
+   "url": "https://econjobmarket.org/positions/13021",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-15"
   }
  ]
 }
