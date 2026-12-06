@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T13:55:44Z",
+ "generated_at": "2026-12-06T22:55:36Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 263,
-   "site_listing": 251,
-   "site_extra": 6,
+   "count": 264,
+   "site_listing": 252,
+   "site_extra": 7,
    "not_live": 7,
    "dead": 0
   },
@@ -24107,6 +24107,24 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-20"
+  },
+  {
+   "id": "ejm:13100",
+   "source": "ejm",
+   "institution": "Applied Economics, Erasmus University Rotterdam",
+   "title": "Lecturer, Behavioral Economics/Health; Education; Welfare/Management, General",
+   "location": "Rotterdam, NL",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-18",
+   "posted": "2026-12-06",
+   "url": "https://econjobmarket.org/positions/13100",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-06"
   },
   {
    "id": "ejm:12654",
