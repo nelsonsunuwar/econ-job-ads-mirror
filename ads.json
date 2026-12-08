@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-08T05:25:29Z",
+ "generated_at": "2026-12-08T22:03:38Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 258,
    "site_listing": 247,
-   "site_extra": 2,
+   "site_extra": 3,
    "not_live": 6,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 835
+   "count": 847
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -2216,35 +2216,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-18"
-  },
-  {
-   "id": "ejm:12796",
-   "source": "ejm",
-   "institution": "Banco de España",
-   "title": "Senior Research Economist (2026-2027 PhD Job Market)",
-   "location": "Madrid, ES",
-   "continent": "Europe",
-   "fields": [
-    "Econometrics",
-    "Environmental; Energy; Ag. Econ",
-    "Finance",
-    "Macroeconomics; Monetary",
-    "Any field",
-    "Political Economy",
-    "Microeconomic theory",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-11-16",
-   "posted": "2026-10-14",
-   "url": "https://econjobmarket.org/positions/12796",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-14"
   },
   {
    "id": "ejm:12805",
@@ -7463,6 +7434,29 @@
    "first_seen": "2026-09-24"
   },
   {
+   "id": "joe:111478706",
+   "source": "joe",
+   "institution": "California State University, Northridge",
+   "title": "Assistant Professor",
+   "location": "Northridge, United States",
+   "continent": "North America",
+   "fields": [
+    "D9 Micro-Based Behavioral Economics",
+    "I1 Health",
+    "M2 Business Economics",
+    "N0 General"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-01",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478706",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "joe:111478514",
    "source": "joe",
    "institution": "California Workers' Compensation Institute",
@@ -9266,6 +9260,46 @@
    "first_seen": "2026-09-09"
   },
   {
+   "id": "joe:111478689",
+   "source": "joe",
+   "institution": "Dimensional Fund Advisors",
+   "title": "Internship in Strategy Research (PhD)",
+   "location": "Austin, United States",
+   "continent": "North America",
+   "fields": [
+    "G0 General"
+   ],
+   "position_types": [],
+   "section": "Other Nonacademic (Temporary, Part-Time, Non-Salaried, Consulting, Etc.)",
+   "deadline": "2027-02-28",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478689",
+   "predoc": true,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "joe:111478690",
+   "source": "joe",
+   "institution": "Dimensional Fund Advisors",
+   "title": "Researcher",
+   "location": "Austin, United States",
+   "continent": "North America",
+   "fields": [
+    "G0 General"
+   ],
+   "position_types": [],
+   "section": "Full-Time Nonacademic",
+   "deadline": "2027-06-30",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478690",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "joe:111478252",
    "source": "joe",
    "institution": "Dongbei University of Finance and Economics",
@@ -10577,6 +10611,46 @@
    "first_seen": "2026-11-10"
   },
   {
+   "id": "joe:111478683",
+   "source": "joe",
+   "institution": "Grinnell College",
+   "title": "Department of Economics (Term- 1 to 3 year, Start Fall 2027)",
+   "location": "Grinnell, United States",
+   "continent": "North America",
+   "fields": [
+    "D0 General"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-17",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478683",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "joe:111478682",
+   "source": "joe",
+   "institution": "Grinnell College",
+   "title": "Department of Economics- 1-year Term Position (Start Fall 2027)",
+   "location": "Grinnell, United States",
+   "continent": "North America",
+   "fields": [
+    "E0 General"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-17",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478682",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "joe:111478360",
    "source": "joe",
    "institution": "Halle Institute for Economic Research (IWH)",
@@ -11330,6 +11404,31 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-06"
+  },
+  {
+   "id": "joe:111478669",
+   "source": "joe",
+   "institution": "Indraprastha Institute of Information Technology Delhi",
+   "title": "Assistant Professor",
+   "location": "New Delhi, India",
+   "continent": "Asia",
+   "fields": [
+    "C1 Econometric and Statistical Methods and Methodology:  General",
+    "D Microeconomics",
+    "E Macroeconomics and Monetary Economics",
+    "G Financial Economics",
+    "I Health, Education, and Welfare",
+    "Q Agricultural and Natural Resource Economics; Environmental and Ecological Economics"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-15",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478669",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "joe:111478659",
@@ -13120,6 +13219,32 @@
    "first_seen": "2026-11-17"
   },
   {
+   "id": "joe:111478666",
+   "source": "joe",
+   "institution": "NanKai University",
+   "title": "Assistant Professor",
+   "location": "Tianjin, China",
+   "continent": "Asia",
+   "fields": [
+    "E5 Monetary Policy, Central Banking, and the Supply of Money and Credit",
+    "F3 International Finance",
+    "G0 General",
+    "G2 Financial Institutions and Services",
+    "I1 Health",
+    "O3 Innovation; Research and Development; Technological Change; Intellectual Property Rights",
+    "Q0 General"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2026-12-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478666",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "joe:111478158",
    "source": "joe",
    "institution": "Nanyang Technological University, Singapore",
@@ -14658,6 +14783,27 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-11-17"
+  },
+  {
+   "id": "joe:111478661",
+   "source": "joe",
+   "institution": "NYU Shanghai",
+   "title": "Tenured/Tenure-Track Position in Economics",
+   "location": "Shanghai, China",
+   "continent": "Asia",
+   "fields": [
+    "00 00 - Default: Any Field",
+    "I Health, Education, and Welfare"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2026-12-01",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478661",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "joe:111477630",
@@ -16320,6 +16466,40 @@
    "first_seen": "2026-10-20"
   },
   {
+   "id": "joe:111478671",
+   "source": "joe",
+   "institution": "Shanghai University of Finance and Economics",
+   "title": "Assistant Professor",
+   "location": "Shanghai, China",
+   "continent": "Asia",
+   "fields": [
+    "D Microeconomics",
+    "E6 Macroeconomic Policy, Macroeconomic Aspects of Public Finance, and General Outlook",
+    "G2 Financial Institutions and Services",
+    "G5 Household Finance",
+    "H Public Economics",
+    "I Health, Education, and Welfare",
+    "J4 Particular Labor Markets",
+    "K Law and Economics",
+    "L3 Nonprofit Organizations and Public Enterprise",
+    "L5 Regulation and Industrial Policy",
+    "M5 Personnel Economics",
+    "N4 Government, War, Law, International Relations, and Regulation",
+    "P Political Economy and Comparative Economic Systems",
+    "Q Agricultural and Natural Resource Economics; Environmental and Ecological Economics",
+    "R Urban, Rural, Regional, Real Estate, and Transportation Economics"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-03-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478671",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "joe:111478330",
    "source": "joe",
    "institution": "Shanghai University of Finance and Economics (SUFE)",
@@ -16360,6 +16540,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-21"
+  },
+  {
+   "id": "joe:111478657",
+   "source": "joe",
+   "institution": "ShanghaiTech University",
+   "title": "Professor, Associate Professor, Assistant Professor",
+   "location": "Shanghai, China",
+   "continent": "Asia",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-12-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478657",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "joe:111478660",
@@ -16712,6 +16912,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-11-17"
+  },
+  {
+   "id": "joe:111478680",
+   "source": "joe",
+   "institution": "Southwestern University of Finance and Economics",
+   "title": "Assistant Professor",
+   "location": "Chengdu, China",
+   "continent": "Asia",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-03-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478680",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "joe:111478537",
@@ -19585,6 +19805,26 @@
    "senior": true,
    "link_status": "ok",
    "first_seen": "2026-09-28"
+  },
+  {
+   "id": "joe:111478681",
+   "source": "joe",
+   "institution": "University College Dublin",
+   "title": "Lecturer/Assistant Professor (above the bar) in Environmental Economics and Policy - 020271",
+   "location": "Dublin, Ireland",
+   "continent": "Europe",
+   "fields": [
+    "F0 General"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-04",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478681",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "joe:111478299",
@@ -24162,6 +24402,24 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "ejm:12796",
+   "source": "ejm",
+   "institution": "Banco de España",
+   "title": "Doctorate",
+   "location": "Madrid, ES",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-16",
+   "posted": "2026-10-14",
+   "url": "https://econjobmarket.org/positions/12796",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-14"
   }
  ]
 }
