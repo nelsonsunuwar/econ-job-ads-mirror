@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-07T16:13:40Z",
+ "generated_at": "2026-12-08T05:25:29Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 258,
-   "site_listing": 246,
+   "site_listing": 247,
    "site_extra": 2,
-   "not_live": 7,
+   "not_live": 6,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 831
+   "count": 835
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -3803,13 +3803,8 @@
    "section": null,
    "deadline": "2026-12-26",
    "posted": "2026-11-03",
-   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:12970",
-   "link_status": "not_live",
-   "source_url": "https://econjobmarket.org/positions/12970",
-   "text": "Department: Manoogian Simone College of Business and Economics (MSCBE)\n\nContract type: Full-time\n\nJob location: Yerevan, the capital of the Republic of Armenia\n\nAssistant or Associate Professor\n\nAbout AUA: The American University of Armenia (AUA) is a private, independent university in Yerevan, Armenia, accredited by the Western Association of Schools and Colleges and with affiliation with the University of California System. Founded in 1991, AUA is a leading institution dedicated to excellence in education and research. We foster a collaborative environment that emphasizes innovation, academic integrity, critical thinking, and community engagement. The Manoogian Simone College of Business and Economics is at the forefront of research and education in the region in the fields of Management and Economics, preparing students to tackle real-world challenges.\n\nPosition Overview: The Manoogian Simone College of Business and Economics invites applications for a full-time faculty position in Economics. We seek a dedicated individual who will contribute to our vibrant academic community through teaching, mentoring, and innovative research. This position provides an opportunity to engage with students and collaborate with scholars locally and globally to advance knowledge in the field of Economics. The College now offers both Master of Science and Bachelor of Science degrees in Economics, providing opportunities for faculty to engage in both graduate and undergraduate level instruction.\n\nKey Responsibilities:\n\n• Prepare and deliver lectures\n\n• Conduct cutting-edge research and publish findings in reputable journals\n\n• Develop teaching plans and prepare content for courses\n\n• Develop new courses for the curriculum\n\n• Collaborate with faculty and students on innovative projects, leveraging local and international networks\n\n• Participate actively in Program, College, and University committees and contribute to program development and strategic planning\n\n• Participate in professional development activities\n\n• Serve on academic committees\n\n• Mentor students in their academic and research pursuits, including capstone projects and independent studies\n\n• Perform other duties assigned by the Program Chair(s) and/or Dean\n\nTeaching Overview: Foster an inclusive, student-centered classroom environment that encourages student participation and critical thinking. Develop and deliver engaging curriculum for undergraduate and graduate courses in Economics, as well as in a wider range of adjacent fields in Business/Management.\n\nQualifications:\n\n• Ph.D. in Economics\n\n• Demonstrated research agenda\n\n• Prior teaching experience at the university level is highly preferred\n\n• Strong pedagogical skills with a commitment to innovative, student-centered, effective teaching methods\n\n• Proficiency in integrating technology into the classroom and curriculum design\n\nApplication Process:\n\nInterested candidates should submit the following materials:\n\n• A current curriculum vitae\n\n• A cover letter detailing candidate’s teaching philosophy, research interests, and alignment with the AUA mission\n\n• Copies of relevant publications\n\n• Contact information for at least three professional references\n\nJoin us at the American University of Armenia and be a part of a community that values excellence, collaboration, and innovation. We are excited to welcome passionate educators who are eager to inspire the next generation of leaders in Economics and Management.\n\nApply Now: Submit your application materials via AUA career portal here or contact us at hr@aua.am for further inquiries. Priority will be given to applications received by December 26, 2026.",
-   "links": [
-    "https://ats.hirebee.ai/en/jobs/full-time-faculty-position-in-economics-3"
-   ],
+   "url": "https://econjobmarket.org/positions/12970",
+   "link_status": "ok",
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-04"
@@ -6194,6 +6189,30 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-09-18"
+  },
+  {
+   "id": "joe:111478672",
+   "source": "joe",
+   "institution": "Allegheny County Department of Human Services",
+   "title": "Data Scientist",
+   "location": "Pittsburgh, United States",
+   "continent": "North America",
+   "fields": [
+    "D Microeconomics",
+    "H Public Economics",
+    "I Health, Education, and Welfare",
+    "J Labor and Demographic Economics",
+    "R Urban, Rural, Regional, Real Estate, and Transportation Economics"
+   ],
+   "position_types": [],
+   "section": "Full-Time Nonacademic",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478672",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "joe:111478021",
@@ -10458,6 +10477,26 @@
    "first_seen": "2026-10-22"
   },
   {
+   "id": "joe:111478704",
+   "source": "joe",
+   "institution": "Georgia State University",
+   "title": "Clinical Assistant Professor",
+   "location": "Atlanta, United States",
+   "continent": "North America",
+   "fields": [
+    "A2 Economic Education and Teaching of Economics"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2026-12-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478704",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "joe:111477823",
    "source": "joe",
    "institution": "Getulio Vargas Foundation",
@@ -12340,29 +12379,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "joe:111478439",
-   "source": "joe",
-   "institution": "London Business School",
-   "title": "Assistant Professor - Economics",
-   "location": "London, United Kingdom",
-   "continent": "Europe",
-   "fields": [
-    "E Macroeconomics and Monetary Economics",
-    "F International Economics",
-    "O Economic Development, Innovation, Technological Change, and Growth",
-    "P Political Economy and Comparative Economic Systems"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-12-07",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478439",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-10-30"
-  },
-  {
    "id": "joe:111478416",
    "source": "joe",
    "institution": "London School of Economics and Political Science",
@@ -12876,6 +12892,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-09-01"
+  },
+  {
+   "id": "joe:111478676",
+   "source": "joe",
+   "institution": "Michigan State University",
+   "title": "Postdoctoral Scholar",
+   "location": "East Lansing, United States",
+   "continent": "North America",
+   "fields": [
+    "Q1 Agriculture"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478676",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "joe:111478413",
@@ -16755,7 +16791,7 @@
    ],
    "position_types": [],
    "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-12-01",
+   "deadline": "2026-12-15",
    "posted": null,
    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478509",
    "predoc": false,
@@ -16842,6 +16878,29 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-12"
+  },
+  {
+   "id": "joe:111478674",
+   "source": "joe",
+   "institution": "Stanford University",
+   "title": "Stanford Doerr Postdoctoral Fellowship in Applied Economics",
+   "location": "Palo Alto, United States",
+   "continent": "North America",
+   "fields": [
+    "F1 Trade",
+    "L1 Market Structure, Firm Strategy, and Market Performance",
+    "L6 Industry Studies: Manufacturing",
+    "Q4 Energy"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-15",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478674",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "joe:111478101",
@@ -20732,29 +20791,6 @@
    "first_seen": "2026-09-24"
   },
   {
-   "id": "joe:111478139",
-   "source": "joe",
-   "institution": "University of Hohenheim",
-   "title": "Full Professor (W3) of Household Finance",
-   "location": "Stuttgart, Germany",
-   "continent": "Europe",
-   "fields": [
-    "D1 Household Behavior and Family Economics",
-    "G1 General Financial Markets",
-    "G4 Behavioral Finance",
-    "G5 Household Finance"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-12-06",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478139",
-   "predoc": false,
-   "senior": true,
-   "link_status": "ok",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "joe:111478064",
    "source": "joe",
    "institution": "University of Houston",
@@ -23547,6 +23583,27 @@
    "first_seen": "2026-11-18"
   },
   {
+   "id": "joe:111478707",
+   "source": "joe",
+   "institution": "World Bank",
+   "title": "Postdoctoral Researcher",
+   "location": "Washington, United States",
+   "continent": "North America",
+   "fields": [
+    "00 00 - Default: Any Field",
+    "O Economic Development, Innovation, Technological Change, and Growth"
+   ],
+   "position_types": [],
+   "section": "Full-Time Nonacademic",
+   "deadline": "2027-01-09",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478707",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "joe:111478087",
    "source": "joe",
    "institution": "Wuhan University",
@@ -23646,6 +23703,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-08-30"
+  },
+  {
+   "id": "joe:111478675",
+   "source": "joe",
+   "institution": "Yale University",
+   "title": "Postdoctoral Associate",
+   "location": "New Haven, United States",
+   "continent": "North America",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-11-01",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478675",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "joe:111477769",
@@ -24051,40 +24128,40 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:12953",
+   "id": "ejm:13102",
    "source": "ejm",
-   "institution": "Economics, Deakin University",
-   "title": "Lecturer/Senior Lecturer, International Trade/Macroeconomics; Monetary/Microeconomic theory",
-   "location": "Burwood, AU",
-   "continent": "Oceania",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-07",
-   "posted": "2026-10-29",
-   "url": "https://econjobmarket.org/positions/12953",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-29"
-  },
-  {
-   "id": "ejm:12731",
-   "source": "ejm",
-   "institution": "Economics, IESE Business School, Universidad de Navarra",
-   "title": "Assistant Professor, Economics",
-   "location": "Barcelona, ES",
+   "institution": "Faculty of Law, Economics and Governance, Utrecht University",
+   "title": "Assistant Professor, Business Economics/Public Economics",
+   "location": "Utrecht, NL",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2026-12-07",
-   "posted": "2026-10-05",
-   "url": "https://econjobmarket.org/positions/12731",
+   "deadline": "2027-01-16",
+   "posted": "2026-12-08",
+   "url": "https://econjobmarket.org/positions/13102",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-10-05"
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "ejm:13101",
+   "source": "ejm",
+   "institution": "Economics, New York University Abu Dhabi",
+   "title": "Postdoctoral Scholar, Decision Sciences/Microeconomic theory/Political Economy",
+   "location": "Abu Dhabi, AE",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-03-01",
+   "posted": "2026-12-08",
+   "url": "https://econjobmarket.org/positions/13101",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-08"
   }
  ]
 }
