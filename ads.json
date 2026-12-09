@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T22:03:38Z",
+ "generated_at": "2026-12-09T07:07:25Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 258,
    "site_listing": 247,
-   "site_extra": 3,
+   "site_extra": 4,
    "not_live": 6,
    "dead": 0
   },
@@ -4232,28 +4232,6 @@
    "first_seen": "2026-11-10"
   },
   {
-   "id": "ejm:13001",
-   "source": "ejm",
-   "institution": "Universitat Ramon Llull",
-   "title": "Faculty Position in Corporate Finance",
-   "location": "Barcelona, ES",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-30",
-   "posted": "2026-11-10",
-   "url": "https://econjobmarket.org/positions/13001",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-10"
-  },
-  {
    "id": "ejm:13002",
    "source": "ejm",
    "institution": "Kiel Institute for the World Economy",
@@ -4296,28 +4274,6 @@
    "deadline": "2026-12-10",
    "posted": "2026-11-10",
    "url": "https://econjobmarket.org/positions/13003",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "ejm:13004",
-   "source": "ejm",
-   "institution": "Opportunity Insights",
-   "title": "Data Scientist",
-   "location": "Cambridge, US",
-   "continent": "North America",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-09",
-   "posted": "2026-11-10",
-   "url": "https://econjobmarket.org/positions/13004",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
@@ -5447,32 +5403,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "ejm:13064",
-   "source": "ejm",
-   "institution": "Institute for Fiscal Studies",
-   "title": "Post Doctoral Fellow",
-   "location": "London, GB",
-   "continent": "Europe",
-   "fields": [
-    "Labor; Demographic Economics",
-    "Public Economics",
-    "Health; Education; Welfare",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar",
-    "Other academic"
-   ],
-   "section": null,
-   "deadline": "2026-12-09",
-   "posted": "2026-11-25",
-   "url": "https://econjobmarket.org/positions/13064",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "ejm:13066",
    "source": "ejm",
    "institution": "University of Surrey",
@@ -6135,6 +6065,54 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "ejm:13101",
+   "source": "ejm",
+   "institution": "New York University Abu Dhabi",
+   "title": "Post-Doctoral Associate in the Division of Social Science (Economics)",
+   "location": "Abu Dhabi, AE",
+   "continent": "Asia",
+   "fields": [
+    "Other",
+    "Political Economy",
+    "Decision Sciences",
+    "Microeconomic theory"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-03-01",
+   "posted": "2026-12-08",
+   "url": "https://econjobmarket.org/positions/13101",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "ejm:13102",
+   "source": "ejm",
+   "institution": "Utrecht University",
+   "title": "Assistant Professor in Economics (tenure track)",
+   "location": "Utrecht, NL",
+   "continent": "Europe",
+   "fields": [
+    "Public Economics",
+    "Business Economics"
+   ],
+   "position_types": [
+    "Assistant Professor"
+   ],
+   "section": null,
+   "deadline": "2027-01-16",
+   "posted": "2026-12-08",
+   "url": "https://econjobmarket.org/positions/13102",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-08"
   },
   {
    "id": "joe:111477855",
@@ -24368,58 +24346,76 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13102",
+   "id": "ejm:13103",
    "source": "ejm",
-   "institution": "Faculty of Law, Economics and Governance, Utrecht University",
-   "title": "Assistant Professor, Business Economics/Public Economics",
-   "location": "Utrecht, NL",
+   "institution": "Toulouse School of Economics, Université Toulouse Capitole",
+   "title": "Postdoctoral Scholar, Applied microeconomics/Labor; Demographic Economics/Microeconomic theory/Public Economics",
+   "location": "Toulouse, FR",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-01-16",
-   "posted": "2026-12-08",
-   "url": "https://econjobmarket.org/positions/13102",
+   "deadline": "2027-12-08",
+   "posted": "2026-12-09",
+   "url": "https://econjobmarket.org/positions/13103",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-08"
+   "first_seen": "2026-12-09"
   },
   {
-   "id": "ejm:13101",
+   "id": "ejm:13064",
    "source": "ejm",
-   "institution": "Economics, New York University Abu Dhabi",
-   "title": "Postdoctoral Scholar, Decision Sciences/Microeconomic theory/Political Economy",
-   "location": "Abu Dhabi, AE",
-   "continent": "Asia",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-03-01",
-   "posted": "2026-12-08",
-   "url": "https://econjobmarket.org/positions/13101",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "ejm:12796",
-   "source": "ejm",
-   "institution": "Banco de España",
-   "title": "Doctorate",
-   "location": "Madrid, ES",
+   "institution": "Institute for Fiscal Studies",
+   "title": "Post Doctoral Fellow-Economics of Education",
+   "location": "London, GB",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2026-11-16",
-   "posted": "2026-10-14",
-   "url": "https://econjobmarket.org/positions/12796",
+   "deadline": "2026-12-09",
+   "posted": "2026-11-25",
+   "url": "https://econjobmarket.org/positions/13064",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-10-14"
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "ejm:13001",
+   "source": "ejm",
+   "institution": "Department of Economics, Finance and Accounting, ESADE, Universitat Ramon Llull",
+   "title": "Assistant Professor, Finance",
+   "location": "Barcelona, ES",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-30",
+   "posted": "2026-11-10",
+   "url": "https://econjobmarket.org/positions/13001",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-10"
+  },
+  {
+   "id": "ejm:13004",
+   "source": "ejm",
+   "institution": "Opportunity Insights",
+   "title": "Data Scientist",
+   "location": "Cambridge, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-09",
+   "posted": "2026-11-10",
+   "url": "https://econjobmarket.org/positions/13004",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-10"
   }
  ]
 }
