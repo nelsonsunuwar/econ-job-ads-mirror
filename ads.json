@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-09T07:07:25Z",
+ "generated_at": "2026-12-10T01:05:12Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 258,
-   "site_listing": 247,
-   "site_extra": 4,
+   "count": 255,
+   "site_listing": 244,
+   "site_extra": 1,
    "not_live": 6,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 847
+   "count": 852
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -6797,6 +6797,35 @@
    "first_seen": "2026-09-02"
   },
   {
+   "id": "joe:111478698",
+   "source": "joe",
+   "institution": "Beijing Normal University",
+   "title": "Full-time professors in Economics",
+   "location": "Beijing, China",
+   "continent": "Asia",
+   "fields": [
+    "A General Economics and Teaching",
+    "F International Economics",
+    "G Financial Economics",
+    "J Labor and Demographic Economics",
+    "L Industrial Organization",
+    "M Business Administration and Business Economics; Marketing; Accounting; Personnel Economics",
+    "N Economic History",
+    "O Economic Development, Innovation, Technological Change, and Growth",
+    "P Political Economy and Comparative Economic Systems",
+    "R Urban, Rural, Regional, Real Estate, and Transportation Economics"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-10",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478698",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "joe:111478308",
    "source": "joe",
    "institution": "Bellarmine University",
@@ -9662,6 +9691,28 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-09-21"
+  },
+  {
+   "id": "joe:111478693",
+   "source": "joe",
+   "institution": "Environmental Defense Fund",
+   "title": "Manager, Economist",
+   "location": "United States",
+   "continent": "North America",
+   "fields": [
+    "C Mathematical and Quantitative Methods",
+    "D Microeconomics",
+    "H Public Economics"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2026-12-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478693",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "joe:111478520",
@@ -15022,6 +15073,26 @@
    "first_seen": "2026-10-23"
   },
   {
+   "id": "joe:111478692",
+   "source": "joe",
+   "institution": "Peking University",
+   "title": "Postdoctoral Fellowship Program in Economics",
+   "location": "Beijing, China",
+   "continent": "Asia",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "International: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-20",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478692",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "joe:111477871",
    "source": "joe",
    "institution": "Peking University",
@@ -18907,6 +18978,27 @@
    "first_seen": "2026-09-17"
   },
   {
+   "id": "joe:111478717",
+   "source": "joe",
+   "institution": "The University of Tokyo",
+   "title": "Assistant Professor or Associate Professor",
+   "location": "Bunkyo-ku, Japan",
+   "continent": "Asia",
+   "fields": [
+    "F1 Trade",
+    "R Urban, Rural, Regional, Real Estate, and Transportation Economics"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-04-30",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478717",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "joe:111478569",
    "source": "joe",
    "institution": "The University of Tokyo",
@@ -22396,6 +22488,26 @@
    "first_seen": "2026-09-16"
   },
   {
+   "id": "joe:111478694",
+   "source": "joe",
+   "institution": "University of Rochester",
+   "title": "Postdoctoral Associate",
+   "location": "Rochester, United States",
+   "continent": "North America",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-22",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478694",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "joe:111477597",
    "source": "joe",
    "institution": "University of Southern California",
@@ -24362,60 +24474,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-09"
-  },
-  {
-   "id": "ejm:13064",
-   "source": "ejm",
-   "institution": "Institute for Fiscal Studies",
-   "title": "Post Doctoral Fellow-Economics of Education",
-   "location": "London, GB",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-09",
-   "posted": "2026-11-25",
-   "url": "https://econjobmarket.org/positions/13064",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "ejm:13001",
-   "source": "ejm",
-   "institution": "Department of Economics, Finance and Accounting, ESADE, Universitat Ramon Llull",
-   "title": "Assistant Professor, Finance",
-   "location": "Barcelona, ES",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-11-30",
-   "posted": "2026-11-10",
-   "url": "https://econjobmarket.org/positions/13001",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "ejm:13004",
-   "source": "ejm",
-   "institution": "Opportunity Insights",
-   "title": "Data Scientist",
-   "location": "Cambridge, US",
-   "continent": "North America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-09",
-   "posted": "2026-11-10",
-   "url": "https://econjobmarket.org/positions/13004",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-10"
   }
  ]
 }
