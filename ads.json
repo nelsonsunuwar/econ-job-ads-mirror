@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:05:12Z",
+ "generated_at": "2026-12-10T20:10:28Z",
  "sources": {
   "ejm": {
    "status": "ok",
@@ -11,7 +11,7 @@
   },
   "joe": {
    "status": "ok",
-   "count": 852
+   "count": 854
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -24,8 +24,7 @@
   "SENEGAL",
   "SIERRA LEONE",
   "TANZANIA, UNITED REPUBLIC OF",
-  "UGANDA",
-  "UNITED STATES MINOR OUTLYING ISLANDS"
+  "UGANDA"
  ],
  "ads": [
   {
@@ -4258,28 +4257,6 @@
    "first_seen": "2026-11-11"
   },
   {
-   "id": "ejm:13003",
-   "source": "ejm",
-   "institution": "Federal Reserve Bank of Minneapolis",
-   "title": "Economist/Sr. Economist/Principal Economist - Opportunity and Inclusive Growth",
-   "location": "Minneapolis, US",
-   "continent": "North America",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-10",
-   "posted": "2026-11-10",
-   "url": "https://econjobmarket.org/positions/13003",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-10"
-  },
-  {
    "id": "ejm:13005",
    "source": "ejm",
    "institution": "HEC Paris",
@@ -6115,6 +6092,31 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "ejm:13103",
+   "source": "ejm",
+   "institution": "Université Toulouse Capitole",
+   "title": "Postdoctoral Position on the Economics of Welfare Policy Design",
+   "location": "Toulouse, FR",
+   "continent": "Europe",
+   "fields": [
+    "Labor; Demographic Economics",
+    "Public Economics",
+    "Microeconomic theory",
+    "Applied microeconomics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-12-08",
+   "posted": "2026-12-09",
+   "url": "https://econjobmarket.org/positions/13103",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "joe:111477855",
    "source": "joe",
    "institution": "Ahmedabad University",
@@ -7308,26 +7310,6 @@
    "first_seen": "2026-08-30"
   },
   {
-   "id": "joe:111478523",
-   "source": "joe",
-   "institution": "Bryant University",
-   "title": "Assistant Professor of Economics, Tenure Track",
-   "location": "Smithfield, United States Minor Outlying Islands",
-   "continent": null,
-   "fields": [
-    "A2 Economic Education and Teaching of Economics"
-   ],
-   "position_types": [],
-   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2027-02-01",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478523",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-11-17"
-  },
-  {
    "id": "joe:111478125",
    "source": "joe",
    "institution": "Bucknell University",
@@ -8157,6 +8139,26 @@
    "senior": true,
    "link_status": "ok",
    "first_seen": "2026-08-30"
+  },
+  {
+   "id": "joe:111478700",
+   "source": "joe",
+   "institution": "Clark University",
+   "title": "Herschel Professor of Environmental Economics &amp; Society",
+   "location": "Worcester, United States",
+   "continent": "North America",
+   "fields": [
+    "Q5 Environmental Economics"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-20",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478700",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "joe:111477916",
@@ -15032,6 +15034,31 @@
    "first_seen": "2026-09-02"
   },
   {
+   "id": "joe:111478720",
+   "source": "joe",
+   "institution": "Örebro University",
+   "title": "Full Professors of Statistics",
+   "location": "Örebro, Sweden",
+   "continent": "Europe",
+   "fields": [
+    "C1 Econometric and Statistical Methods and Methodology:  General",
+    "C2 Single Equation Models; Single Variables",
+    "C3 Multiple or Simultaneous Equation Models; Multiple Variables",
+    "C4 Econometric and Statistical Methods:  Special Topics",
+    "C5 Econometric Modeling",
+    "C8 Data Collection and Data Estimation Methodology; Computer Programs"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-02-01",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478720",
+   "predoc": false,
+   "senior": true,
+   "link_status": "ok",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "joe:111477967",
    "source": "joe",
    "institution": "Pace University",
@@ -16794,6 +16821,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-30"
+  },
+  {
+   "id": "joe:111478699",
+   "source": "joe",
+   "institution": "Southeastern Louisiana University",
+   "title": "Assistant/Associate Professor of Economics",
+   "location": "Hammond, United States",
+   "continent": "North America",
+   "fields": [
+    "M2 Business Economics"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-30",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478699",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "joe:111478311",
@@ -24458,22 +24505,22 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13103",
+   "id": "ejm:13003",
    "source": "ejm",
-   "institution": "Toulouse School of Economics, Université Toulouse Capitole",
-   "title": "Postdoctoral Scholar, Applied microeconomics/Labor; Demographic Economics/Microeconomic theory/Public Economics",
-   "location": "Toulouse, FR",
-   "continent": "Europe",
+   "institution": "Research Division, Federal Reserve Bank of Minneapolis",
+   "title": "Economist/Sr. Economist/Principal Economist - Opportunity and Inclusive Growth",
+   "location": "Minneapolis, US",
+   "continent": "North America",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-12-08",
-   "posted": "2026-12-09",
-   "url": "https://econjobmarket.org/positions/13103",
+   "deadline": "2026-12-10",
+   "posted": "2026-11-10",
+   "url": "https://econjobmarket.org/positions/13003",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-09"
+   "first_seen": "2026-11-10"
   }
  ]
 }
