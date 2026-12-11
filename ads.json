@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T20:10:28Z",
+ "generated_at": "2026-12-11T11:46:06Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 255,
-   "site_listing": 244,
-   "site_extra": 1,
+   "count": 256,
+   "site_listing": 245,
+   "site_extra": 5,
    "not_live": 6,
    "dead": 0
   },
@@ -2739,29 +2739,6 @@
    "first_seen": "2026-10-17"
   },
   {
-   "id": "ejm:12856",
-   "source": "ejm",
-   "institution": "University of Bristol",
-   "title": "Lecturer in Economics (Assistant Professor)",
-   "location": "Bristol, GB",
-   "continent": "Europe",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Lecturer"
-   ],
-   "section": null,
-   "deadline": "2026-12-11",
-   "posted": "2026-10-17",
-   "url": "https://econjobmarket.org/positions/12856",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-17"
-  },
-  {
    "id": "ejm:12858",
    "source": "ejm",
    "institution": "ESSEC Business School",
@@ -2806,38 +2783,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-17"
-  },
-  {
-   "id": "ejm:12860",
-   "source": "ejm",
-   "institution": "University of Toronto",
-   "title": "Associate Professor / Professor, Applied Economics and Munk Chair in Economics",
-   "location": "Toronto, CA",
-   "continent": "North America",
-   "fields": [
-    "Development; Growth",
-    "Industrial Organization",
-    "International Finance/Macro",
-    "Labor; Demographic Economics",
-    "Law and Economics",
-    "Macroeconomics; Monetary",
-    "Public Economics",
-    "Urban; Rural; Regional Economics",
-    "Health; Education; Welfare",
-    "Political Economy"
-   ],
-   "position_types": [
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-10",
-   "posted": "2026-10-19",
-   "url": "https://econjobmarket.org/positions/12860",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-10-19"
   },
   {
    "id": "ejm:12863",
@@ -4532,28 +4477,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-13"
-  },
-  {
-   "id": "ejm:13020",
-   "source": "ejm",
-   "institution": "Korea Energy Economics Institute",
-   "title": "Associate Research Fellow Positions (KEEI)",
-   "location": "Ulsan, KR",
-   "continent": "Asia",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-11",
-   "posted": "2026-11-14",
-   "url": "https://econjobmarket.org/positions/13020",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-14"
   },
   {
    "id": "ejm:13023",
@@ -24505,22 +24428,94 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13003",
+   "id": "ejm:13105",
    "source": "ejm",
-   "institution": "Research Division, Federal Reserve Bank of Minneapolis",
-   "title": "Economist/Sr. Economist/Principal Economist - Opportunity and Inclusive Growth",
-   "location": "Minneapolis, US",
+   "institution": "School of Interwoven Arts and Sciences, Krea University",
+   "title": "Assistant Professor/Associate Professor/Full Professor, Economics",
+   "location": "Sri City, IN",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-06-30",
+   "posted": "2026-12-11",
+   "url": "https://econjobmarket.org/positions/13105",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "ejm:13106",
+   "source": "ejm",
+   "institution": "Nicholas School of the Environment, Duke University",
+   "title": "Postdoctoral Scholar, Environmental; Energy; Ag. Econ",
+   "location": "Durham, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-02-01",
+   "posted": "2026-12-11",
+   "url": "https://econjobmarket.org/positions/13106",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "ejm:12856",
+   "source": "ejm",
+   "institution": "School of Economics, University of Bristol",
+   "title": "Assistant Professor/Lecturer, Economics",
+   "location": "Bristol, GB",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-11",
+   "posted": "2026-10-17",
+   "url": "https://econjobmarket.org/positions/12856",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-17"
+  },
+  {
+   "id": "ejm:12860",
+   "source": "ejm",
+   "institution": "Munk School of Global Affairs and Public Policy, University of Toronto",
+   "title": "Associate Professor/Full Professor, Development; Growth/Health; Education; Welfare/Industrial Organization/International Finance/Macro/Labor; Demographic Economics/Law and Economics/Macroecon",
+   "location": "Toronto, CA",
    "continent": "North America",
    "fields": [],
    "position_types": [],
    "section": null,
    "deadline": "2026-12-10",
-   "posted": "2026-11-10",
-   "url": "https://econjobmarket.org/positions/13003",
+   "posted": "2026-10-19",
+   "url": "https://econjobmarket.org/positions/12860",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-10-19"
+  },
+  {
+   "id": "ejm:13020",
+   "source": "ejm",
+   "institution": "Korea Energy Economics Institute",
+   "title": "Associate Research Fellow",
+   "location": "Ulsan, KR",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-11",
+   "posted": "2026-11-14",
+   "url": "https://econjobmarket.org/positions/13020",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-11-10"
+   "first_seen": "2026-11-14"
   }
  ]
 }
