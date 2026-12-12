@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-11T11:46:06Z",
+ "generated_at": "2026-12-12T08:25:41Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 256,
-   "site_listing": 245,
-   "site_extra": 5,
+   "count": 255,
+   "site_listing": 244,
+   "site_extra": 3,
    "not_live": 6,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 854
+   "count": 853
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -4455,30 +4455,6 @@
    "first_seen": "2026-11-16"
   },
   {
-   "id": "ejm:13019",
-   "source": "ejm",
-   "institution": "Nyenrode Business Universiteit",
-   "title": "Assistant Professor in Finance/Economics",
-   "location": "Breukelen, NL",
-   "continent": "Europe",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-28",
-   "posted": "2026-11-13",
-   "url": "https://econjobmarket.org/positions/13019",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-13"
-  },
-  {
    "id": "ejm:13023",
    "source": "ejm",
    "institution": "Frankfurt School of Finance & Management",
@@ -6040,6 +6016,52 @@
    "first_seen": "2026-12-09"
   },
   {
+   "id": "ejm:13105",
+   "source": "ejm",
+   "institution": "Krea University",
+   "title": "Assistant Professor / Associate Professor / Professor",
+   "location": "Sri City, IN",
+   "continent": "Asia",
+   "fields": [
+    "Any field"
+   ],
+   "position_types": [
+    "Assistant Professor",
+    "Associate Professor",
+    "Full Professor"
+   ],
+   "section": null,
+   "deadline": "2027-06-30",
+   "posted": "2026-12-11",
+   "url": "https://econjobmarket.org/positions/13105",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "ejm:13106",
+   "source": "ejm",
+   "institution": "Duke University",
+   "title": "Postdoctoral Researcher in Climate Economics and Urban Resilience",
+   "location": "Durham, US",
+   "continent": "North America",
+   "fields": [
+    "Environmental; Energy; Ag. Econ"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-02-01",
+   "posted": "2026-12-11",
+   "url": "https://econjobmarket.org/positions/13106",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "joe:111477855",
    "source": "joe",
    "institution": "Ahmedabad University",
@@ -6234,6 +6256,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-09-22"
+  },
+  {
+   "id": "joe:111478702",
+   "source": "joe",
+   "institution": "Appalachian State University",
+   "title": "Lecturer in Economics",
+   "location": "Boone, United States",
+   "continent": "North America",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-02-01",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478702",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-12"
   },
   {
    "id": "joe:111478043",
@@ -9043,26 +9085,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "joe:111478445",
-   "source": "joe",
-   "institution": "Deakin University",
-   "title": "Lecturer / Senior Lecturer in Economics",
-   "location": "Burwood, Australia",
-   "continent": "Oceania",
-   "fields": [
-    "A1 General Economics"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-12-07",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478445",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-11-04"
-  },
-  {
    "id": "joe:111477670",
    "source": "joe",
    "institution": "Delaware State University",
@@ -10026,29 +10048,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-11-02"
-  },
-  {
-   "id": "joe:111478542",
-   "source": "joe",
-   "institution": "Federal Reserve Bank of Minneapolis",
-   "title": "Economist/Sr. Economist/Principal Economist - Opportunity and Inclusive Growth Institute",
-   "location": "Minneapolis, United States",
-   "continent": "North America",
-   "fields": [
-    "D Microeconomics",
-    "G Financial Economics",
-    "H Public Economics",
-    "J Labor and Demographic Economics"
-   ],
-   "position_types": [],
-   "section": "Full-Time Nonacademic",
-   "deadline": "2026-12-10",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478542",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-11-12"
   },
   {
    "id": "joe:111477730",
@@ -15648,6 +15647,28 @@
    "first_seen": "2026-08-30"
   },
   {
+   "id": "joe:111477755",
+   "source": "joe",
+   "institution": "Princeton University",
+   "title": "Postdoctoral Research Associate",
+   "location": "Princeton, United States",
+   "continent": "North America",
+   "fields": [
+    "E Macroeconomics and Monetary Economics",
+    "G Financial Economics",
+    "N Economic History"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-03-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477755",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "joe:111478118",
    "source": "joe",
    "institution": "Providence College",
@@ -16581,34 +16602,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "joe:111478534",
-   "source": "joe",
-   "institution": "Sichuan University",
-   "title": "Associate Researcher or Researcher;Postdoc",
-   "location": "Chengdu, China",
-   "continent": "Asia",
-   "fields": [
-    "A General Economics and Teaching",
-    "C1 Econometric and Statistical Methods and Methodology:  General",
-    "D Microeconomics",
-    "F2 International Factor Movements and International Business",
-    "H Public Economics",
-    "L Industrial Organization",
-    "N Economic History",
-    "O Economic Development, Innovation, Technological Change, and Growth",
-    "R Urban, Rural, Regional, Real Estate, and Transportation Economics"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-12-10",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478534",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-11-17"
   },
   {
    "id": "joe:111477689",
@@ -24428,94 +24421,58 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13105",
+   "id": "ejm:13110",
    "source": "ejm",
-   "institution": "School of Interwoven Arts and Sciences, Krea University",
-   "title": "Assistant Professor/Associate Professor/Full Professor, Economics",
-   "location": "Sri City, IN",
-   "continent": "Asia",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-06-30",
-   "posted": "2026-12-11",
-   "url": "https://econjobmarket.org/positions/13105",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "ejm:13106",
-   "source": "ejm",
-   "institution": "Nicholas School of the Environment, Duke University",
-   "title": "Postdoctoral Scholar, Environmental; Energy; Ag. Econ",
-   "location": "Durham, US",
-   "continent": "North America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-02-01",
-   "posted": "2026-12-11",
-   "url": "https://econjobmarket.org/positions/13106",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "ejm:12856",
-   "source": "ejm",
-   "institution": "School of Economics, University of Bristol",
-   "title": "Assistant Professor/Lecturer, Economics",
-   "location": "Bristol, GB",
+   "institution": "Economics, Bocconi University",
+   "title": "Postdoctoral Scholar, Behavioral Economics/Experimental Economics/Finance",
+   "location": "Milano, IT",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2026-12-11",
-   "posted": "2026-10-17",
-   "url": "https://econjobmarket.org/positions/12856",
+   "deadline": "2027-01-30",
+   "posted": "2026-12-12",
+   "url": "https://econjobmarket.org/positions/13110",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-10-17"
+   "first_seen": "2026-12-12"
   },
   {
-   "id": "ejm:12860",
+   "id": "ejm:13107",
    "source": "ejm",
-   "institution": "Munk School of Global Affairs and Public Policy, University of Toronto",
-   "title": "Associate Professor/Full Professor, Development; Growth/Health; Education; Welfare/Industrial Organization/International Finance/Macro/Labor; Demographic Economics/Law and Economics/Macroecon",
-   "location": "Toronto, CA",
-   "continent": "North America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-10",
-   "posted": "2026-10-19",
-   "url": "https://econjobmarket.org/positions/12860",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-10-19"
-  },
-  {
-   "id": "ejm:13020",
-   "source": "ejm",
-   "institution": "Korea Energy Economics Institute",
-   "title": "Associate Research Fellow",
-   "location": "Ulsan, KR",
+   "institution": "Department of Economics, National University of Singapore",
+   "title": "Postdoctoral Scholar, Microeconomic theory",
+   "location": "Singapore, SG",
    "continent": "Asia",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2026-12-11",
-   "posted": "2026-11-14",
-   "url": "https://econjobmarket.org/positions/13020",
+   "deadline": "2027-01-15",
+   "posted": "2026-12-12",
+   "url": "https://econjobmarket.org/positions/13107",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-11-14"
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "ejm:13019",
+   "source": "ejm",
+   "institution": "Nyenrode Business Universiteit",
+   "title": "Assistant Professor/Associate Professor/Full Professor, Economics",
+   "location": "Breukelen, NL",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-28",
+   "posted": "2026-11-13",
+   "url": "https://econjobmarket.org/positions/13019",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-13"
   }
  ]
 }
