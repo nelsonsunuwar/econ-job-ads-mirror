@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-13T02:18:05Z",
+ "generated_at": "2026-12-13T19:29:25Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 254,
-   "site_listing": 242,
-   "site_extra": 2,
+   "count": 255,
+   "site_listing": 243,
+   "site_extra": 3,
    "not_live": 7,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 853
+   "count": 852
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -3813,30 +3813,6 @@
    "first_seen": "2026-11-04"
   },
   {
-   "id": "ejm:12981",
-   "source": "ejm",
-   "institution": "ZEW - Leibniz Centre for European Economic Research",
-   "title": "Postdoctoral Researcher Organisational Design, RCTs with firms (f/m/d, 100%)",
-   "location": "Mannheim, DE",
-   "continent": "Europe",
-   "fields": [
-    "Experimental Economics",
-    "Organizational Behavior",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-06",
-   "posted": "2026-11-05",
-   "url": "https://econjobmarket.org/positions/12981",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-05"
-  },
-  {
    "id": "ejm:12982",
    "source": "ejm",
    "institution": "New York University Abu Dhabi",
@@ -3881,28 +3857,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-05"
-  },
-  {
-   "id": "ejm:12986",
-   "source": "ejm",
-   "institution": "Tampere University",
-   "title": "Postdoctoral Research Fellow in Economics",
-   "location": "Tampere, FI",
-   "continent": "Europe",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-13",
-   "posted": "2026-11-09",
-   "url": "https://econjobmarket.org/positions/12986",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-06"
   },
   {
    "id": "ejm:12987",
@@ -4453,28 +4407,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-16"
-  },
-  {
-   "id": "ejm:13023",
-   "source": "ejm",
-   "institution": "Frankfurt School of Finance & Management",
-   "title": "Assistant Professor of Finance (Tenure-Track)",
-   "location": "Frankfurt am Main, DE",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-30",
-   "posted": "2026-11-17",
-   "url": "https://econjobmarket.org/positions/13023",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-15"
   },
   {
    "id": "ejm:13024",
@@ -5748,13 +5680,8 @@
    "section": null,
    "deadline": "2026-12-23",
    "posted": "2026-11-28",
-   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13088",
-   "link_status": "not_live",
-   "source_url": "https://econjobmarket.org/positions/13088",
-   "text": "The Department of Economics at Ca’ Foscari University of Venice invites expressions of interest for a fixed-term postdoctoral position in talent economics within the newly established Venice Talent Lab.\n\nThe appointment is for two years, starting in Fall 2027 or earlier depending on the candidate's availability.\n\nApplicants should demonstrate strong potential for high-impact research in talent economics. Candidates from neighboring fields—such as innovation, education, or labor economics—will also be considered, provided they show a clear commitment to developing a research agenda on the economics of talent.\n\nThe successful candidate will focus primarily on research, splitting their time between independent projects and collaborative research activities aligned with the priorities of the Venice Talent Lab. They will benefit from access to unique datasets and opportunities to design and conduct field experiments, through the Lab’s partnership with the Global Talent Fund. They will contribute to expanding the department’s expertise in talent economics and building a vibrant research community within the Lab.\n\nUnder current Italian regulations, candidates must hold a PhD by the start date. There are no nationality restrictions, and proficiency in Italian is not required. Ca’ Foscari University is an equal opportunity employer and is committed to increasing the representation of women among its researchers.\n\nLocated in the historic center of Venice, the Department of Economics offers selective undergraduate, graduate, and PhD programs. Our faculty conducts policy-relevant research across a broad range of fields, and the Italian Ministry of University and Research designated the department a “Department of Excellence” for the 2023–2027 period.\n\nCompensation is competitive with leading European institutions, and the position carries no mandatory teaching duties (though optional teaching opportunities are available). Under current Italian tax law, researchers relocating from abroad may also qualify for a substantial income tax exemption lasting 6 to 12 years, depending on individual circumstances.\n\nApplications must be submitted via Econ Job Market by December 23, 2026, and should include:\n\n• A cover letter\n\n• A curriculum vitae\n\n• A job market paper\n\n• Up to two additional working papers or publications (optional)\n\n• Three letters of recommendation\n\nThe Hiring Committee will conduct virtual interviews between December 21 and December 23, 2026.\n\nFor further information regarding the position, please contact the Hiring Committee at recruiting.dec@unive.it.",
-   "links": [
-    "https://www.globtalent.org/news/venice-talent-lab"
-   ],
+   "url": "https://econjobmarket.org/positions/13088",
+   "link_status": "ok",
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-28"
@@ -6065,6 +5992,86 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "ejm:13107",
+   "source": "ejm",
+   "institution": "National University of Singapore",
+   "title": "Postdoctoral Fellow (Economics)",
+   "location": "Singapore, SG",
+   "continent": "Asia",
+   "fields": [
+    "Microeconomic theory"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-01-15",
+   "posted": "2026-12-12",
+   "url": "https://econjobmarket.org/positions/13107",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "ejm:13108",
+   "source": "ejm",
+   "institution": "University of Helsinki",
+   "title": "Postdoctoral researcher in Natural capital economics and modelling",
+   "location": "Helsinki, FI",
+   "continent": "Europe",
+   "fields": [
+    "Environmental; Energy; Ag. Econ",
+    "Other",
+    "Statistics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-02-09",
+   "posted": "2026-12-12",
+   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13108",
+   "link_status": "not_live",
+   "source_url": "https://econjobmarket.org/positions/13108",
+   "text": "The Department of Economics and Management at Faculty of Agriculture and Forestry, University of Helsinki invites applications for a Postdoctoral Researcher position within the project “From Finnish Biodiversity to Global Insights: Building the Future of Data-Based Natural Capital Assessment (ECO²)”, funded by the Jane and Aatos Erkko Foundation. The fixed-term position is for three years with a start date no earlier than September 2027. A six-month probationary period applies. We are looking for an outstanding and motivated researcher to contribute to cutting-edge research at the interface of ecology, natural capital assessment, and environmental economics.\n\nProject description\n\nECO2-project develops a science-based, data-driven frameworks for quantifying the value of biodiversity and natural capital by integrating ecological processes with economic analysis. It builds on Finland’s unique long-term ecological datasets with socioeconomic, land-use, demographic, and public health records to identify how biodiversity influences ecosystem functioning, economic activity, carbon sequestration, human well-being, and ecosystem services. The project studies how biodiversity generates economic value and how these benefits and costs are distributed across regions and social groups. It will also create tools for evaluating and prioritizing conservation, restoration, and ecological compensation policies based on both ecological effectiveness and economic efficiency.\n\nTasks\n\nThe successful candidate will contribute to the project's economic analyses and to the development of research tools and analytical frameworks in close collaboration with environmental economists, ecologists, and data scientists. The work involves developing spatially explicit dynamic simulation and optimization models, integrating ecological and socioeconomic data, and analysing model outputs to assess the impacts of environmental change and policy interventions on biodiversity, natural capital, and societal well-being. The task will also include supervision of a starting PhD researcher.\n\nThe position combines interdisciplinary collaboration with scientific independence. The successful candidate will work closely with experts from multiple disciplines while taking a leading role in developing her/his own research agenda within the broader objectives of the project.\n\nRequired qualifications and skills\n\n· A PhD in environmental and resource economics, other fields of economics or a related field such as systems analysis, statistics, or mathematics.\n\n· Proven skills in mathematical modelling, numerical analysis, and quantitative methods.\n\n· Prior experience in the development and analysis of bioeconomic or integrated assessment models addressing resource-use, land-use, biodiversity, or climate-related questions is considered an asset.\n\n· Experience in developing and using scenarios (e.g. the shared socioeconomic pathways) as tools is considered an asset\n\n· Proven ability to work effectively in interdisciplinary teams and contribute to joint research outputs.\n\n· Capacity to develop an independent research agenda that supports both the project objectives and long-term academic career development.\n\nWhat we offer\n\nThe main research environment is the multidisciplinary ECO² project, which brings together researchers from the University of Helsinki's Faculty of Agriculture and Forestry, Faculty of Biological and Environmental Sciences, and Faculty of Science, as well as Aalto University. The position provides an outstanding opportunity to advance the scientific foundations of biodiversity valuation through methodological innovation that integrates ecological processes, natural capital, and economic analysis. In addition, the research networks of the University of Helsinki including Helsinki Institute of Sustainability Science and the Helsinki Graduate School of Economics offer vibrant academic environments for collaboration, discussions and professional development.\n\nTerms of employment\n\nThe salary of the postdoctoral researcher will be based on level 5 of the requirement level chart for teaching and research personnel at the University of Helsinki. In addition, the appointee will be paid a salary component based on personal performance. The starting salary is typically around 3 700–3 900 euros per month depending on the appointee’s qualifications and experience. The appointee is expected to reside in Finland while employed by the University of Helsinki. The position is based at the Department of Economics and Management on the Viikki Campus of the University of Helsinki.\n\nHow to apply\n\nTo apply for the position please attach the following documents to your application as a single PDF file (in Finnish or English). Please submit your application via the University of Helsinki recruitment portal:\n\n1. A motivation letter (max 1 page)\n\n2. A description detailing the relevant knowledge and experience that you have accumulated in relation to the position (max 1 page)\n\n3. A curriculum vitae (CV) including the list of publications and contact information for two referees\n\nIf you need help with the recruitment portal, please contact recruitment@helsinki.fi and mention the title of the job in the message subject.\n\nDeadline for applications is 10.2.2027 (at 23.59 EET)\n\nFurther information\n\nFor further information about the position, please contact: Professor Kari Hyytiäinen (kari.hyytiainen@helsinki.fi)\n\nFor questions related to the recruitment system, please contact HR Services via recruitment@helsinki.fi\n\nWhy Finland and Helsinki\n\n· Why Finland is a great place to live and work: https://www.helsinki.fi/en/about-us/careers/why-finland\n\n· 10 reasons to work in Helsinki: https://www.helsinki.fi/en/about-us/careers/why-helsinki\n\n· Support for international staff: https://www.helsinki.fi/en/about-us/careers/welcome\n\n· International House Helsinki: https://ihhelsinki.fi\n\n· Welcome to Helsinki: https://welcome.hel.fi/\n\nAbout us:\n\nThe Faculty of Agriculture and Forestry is located on the Viikki campus. The mission of the faculty is to promote the sustainable use of renewable natural resources through scientific research and research-based teaching. We focus on agricultural and forest sciences, food and nutrition, microbiology, as well as on economics and management. We cover the full natural resource chain from farm to fork, the entire field of forest sciences from soil chemistry to marketing, as well as the environmental effects of related activities. Graduates from the Faculty of Agriculture and Forestry are versatile experts in agriculture and food and forest sectors. www.helsinki.fi/en/faculty-of-agriculture-and-forestry",
+   "links": [
+    "https://www.helsinki.fi/en/about-us/careers/why-finland",
+    "https://www.helsinki.fi/en/about-us/careers/why-helsinki",
+    "https://www.helsinki.fi/en/about-us/careers/welcome",
+    "https://ihhelsinki.fi/",
+    "https://welcome.hel.fi/",
+    "http://www.helsinki.fi/en/faculty-of-agriculture-and-forestry"
+   ],
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "ejm:13110",
+   "source": "ejm",
+   "institution": "Bocconi University",
+   "title": "1 Post-Doc Researcher - Bocconi University - IGIER Research Center",
+   "location": "Milano, IT",
+   "continent": "Europe",
+   "fields": [
+    "Experimental Economics",
+    "Finance",
+    "Behavioral Economics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-01-30",
+   "posted": "2026-12-12",
+   "url": "https://econjobmarket.org/positions/13110",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-12"
   },
   {
    "id": "joe:111477855",
@@ -12067,34 +12074,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-09"
-  },
-  {
-   "id": "joe:111478070",
-   "source": "joe",
-   "institution": "Korea Energy Economics Institute",
-   "title": "Associate Research Fellow",
-   "location": "Ulsan, Korea, Republic Of",
-   "continent": "Asia",
-   "fields": [
-    "C Mathematical and Quantitative Methods",
-    "D Microeconomics",
-    "E Macroeconomics and Monetary Economics",
-    "F International Economics",
-    "G Financial Economics",
-    "H Public Economics",
-    "L Industrial Organization",
-    "Q Agricultural and Natural Resource Economics; Environmental and Ecological Economics",
-    "R Urban, Rural, Regional, Real Estate, and Transportation Economics"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-12-11",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478070",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-10-06"
   },
   {
    "id": "joe:111478586",
@@ -24426,40 +24405,58 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13110",
+   "id": "ejm:12981",
    "source": "ejm",
-   "institution": "Economics, Bocconi University",
-   "title": "Postdoctoral Scholar, Behavioral Economics/Experimental Economics/Finance",
-   "location": "Milano, IT",
+   "institution": "Various departments, ZEW - Leibniz Centre for European Economic Research",
+   "title": "Postdoctoral Scholar, Applied microeconomics/Experimental Economics/Organizational Behavior",
+   "location": "Mannheim, DE",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-01-30",
-   "posted": "2026-12-12",
-   "url": "https://econjobmarket.org/positions/13110",
+   "deadline": "2026-12-06",
+   "posted": "2026-11-05",
+   "url": "https://econjobmarket.org/positions/12981",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-11-05"
   },
   {
-   "id": "ejm:13107",
+   "id": "ejm:12986",
    "source": "ejm",
-   "institution": "Department of Economics, National University of Singapore",
-   "title": "Postdoctoral Scholar, Microeconomic theory",
-   "location": "Singapore, SG",
-   "continent": "Asia",
+   "institution": "Faculty of Management and Business, Tampere University",
+   "title": "Postdoctoral Scholar, Economics",
+   "location": "Tampere, FI",
+   "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-01-15",
-   "posted": "2026-12-12",
-   "url": "https://econjobmarket.org/positions/13107",
+   "deadline": "2026-12-13",
+   "posted": "2026-11-09",
+   "url": "https://econjobmarket.org/positions/12986",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-11-06"
+  },
+  {
+   "id": "ejm:13023",
+   "source": "ejm",
+   "institution": "Frankfurt School of Finance & Management",
+   "title": "Assistant Professor, Finance",
+   "location": "Frankfurt Am Main, DE",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-30",
+   "posted": "2026-11-17",
+   "url": "https://econjobmarket.org/positions/13023",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-15"
   }
  ]
 }
