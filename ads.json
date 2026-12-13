@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-12T08:25:41Z",
+ "generated_at": "2026-12-13T02:18:05Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 255,
-   "site_listing": 244,
-   "site_extra": 3,
-   "not_live": 6,
+   "count": 254,
+   "site_listing": 242,
+   "site_extra": 2,
+   "not_live": 7,
    "dead": 0
   },
   "joe": {
@@ -5748,8 +5748,13 @@
    "section": null,
    "deadline": "2026-12-23",
    "posted": "2026-11-28",
-   "url": "https://econjobmarket.org/positions/13088",
-   "link_status": "ok",
+   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13088",
+   "link_status": "not_live",
+   "source_url": "https://econjobmarket.org/positions/13088",
+   "text": "The Department of Economics at Ca’ Foscari University of Venice invites expressions of interest for a fixed-term postdoctoral position in talent economics within the newly established Venice Talent Lab.\n\nThe appointment is for two years, starting in Fall 2027 or earlier depending on the candidate's availability.\n\nApplicants should demonstrate strong potential for high-impact research in talent economics. Candidates from neighboring fields—such as innovation, education, or labor economics—will also be considered, provided they show a clear commitment to developing a research agenda on the economics of talent.\n\nThe successful candidate will focus primarily on research, splitting their time between independent projects and collaborative research activities aligned with the priorities of the Venice Talent Lab. They will benefit from access to unique datasets and opportunities to design and conduct field experiments, through the Lab’s partnership with the Global Talent Fund. They will contribute to expanding the department’s expertise in talent economics and building a vibrant research community within the Lab.\n\nUnder current Italian regulations, candidates must hold a PhD by the start date. There are no nationality restrictions, and proficiency in Italian is not required. Ca’ Foscari University is an equal opportunity employer and is committed to increasing the representation of women among its researchers.\n\nLocated in the historic center of Venice, the Department of Economics offers selective undergraduate, graduate, and PhD programs. Our faculty conducts policy-relevant research across a broad range of fields, and the Italian Ministry of University and Research designated the department a “Department of Excellence” for the 2023–2027 period.\n\nCompensation is competitive with leading European institutions, and the position carries no mandatory teaching duties (though optional teaching opportunities are available). Under current Italian tax law, researchers relocating from abroad may also qualify for a substantial income tax exemption lasting 6 to 12 years, depending on individual circumstances.\n\nApplications must be submitted via Econ Job Market by December 23, 2026, and should include:\n\n• A cover letter\n\n• A curriculum vitae\n\n• A job market paper\n\n• Up to two additional working papers or publications (optional)\n\n• Three letters of recommendation\n\nThe Hiring Committee will conduct virtual interviews between December 21 and December 23, 2026.\n\nFor further information regarding the position, please contact the Hiring Committee at recruiting.dec@unive.it.",
+   "links": [
+    "https://www.globtalent.org/news/venice-talent-lab"
+   ],
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-28"
@@ -24455,24 +24460,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-12"
-  },
-  {
-   "id": "ejm:13019",
-   "source": "ejm",
-   "institution": "Nyenrode Business Universiteit",
-   "title": "Assistant Professor/Associate Professor/Full Professor, Economics",
-   "location": "Breukelen, NL",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-11-28",
-   "posted": "2026-11-13",
-   "url": "https://econjobmarket.org/positions/13019",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-13"
   }
  ]
 }
