@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-13T19:29:25Z",
+ "generated_at": "2026-12-14T10:12:43Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 255,
-   "site_listing": 243,
-   "site_extra": 3,
-   "not_live": 7,
+   "count": 252,
+   "site_listing": 241,
+   "site_extra": 8,
+   "not_live": 6,
    "dead": 0
   },
   "joe": {
@@ -1475,52 +1475,6 @@
    "first_seen": "2026-09-29"
   },
   {
-   "id": "ejm:12725",
-   "source": "ejm",
-   "institution": "Aarhus University",
-   "title": "Post-Doctoral Fellowships in Economics of Education",
-   "location": "Aarhus, DK",
-   "continent": "Europe",
-   "fields": [
-    "Health; Education; Welfare"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12725",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
-  },
-  {
-   "id": "ejm:12727",
-   "source": "ejm",
-   "institution": "Aarhus University",
-   "title": "Post-Doc in Energy Economics, the Climate and the Green Energy Transition",
-   "location": "Aarhus, DK",
-   "continent": "Europe",
-   "fields": [
-    "Econometrics",
-    "Environmental; Energy; Ag. Econ",
-    "Finance"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12727",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
-  },
-  {
    "id": "ejm:12728",
    "source": "ejm",
    "institution": "Özyeğin University",
@@ -1543,74 +1497,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ejm:12729",
-   "source": "ejm",
-   "institution": "Aarhus University",
-   "title": "Post-Doctoral Fellowship in Econometrics",
-   "location": "Aarhus, DK",
-   "continent": "Europe",
-   "fields": [
-    "Econometrics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12729",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
-  },
-  {
-   "id": "ejm:12730",
-   "source": "ejm",
-   "institution": "Aarhus University",
-   "title": "Post-Doc in the Automation and Labor Market in the Global Economy",
-   "location": "Aarhus, DK",
-   "continent": "Europe",
-   "fields": [
-    "International Trade",
-    "Labor; Demographic Economics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12730",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
-  },
-  {
-   "id": "ejm:12732",
-   "source": "ejm",
-   "institution": "Aarhus University",
-   "title": "Post-Doctoral Fellowship in Microeconomic Theory/Decision Theory",
-   "location": "Aarhus, DK",
-   "continent": "Europe",
-   "fields": [
-    "Decision Sciences",
-    "Microeconomic theory"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12732",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
   },
   {
    "id": "ejm:12734",
@@ -3273,28 +3159,6 @@
    "first_seen": "2026-10-24"
   },
   {
-   "id": "ejm:12921",
-   "source": "ejm",
-   "institution": "Aarhus University",
-   "title": "Assistant Professorship in Finance",
-   "location": "Aarhus, DK",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-10-24",
-   "url": "https://econjobmarket.org/positions/12921",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-24"
-  },
-  {
    "id": "ejm:12922",
    "source": "ejm",
    "institution": "Pontificia Universidad Católica de Chile",
@@ -3959,29 +3823,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-06"
-  },
-  {
-   "id": "ejm:12992",
-   "source": "ejm",
-   "institution": "University of Sydney",
-   "title": "Lecturer/Senior Lecturer (Assistant Professor) Finance",
-   "location": "Darlington, AU",
-   "continent": "Oceania",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Lecturer",
-    "Senior Lecturer"
-   ],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-11-09",
-   "url": "https://econjobmarket.org/positions/12992",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-09"
   },
   {
    "id": "ejm:12993",
@@ -6014,40 +5855,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-12"
-  },
-  {
-   "id": "ejm:13108",
-   "source": "ejm",
-   "institution": "University of Helsinki",
-   "title": "Postdoctoral researcher in Natural capital economics and modelling",
-   "location": "Helsinki, FI",
-   "continent": "Europe",
-   "fields": [
-    "Environmental; Energy; Ag. Econ",
-    "Other",
-    "Statistics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2027-02-09",
-   "posted": "2026-12-12",
-   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13108",
-   "link_status": "not_live",
-   "source_url": "https://econjobmarket.org/positions/13108",
-   "text": "The Department of Economics and Management at Faculty of Agriculture and Forestry, University of Helsinki invites applications for a Postdoctoral Researcher position within the project “From Finnish Biodiversity to Global Insights: Building the Future of Data-Based Natural Capital Assessment (ECO²)”, funded by the Jane and Aatos Erkko Foundation. The fixed-term position is for three years with a start date no earlier than September 2027. A six-month probationary period applies. We are looking for an outstanding and motivated researcher to contribute to cutting-edge research at the interface of ecology, natural capital assessment, and environmental economics.\n\nProject description\n\nECO2-project develops a science-based, data-driven frameworks for quantifying the value of biodiversity and natural capital by integrating ecological processes with economic analysis. It builds on Finland’s unique long-term ecological datasets with socioeconomic, land-use, demographic, and public health records to identify how biodiversity influences ecosystem functioning, economic activity, carbon sequestration, human well-being, and ecosystem services. The project studies how biodiversity generates economic value and how these benefits and costs are distributed across regions and social groups. It will also create tools for evaluating and prioritizing conservation, restoration, and ecological compensation policies based on both ecological effectiveness and economic efficiency.\n\nTasks\n\nThe successful candidate will contribute to the project's economic analyses and to the development of research tools and analytical frameworks in close collaboration with environmental economists, ecologists, and data scientists. The work involves developing spatially explicit dynamic simulation and optimization models, integrating ecological and socioeconomic data, and analysing model outputs to assess the impacts of environmental change and policy interventions on biodiversity, natural capital, and societal well-being. The task will also include supervision of a starting PhD researcher.\n\nThe position combines interdisciplinary collaboration with scientific independence. The successful candidate will work closely with experts from multiple disciplines while taking a leading role in developing her/his own research agenda within the broader objectives of the project.\n\nRequired qualifications and skills\n\n· A PhD in environmental and resource economics, other fields of economics or a related field such as systems analysis, statistics, or mathematics.\n\n· Proven skills in mathematical modelling, numerical analysis, and quantitative methods.\n\n· Prior experience in the development and analysis of bioeconomic or integrated assessment models addressing resource-use, land-use, biodiversity, or climate-related questions is considered an asset.\n\n· Experience in developing and using scenarios (e.g. the shared socioeconomic pathways) as tools is considered an asset\n\n· Proven ability to work effectively in interdisciplinary teams and contribute to joint research outputs.\n\n· Capacity to develop an independent research agenda that supports both the project objectives and long-term academic career development.\n\nWhat we offer\n\nThe main research environment is the multidisciplinary ECO² project, which brings together researchers from the University of Helsinki's Faculty of Agriculture and Forestry, Faculty of Biological and Environmental Sciences, and Faculty of Science, as well as Aalto University. The position provides an outstanding opportunity to advance the scientific foundations of biodiversity valuation through methodological innovation that integrates ecological processes, natural capital, and economic analysis. In addition, the research networks of the University of Helsinki including Helsinki Institute of Sustainability Science and the Helsinki Graduate School of Economics offer vibrant academic environments for collaboration, discussions and professional development.\n\nTerms of employment\n\nThe salary of the postdoctoral researcher will be based on level 5 of the requirement level chart for teaching and research personnel at the University of Helsinki. In addition, the appointee will be paid a salary component based on personal performance. The starting salary is typically around 3 700–3 900 euros per month depending on the appointee’s qualifications and experience. The appointee is expected to reside in Finland while employed by the University of Helsinki. The position is based at the Department of Economics and Management on the Viikki Campus of the University of Helsinki.\n\nHow to apply\n\nTo apply for the position please attach the following documents to your application as a single PDF file (in Finnish or English). Please submit your application via the University of Helsinki recruitment portal:\n\n1. A motivation letter (max 1 page)\n\n2. A description detailing the relevant knowledge and experience that you have accumulated in relation to the position (max 1 page)\n\n3. A curriculum vitae (CV) including the list of publications and contact information for two referees\n\nIf you need help with the recruitment portal, please contact recruitment@helsinki.fi and mention the title of the job in the message subject.\n\nDeadline for applications is 10.2.2027 (at 23.59 EET)\n\nFurther information\n\nFor further information about the position, please contact: Professor Kari Hyytiäinen (kari.hyytiainen@helsinki.fi)\n\nFor questions related to the recruitment system, please contact HR Services via recruitment@helsinki.fi\n\nWhy Finland and Helsinki\n\n· Why Finland is a great place to live and work: https://www.helsinki.fi/en/about-us/careers/why-finland\n\n· 10 reasons to work in Helsinki: https://www.helsinki.fi/en/about-us/careers/why-helsinki\n\n· Support for international staff: https://www.helsinki.fi/en/about-us/careers/welcome\n\n· International House Helsinki: https://ihhelsinki.fi\n\n· Welcome to Helsinki: https://welcome.hel.fi/\n\nAbout us:\n\nThe Faculty of Agriculture and Forestry is located on the Viikki campus. The mission of the faculty is to promote the sustainable use of renewable natural resources through scientific research and research-based teaching. We focus on agricultural and forest sciences, food and nutrition, microbiology, as well as on economics and management. We cover the full natural resource chain from farm to fork, the entire field of forest sciences from soil chemistry to marketing, as well as the environmental effects of related activities. Graduates from the Faculty of Agriculture and Forestry are versatile experts in agriculture and food and forest sectors. www.helsinki.fi/en/faculty-of-agriculture-and-forestry",
-   "links": [
-    "https://www.helsinki.fi/en/about-us/careers/why-finland",
-    "https://www.helsinki.fi/en/about-us/careers/why-helsinki",
-    "https://www.helsinki.fi/en/about-us/careers/welcome",
-    "https://ihhelsinki.fi/",
-    "https://welcome.hel.fi/",
-    "http://www.helsinki.fi/en/faculty-of-agriculture-and-forestry"
-   ],
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-13"
   },
   {
    "id": "ejm:13110",
@@ -24405,58 +24212,148 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:12981",
+   "id": "ejm:13108",
    "source": "ejm",
-   "institution": "Various departments, ZEW - Leibniz Centre for European Economic Research",
-   "title": "Postdoctoral Scholar, Applied microeconomics/Experimental Economics/Organizational Behavior",
-   "location": "Mannheim, DE",
+   "institution": "Faculty of Agriculture and Forestry, University of Helsinki",
+   "title": "Postdoctoral Scholar, Environmental; Energy; Ag. Econ/Statistics",
+   "location": "Helsinki, FI",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2026-12-06",
-   "posted": "2026-11-05",
-   "url": "https://econjobmarket.org/positions/12981",
+   "deadline": "2027-02-09",
+   "posted": "2026-12-14",
+   "url": "https://econjobmarket.org/positions/13108",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-11-05"
+   "first_seen": "2026-12-13"
   },
   {
-   "id": "ejm:12986",
+   "id": "ejm:12921",
    "source": "ejm",
-   "institution": "Faculty of Management and Business, Tampere University",
-   "title": "Postdoctoral Scholar, Economics",
-   "location": "Tampere, FI",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-13",
-   "posted": "2026-11-09",
-   "url": "https://econjobmarket.org/positions/12986",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-06"
-  },
-  {
-   "id": "ejm:13023",
-   "source": "ejm",
-   "institution": "Frankfurt School of Finance & Management",
+   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
    "title": "Assistant Professor, Finance",
-   "location": "Frankfurt Am Main, DE",
+   "location": "Aarhus, DK",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2026-11-30",
-   "posted": "2026-11-17",
-   "url": "https://econjobmarket.org/positions/13023",
+   "deadline": "2026-12-14",
+   "posted": "2026-10-24",
+   "url": "https://econjobmarket.org/positions/12921",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-11-15"
+   "first_seen": "2026-10-24"
+  },
+  {
+   "id": "ejm:12725",
+   "source": "ejm",
+   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
+   "title": "Postdoctoral Scholar, Health; Education; Welfare",
+   "location": "Aarhus, DK",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-14",
+   "posted": "2026-09-30",
+   "url": "https://econjobmarket.org/positions/12725",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-30"
+  },
+  {
+   "id": "ejm:12727",
+   "source": "ejm",
+   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
+   "title": "Postdoctoral Scholar, Econometrics/Environmental; Energy; Ag. Econ/Finance",
+   "location": "Aarhus, DK",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-14",
+   "posted": "2026-09-30",
+   "url": "https://econjobmarket.org/positions/12727",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-30"
+  },
+  {
+   "id": "ejm:12729",
+   "source": "ejm",
+   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
+   "title": "Postdoctoral Scholar, Econometrics",
+   "location": "Aarhus, DK",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-14",
+   "posted": "2026-09-30",
+   "url": "https://econjobmarket.org/positions/12729",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-30"
+  },
+  {
+   "id": "ejm:12730",
+   "source": "ejm",
+   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
+   "title": "Postdoctoral Scholar, International Trade/Labor; Demographic Economics",
+   "location": "Aarhus, DK",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-14",
+   "posted": "2026-09-30",
+   "url": "https://econjobmarket.org/positions/12730",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-30"
+  },
+  {
+   "id": "ejm:12732",
+   "source": "ejm",
+   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
+   "title": "Postdoctoral Scholar, Decision Sciences/Microeconomic theory",
+   "location": "Aarhus, DK",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-14",
+   "posted": "2026-09-30",
+   "url": "https://econjobmarket.org/positions/12732",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-30"
+  },
+  {
+   "id": "ejm:12992",
+   "source": "ejm",
+   "institution": "Business School, University of Sydney",
+   "title": "Lecturer/Senior Lecturer, Finance",
+   "location": "Darlington, AU",
+   "continent": "Oceania",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-14",
+   "posted": "2026-11-09",
+   "url": "https://econjobmarket.org/positions/12992",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-09"
   }
  ]
 }
