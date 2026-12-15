@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-14T10:12:43Z",
+ "generated_at": "2026-12-15T07:56:12Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 252,
-   "site_listing": 241,
-   "site_extra": 8,
-   "not_live": 6,
+   "count": 246,
+   "site_listing": 234,
+   "site_extra": 9,
+   "not_live": 7,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 852
+   "count": 855
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -577,29 +577,6 @@
    "first_seen": "2026-08-30"
   },
   {
-   "id": "ejm:12603",
-   "source": "ejm",
-   "institution": "University of Toronto",
-   "title": "Associate Professor/Professor of Economics",
-   "location": "Toronto, CA",
-   "continent": "North America",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2027-02-26",
-   "posted": "2026-09-04",
-   "url": "https://econjobmarket.org/positions/12603",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-09-05"
-  },
-  {
    "id": "ejm:12605",
    "source": "ejm",
    "institution": "Northwestern University",
@@ -621,30 +598,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-08-30"
-  },
-  {
-   "id": "ejm:12610",
-   "source": "ejm",
-   "institution": "Australian National University",
-   "title": "Lecturer/Senior Lecturer in Economics",
-   "location": "The Australian National University, AU",
-   "continent": "Oceania",
-   "fields": [
-    "Econometrics",
-    "Any field"
-   ],
-   "position_types": [
-    "Lecturer",
-    "Senior Lecturer"
-   ],
-   "section": null,
-   "deadline": "2026-12-15",
-   "posted": "2026-08-31",
-   "url": "https://econjobmarket.org/positions/12610",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-01"
   },
   {
    "id": "ejm:12612",
@@ -2009,28 +1962,6 @@
    "first_seen": "2026-10-09"
   },
   {
-   "id": "ejm:12787",
-   "source": "ejm",
-   "institution": "Cornell University",
-   "title": "Assistant Professor of Economics and Public Policy",
-   "location": "Ithaca, US",
-   "continent": "North America",
-   "fields": [
-    "Other"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-09",
-   "posted": "2026-10-10",
-   "url": "https://econjobmarket.org/positions/12787",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-10"
-  },
-  {
    "id": "ejm:12789",
    "source": "ejm",
    "institution": "Federal Reserve Bank of Philadelphia",
@@ -2047,32 +1978,6 @@
    "deadline": "2026-12-01",
    "posted": "2026-10-09",
    "url": "https://econjobmarket.org/positions/12789",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-09"
-  },
-  {
-   "id": "ejm:12793",
-   "source": "ejm",
-   "institution": "Federal Reserve Bank of Dallas",
-   "title": "Federal Reserve Bank of Dallas",
-   "location": "Dallas, US",
-   "continent": "North America",
-   "fields": [
-    "Finance",
-    "International Finance/Macro",
-    "Macroeconomics; Monetary",
-    "Any field",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-11-15",
-   "posted": "2026-10-09",
-   "url": "https://econjobmarket.org/positions/12793",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
@@ -2343,30 +2248,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ejm:12835",
-   "source": "ejm",
-   "institution": "Université de Sherbrooke",
-   "title": "Assistant, associate or full professor",
-   "location": "Sherbrooke, CA",
-   "continent": "North America",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-25",
-   "posted": "2026-10-19",
-   "url": "https://econjobmarket.org/positions/12835",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-19"
   },
   {
    "id": "ejm:12836",
@@ -2642,29 +2523,6 @@
    "deadline": "2026-11-20",
    "posted": "2026-10-17",
    "url": "https://econjobmarket.org/positions/12858",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-17"
-  },
-  {
-   "id": "ejm:12859",
-   "source": "ejm",
-   "institution": "University of St Andrews",
-   "title": "Post-Doctoral Research Fellow in Climate- and Macroeconometrics",
-   "location": "St Andrews, GB",
-   "continent": "Europe",
-   "fields": [
-    "Econometrics",
-    "Macroeconomics; Monetary"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-15",
-   "posted": "2026-10-17",
-   "url": "https://econjobmarket.org/positions/12859",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
@@ -3106,32 +2964,6 @@
    "first_seen": "2026-10-24"
   },
   {
-   "id": "ejm:12919",
-   "source": "ejm",
-   "institution": "Indian Institute of Management Bangalore",
-   "title": "IIMB Dorabji Tata School of Undergraduate Studies",
-   "location": "Bangalore, IN",
-   "continent": "Asia",
-   "fields": [
-    "Macroeconomics; Monetary",
-    "Microeconomic theory",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-15",
-   "posted": "2026-10-29",
-   "url": "https://econjobmarket.org/positions/12919",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-25"
-  },
-  {
    "id": "ejm:12920",
    "source": "ejm",
    "institution": "Norges Bank",
@@ -3268,29 +3100,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-30"
-  },
-  {
-   "id": "ejm:12940",
-   "source": "ejm",
-   "institution": "University of Mannheim",
-   "title": "Two Postdoctoral Positions in Industrial Organization",
-   "location": "Mannheim, DE",
-   "continent": "Europe",
-   "fields": [
-    "Industrial Organization",
-    "Microeconomic theory"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-15",
-   "posted": "2026-10-28",
-   "url": "https://econjobmarket.org/positions/12940",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-28"
   },
   {
    "id": "ejm:12941",
@@ -3432,29 +3241,6 @@
    "url": "https://econjobmarket.org/positions/12950",
    "link_status": "ok",
    "predoc": true,
-   "senior": false,
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "ejm:12955",
-   "source": "ejm",
-   "institution": "University of Groningen",
-   "title": "Postdoctoral Researcher in Econometrics and Causal Inference",
-   "location": "Groningen, NL",
-   "continent": "Europe",
-   "fields": [
-    "Econometrics",
-    "Statistics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-15",
-   "posted": "2026-10-30",
-   "url": "https://econjobmarket.org/positions/12955",
-   "link_status": "ok",
-   "predoc": false,
    "senior": false,
    "first_seen": "2026-10-30"
   },
@@ -5789,6 +5575,33 @@
    "first_seen": "2026-12-09"
   },
   {
+   "id": "ejm:13104",
+   "source": "ejm",
+   "institution": "Bruegel",
+   "title": "Economist/Post-doctoral researcher with expertise in tax policy",
+   "location": "Brussels, BE",
+   "continent": "Europe",
+   "fields": [
+    "Public Economics"
+   ],
+   "position_types": [
+    "Other nonacademic"
+   ],
+   "section": null,
+   "deadline": "2027-01-03",
+   "posted": "2026-12-13",
+   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13104",
+   "link_status": "not_live",
+   "source_url": "https://econjobmarket.org/positions/13104",
+   "text": "ECONOMIST/POST-DOCTORAL RESEARCHER WITH EXPERTISE IN TAX POLICY\n\nDeadline for applications**: Sunday 03 January 2027, 23:59 CET Expected starting date:** between March– September 2027\n\nType of contract: one-year employment contract (renewable based on funding availability)\n\nLocation: Brussels, Belgium (on-site and remote work)\n\nBruegel is looking for a post-doctoral researcher, with expertise in Taxation.\n\nThe position can be offered on either a one-year full-time basis or a part-time basis (at least 50%) for up to two years, with the possibility of extension in both cases.\n\nApplicants must hold a valid work permit or to be authorised to work in Belgium and are expected to be based in Brussels or within easy (international) commuting distance.\n\nApplicants must hold a Ph.D. in Economics from a leading university, completed by the start date.\n\nAbout Bruegel\n\nEstablished in 2005, Bruegel is the European think tank that specialises in economics. Bruegel’s mission is to improve the quality of economic policy with open and fact-based research, analysis and debate. Committed to independence, impartiality, openness and excellence, Bruegel offers a stimulating research and policy environment. Researchers contribute to Bruegel’s intellectual community and collaborate with other Fellows and the communication and development teams under the guidance of the Director. The successful candidate will have access to Bruegel’s expansive network to discuss and disseminate research findings and interact with policy makers and other stakeholders.\n\nBruegel leads EUTAX COMP, one of the two branches of the EU Tax Observatory funded by the European Commission. Bringing together seven leading research institutions, EUTAX COMP’s ambition is to become Europe’s leading knowledge hub for evidence-based tax policy, shaping tax systems that strengthen competitiveness, a fair society, and the clean transition. The successful candidate will contribute to this work.\n\nRequirements\n\n• PhD in Economics with specialisation in public economics.\n\n• A tax-focussed research record, ideally centred on economic competitiveness.\n\n• Clear writing in English.\n\n• Ability to present to non-economists.\n\n• Knowledge of the EU tax policy debates is desirable.\n\n• Relevant policy experience is a plus.\n\nWhat Bruegel offers\n\n· An annual gross salary between €80,000 - €100,000 (including 13th month and double holiday pay), for a full-time employment, depending on experience. This amount will be pro-rated for part-time employment;\n\n· Group insurance (hospitalisation and pension scheme), lunch vouchers (max. threshold) and public transport reimbursement;\n\n· A generous leave policy;\n\n· A flexible teleworking policy;\n\n· A small, international and close-knit team in the heart of Brussels.\n\nApplication procedure\n\nTo apply, please submit your application to recruitment@bruegel.org with the subject line: “Economist_Taxation_Policy_Applicant’s name”.\n\nApplications must be submitted by Sunday 03 January 2027 at 23:59 CET\n\nIt must contain the following documents, in one single PDF document (merged):\n\n1. an updated CV,\n\n2. a cover letter (including the candidate’s motivation to work in a European policy think-tank), and\n\n3. a writing sample (for example, a job market paper or a recently published paper)\n\nApplications with missing documents and/or that do not meet the above-mentioned requirements will NOT be considered.\n\nBecause of the high number of applications that we usually receive, we are unfortunately unable to reply to all applicants. Only shortlisted applicants will be contacted within a few weeks.\n\nBruegel is committed to ensure equal opportunities and treatment for all, by ensuring that no job applicant receives less favourable treatment on the grounds of race, colour, nationality, religion, ethnic or national origins, gender, marital status, caring responsibilities, sexual orientation, disability or chronic illness.\n\nBruegel is a European think tank working in the field of international economics. Established in 2005, Bruegel is independent and non-doctrinal. Its mission is to improve the quality of economic policy with open and fact-based research, analysis and debate. We are committed to impartiality, openness and excellence. Bruegel’s membership includes European Member State governments, international corporations and institutions. For more information about Bruegel, please consult: www.bruegel.org",
+   "links": [
+    "http://www.bruegel.org/"
+   ],
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "ejm:13105",
    "source": "ejm",
    "institution": "Krea University",
@@ -5855,6 +5668,30 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "ejm:13108",
+   "source": "ejm",
+   "institution": "University of Helsinki",
+   "title": "Postdoctoral researcher in Natural capital economics and modelling",
+   "location": "Helsinki, FI",
+   "continent": "Europe",
+   "fields": [
+    "Environmental; Energy; Ag. Econ",
+    "Other",
+    "Statistics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-02-09",
+   "posted": "2026-12-14",
+   "url": "https://econjobmarket.org/positions/13108",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-13"
   },
   {
    "id": "ejm:13110",
@@ -7943,6 +7780,29 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "joe:111478703",
+   "source": "joe",
+   "institution": "Cloud Harbor Economics, LLC",
+   "title": "Economist",
+   "location": "Houston, United States; Washington, United States",
+   "continent": "North America",
+   "fields": [
+    "C Mathematical and Quantitative Methods",
+    "D Microeconomics",
+    "H Public Economics",
+    "I Health, Education, and Welfare"
+   ],
+   "position_types": [],
+   "section": "Full-Time Nonacademic",
+   "deadline": "2027-06-30",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478703",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "joe:111477916",
@@ -13866,6 +13726,31 @@
    "first_seen": "2026-10-19"
   },
   {
+   "id": "joe:111478711",
+   "source": "joe",
+   "institution": "Nclusion",
+   "title": "Research Economist",
+   "location": "Palo Alto, United States",
+   "continent": "North America",
+   "fields": [
+    "C1 Econometric and Statistical Methods and Methodology:  General",
+    "C9 Design of Experiments",
+    "D4 Market Structure, Pricing, and Design",
+    "D9 Micro-Based Behavioral Economics",
+    "G4 Behavioral Finance",
+    "O1 Economic Development"
+   ],
+   "position_types": [],
+   "section": "Full-Time Nonacademic",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478711",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "joe:111477761",
    "source": "joe",
    "institution": "NERA",
@@ -16537,7 +16422,7 @@
    "location": "Hammond, United States",
    "continent": "North America",
    "fields": [
-    "M2 Business Economics"
+    "00 00 - Default: Any Field"
    ],
    "position_types": [],
    "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
@@ -23044,6 +22929,27 @@
    "first_seen": "2026-10-23"
   },
   {
+   "id": "joe:111478715",
+   "source": "joe",
+   "institution": "Vanderbilt University",
+   "title": "Senior Lecturer in Health and Society",
+   "location": "Nashville, United States",
+   "continent": "North America",
+   "fields": [
+    "I Health, Education, and Welfare",
+    "O Economic Development, Innovation, Technological Change, and Growth"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-04",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478715",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "joe:111478522",
    "source": "joe",
    "institution": "Vanderbilt University",
@@ -24212,148 +24118,166 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13108",
+   "id": "ejm:13113",
    "source": "ejm",
-   "institution": "Faculty of Agriculture and Forestry, University of Helsinki",
-   "title": "Postdoctoral Scholar, Environmental; Energy; Ag. Econ/Statistics",
-   "location": "Helsinki, FI",
+   "institution": "Department of Economics, City University of London",
+   "title": "Assistant Professor, Economics",
+   "location": "London, GB",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-02-09",
-   "posted": "2026-12-14",
-   "url": "https://econjobmarket.org/positions/13108",
+   "deadline": "2027-01-11",
+   "posted": "2026-12-15",
+   "url": "https://econjobmarket.org/positions/13113",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-15"
   },
   {
-   "id": "ejm:12921",
+   "id": "ejm:12835",
    "source": "ejm",
-   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
-   "title": "Assistant Professor, Finance",
-   "location": "Aarhus, DK",
+   "institution": "Département d'économique, Université de Sherbrooke",
+   "title": "Assistant Professor/Associate Professor/Full Professor, Economics",
+   "location": "Sherbrooke, CA",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-25",
+   "posted": "2026-10-19",
+   "url": "https://econjobmarket.org/positions/12835",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-19"
+  },
+  {
+   "id": "ejm:12859",
+   "source": "ejm",
+   "institution": "University of St Andrews Business School, University of St Andrews",
+   "title": "Postdoctoral Scholar, Econometrics/Macroeconomics; Monetary",
+   "location": "St Andrews, GB",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-10-24",
-   "url": "https://econjobmarket.org/positions/12921",
+   "deadline": "2026-12-15",
+   "posted": "2026-10-17",
+   "url": "https://econjobmarket.org/positions/12859",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-10-24"
+   "first_seen": "2026-10-17"
   },
   {
-   "id": "ejm:12725",
+   "id": "ejm:12610",
    "source": "ejm",
-   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
-   "title": "Postdoctoral Scholar, Health; Education; Welfare",
-   "location": "Aarhus, DK",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12725",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
-  },
-  {
-   "id": "ejm:12727",
-   "source": "ejm",
-   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
-   "title": "Postdoctoral Scholar, Econometrics/Environmental; Energy; Ag. Econ/Finance",
-   "location": "Aarhus, DK",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12727",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
-  },
-  {
-   "id": "ejm:12729",
-   "source": "ejm",
-   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
-   "title": "Postdoctoral Scholar, Econometrics",
-   "location": "Aarhus, DK",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12729",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
-  },
-  {
-   "id": "ejm:12730",
-   "source": "ejm",
-   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
-   "title": "Postdoctoral Scholar, International Trade/Labor; Demographic Economics",
-   "location": "Aarhus, DK",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12730",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
-  },
-  {
-   "id": "ejm:12732",
-   "source": "ejm",
-   "institution": "Department of Economics and Business Economics, School of Business and Social Sciences, Aarhus University",
-   "title": "Postdoctoral Scholar, Decision Sciences/Microeconomic theory",
-   "location": "Aarhus, DK",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12732",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
-  },
-  {
-   "id": "ejm:12992",
-   "source": "ejm",
-   "institution": "Business School, University of Sydney",
-   "title": "Lecturer/Senior Lecturer, Finance",
-   "location": "Darlington, AU",
+   "institution": "Research School of Economics, Australian National University",
+   "title": "Lecturer/Senior Lecturer, Economics",
+   "location": "The Australian National University, AU",
    "continent": "Oceania",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2026-12-14",
-   "posted": "2026-11-09",
-   "url": "https://econjobmarket.org/positions/12992",
+   "deadline": "2026-12-15",
+   "posted": "2026-08-31",
+   "url": "https://econjobmarket.org/positions/12610",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-11-09"
+   "first_seen": "2026-09-01"
+  },
+  {
+   "id": "ejm:12919",
+   "source": "ejm",
+   "institution": "Economics, Indian Institute of Management Bangalore",
+   "title": "Assistant Professor/Associate Professor/Full Professor, Applied microeconomics/Macroeconomics; Monetary/Microeconomic theory",
+   "location": "Bangalore, IN",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-15",
+   "posted": "2026-10-29",
+   "url": "https://econjobmarket.org/positions/12919",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-25"
+  },
+  {
+   "id": "ejm:12940",
+   "source": "ejm",
+   "institution": "Department of Economics, University of Mannheim",
+   "title": "Postdoctoral Scholar, Industrial Organization/Microeconomic theory",
+   "location": "Mannheim, DE",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-15",
+   "posted": "2026-10-28",
+   "url": "https://econjobmarket.org/positions/12940",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-28"
+  },
+  {
+   "id": "ejm:12955",
+   "source": "ejm",
+   "institution": "Faculty of Economics and Business, University of Groningen",
+   "title": "Postdoctoral Scholar, Econometrics/Statistics",
+   "location": "Groningen, NL",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-15",
+   "posted": "2026-10-30",
+   "url": "https://econjobmarket.org/positions/12955",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-30"
+  },
+  {
+   "id": "ejm:12787",
+   "source": "ejm",
+   "institution": "Economics, Cornell University",
+   "title": "Assistant Professor, Economics",
+   "location": "Ithaca, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-09",
+   "posted": "2026-10-10",
+   "url": "https://econjobmarket.org/positions/12787",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-10"
+  },
+  {
+   "id": "ejm:12793",
+   "source": "ejm",
+   "institution": "Federal Reserve Bank of Dallas",
+   "title": "Economist / Senior Economist",
+   "location": "Dallas, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-15",
+   "posted": "2026-10-09",
+   "url": "https://econjobmarket.org/positions/12793",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-09"
   }
  ]
 }
