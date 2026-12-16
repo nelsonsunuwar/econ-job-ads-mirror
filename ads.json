@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-16T04:51:23Z",
+ "generated_at": "2026-12-16T20:01:39Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 242,
-   "site_listing": 230,
-   "site_extra": 5,
-   "not_live": 7,
+   "count": 245,
+   "site_listing": 231,
+   "site_extra": 6,
+   "not_live": 9,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 855
+   "count": 854
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -4282,28 +4282,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "ejm:13035",
-   "source": "ejm",
-   "institution": "University of Helsinki",
-   "title": "Postdoctoral researcher in applied microeconometrics research",
-   "location": "Helsinki, FI",
-   "continent": "Europe",
-   "fields": [
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-15",
-   "posted": "2026-11-18",
-   "url": "https://econjobmarket.org/positions/13035",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "ejm:13036",
    "source": "ejm",
    "institution": "Korea Institute for Industrial Economics & Trade",
@@ -4936,28 +4914,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "id": "ejm:13070",
-   "source": "ejm",
-   "institution": "Hamburg University",
-   "title": "Senior Lecturer in Empirical Macroeconomics and Economic Policy",
-   "location": "Hamburg, DE",
-   "continent": "Europe",
-   "fields": [
-    "Other"
-   ],
-   "position_types": [
-    "Senior Lecturer"
-   ],
-   "section": null,
-   "deadline": "2026-12-02",
-   "posted": "2026-11-26",
-   "url": "https://econjobmarket.org/positions/13070",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "ejm:13072",
    "source": "ejm",
    "institution": "Universidad de San Andrés",
@@ -4994,8 +4950,7 @@
    ],
    "position_types": [
     "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
+    "Associate Professor"
    ],
    "section": null,
    "deadline": "2026-12-31",
@@ -5716,6 +5671,101 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "ejm:13111",
+   "source": "ejm",
+   "institution": "University of Cyprus",
+   "title": "Academic positions at the rank of Lecturer or Assistant Professor",
+   "location": "Nicosia, CY",
+   "continent": "Europe",
+   "fields": [
+    "Finance",
+    "Accounting"
+   ],
+   "position_types": [
+    "Other academic"
+   ],
+   "section": null,
+   "deadline": "2027-03-01",
+   "posted": "2026-12-15",
+   "url": "https://econjobmarket.org/positions/13111",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ejm:13113",
+   "source": "ejm",
+   "institution": "City University of London",
+   "title": "Lecturer in Economics",
+   "location": "London, GB",
+   "continent": "Europe",
+   "fields": [
+    "Any field"
+   ],
+   "position_types": [
+    "Assistant Professor"
+   ],
+   "section": null,
+   "deadline": "2027-01-11",
+   "posted": "2026-12-15",
+   "url": "https://econjobmarket.org/positions/13113",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "ejm:13114",
+   "source": "ejm",
+   "institution": "University of Cambridge",
+   "title": "Research Assistant/Associate in Empirical Finance (Fixed Term) - CERF",
+   "location": "Cambridge, GB",
+   "continent": "Europe",
+   "fields": [
+    "Finance"
+   ],
+   "position_types": [
+    "Research Assistant"
+   ],
+   "section": null,
+   "deadline": "2027-02-09",
+   "posted": "2026-12-15",
+   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13114",
+   "link_status": "not_live",
+   "source_url": "https://econjobmarket.org/positions/13114",
+   "text": "Cambridge Judge Business School leverages the power of academia for real world impact to transform individuals, organisations and society. Since 1990, Cambridge Judge has forged a reputation as a centre of rigorous thinking and high-impact transformative education, situated within one of the world's most prestigious research universities, and in the heart of the Cambridge Cluster, the most successful technology entrepreneurship cluster in Europe.\n\nWe are looking to recruit a Research Assistant/Associate to work at the Cambridge Endowment for Research in Finance (CERF) based in Central Cambridge at the University of Cambridge Judge Business School. CERF was founded in 2001 as an independent endowment in the University of Cambridge. The formal objective of CERF is to promote research within the University into all aspects of finance, financial institutions and financial markets, and their relationship with economic behaviour and performance. We consider all areas in finance, and in particular, we welcome applications from candidates with an interest in foreign exchange.\n\nYou will be expected to conduct empirical finance research in areas such as corporate finance, asset pricing, banking, market microstructure, asset management, behavioural or alternative finance. This will include developing research objectives and proposals, conducting individual and collaborative research projects, presenting your research to members of the Cambridge Finance research community and publishing your research in journals of the highest international standard. In addition, you will liaise with colleagues across the Cambridge Finance community, attend weekly CERF meetings and regular seminars and build a network of contacts.\n\nYou should have a PhD in finance, or closely relevant field, and should be able to demonstrate a strong commitment to research and publications in refereed academic journals. Good time management and planning skills with a commitment to delivery are a pre-requisite of this role. In addition, you should be an enthusiastic team member who is driven and committed.\n\nPlease submit your online application form along with a cover letter, your CV, a statement covering your research (including research proposal for the next couple of years), your teaching expertise, a job market paper, and the names and contact details of three referees. Three references will be requested for candidates who are shortlisted for an interview.\n\nSalary is competitive, at a starting salary to be confirmed on offer of appointment. Salary scale is Grade 5 before PhD is awarded and Grade 7 after your PhD award. There is additional research funding of up to £10,000 over the 2- year term. Cases for higher salary may be submitted for exceptional candidates where there is a proof of offer (s) from other employers. Subsidised accommodation and other benefits are available.\n\nThis is a fixed term appointment for two years. The starting date is negotiable but should be no later than 1 October 2027.\n\nInterviews are planned for 22 and 23 February 2027.",
+   "links": [],
+   "predoc": true,
+   "senior": false,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ejm:13115",
+   "source": "ejm",
+   "institution": "University of Cambridge",
+   "title": "Research Assistant/Associate in Theoretical Finance (Fixed Term) - CERF",
+   "location": "Cambridge, GB",
+   "continent": "Europe",
+   "fields": [
+    "Finance"
+   ],
+   "position_types": [
+    "Research Assistant"
+   ],
+   "section": null,
+   "deadline": "2027-02-09",
+   "posted": "2026-12-15",
+   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13115",
+   "link_status": "not_live",
+   "source_url": "https://econjobmarket.org/positions/13115",
+   "text": "Cambridge Judge Business School leverages the power of academia for real world impact to transform individuals, organisations and society. Since 1990, Cambridge Judge has forged a reputation as a centre of rigorous thinking and high-impact transformative education, situated within one of the world's most prestigious research universities, and in the heart of the Cambridge Cluster, the most successful technology entrepreneurship cluster in Europe.\n\nWe are looking to recruit a Research Assistant/Associate to work at the Cambridge Endowment for Research in Finance (CERF) based in Central Cambridge at the University of Cambridge Judge Business School. CERF was founded in 2001 as an independent endowment in the University of Cambridge. The formal objective of CERF is to promote research within the University into all aspects of finance, financial institutions and financial markets, and their relationship with economic behaviour and performance.\n\nYou will be expected to conduct theoretical finance research in areas such as corporate finance, asset pricing, banking, market microstructure, asset management, behavioural or alternative finance. This will include developing research objectives and proposals, conducting individual and collaborative research projects, presenting your research to members of the Cambridge Finance research community and publishing your research in journals of the highest international standard. In addition, you will liaise with colleagues across the Cambridge Finance community, attend weekly CERF meetings and regular seminars and build a network of contacts.\n\nYou should have a PhD in finance, or closely relevant field, and should be able to demonstrate a strong commitment to research and publications in refereed academic journals. Good time management and planning skills with a commitment to delivery are a pre-requisite of this role. In addition, you should be an enthusiastic team member who is driven and committed.\n\nPlease submit your online application form along with a cover letter, your CV, a statement covering your research (including research proposal for the next couple of years), your teaching expertise, a job market paper, and the names and contact details of three referees. Three references will be requested for candidates who are shortlisted for an interview.\n\nSalary is competitive, at a starting salary to be confirmed on offer of appointment. Salary scale is Grade 5 before PhD is awarded and Grade 7 after your PhD award. There is additional research funding of up to £10,000 over the 2- year term. Cases for higher salary may be submitted for exceptional candidates where there is a proof of offer (s) from other employers. Subsidised accommodation and other benefits are available.\n\nThis is a fixed term appointment for two years.\n\nThe starting date is negotiable but should be no later than 1 October 2027.\n\nInterviews are planned for 24 February 2027.",
+   "links": [],
+   "predoc": true,
+   "senior": false,
+   "first_seen": "2026-12-16"
   },
   {
    "id": "joe:111477855",
@@ -8012,6 +8062,28 @@
    "first_seen": "2026-10-09"
   },
   {
+   "id": "joe:111478719",
+   "source": "joe",
+   "institution": "Colorado State University",
+   "title": "Department Head and Professor",
+   "location": "Fort Collins, United States",
+   "continent": "North America",
+   "fields": [
+    "00 00 - Default: Any Field",
+    "Q0 General",
+    "R0 General"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-12",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478719",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "joe:111477608",
    "source": "joe",
    "institution": "Columbia Business School",
@@ -9661,49 +9733,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-09-18"
-  },
-  {
-   "id": "joe:111478207",
-   "source": "joe",
-   "institution": "Federal Reserve Bank of Dallas",
-   "title": "Economist / Senior Economist",
-   "location": "Dallas, United States",
-   "continent": "North America",
-   "fields": [
-    "Q4 Energy"
-   ],
-   "position_types": [],
-   "section": "Full-Time Nonacademic",
-   "deadline": "2026-11-15",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478207",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "joe:111478208",
-   "source": "joe",
-   "institution": "Federal Reserve Bank of Dallas",
-   "title": "Economists / Senior Economists",
-   "location": "Dallas, United States",
-   "continent": "North America",
-   "fields": [
-    "D Microeconomics",
-    "E Macroeconomics and Monetary Economics",
-    "F International Economics",
-    "G Financial Economics"
-   ],
-   "position_types": [],
-   "section": "Full-Time Nonacademic",
-   "deadline": "2026-11-15",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478208",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-10-15"
   },
   {
    "id": "joe:111478422",
@@ -14426,7 +14455,7 @@
    ],
    "position_types": [],
    "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-12-01",
+   "deadline": null,
    "posted": null,
    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478661",
    "predoc": false,
@@ -15456,28 +15485,6 @@
    "senior": true,
    "link_status": "ok",
    "first_seen": "2026-10-06"
-  },
-  {
-   "id": "joe:111478328",
-   "source": "joe",
-   "institution": "RAND",
-   "title": "Economist",
-   "location": "Santa Monica, United States; Arlington, United States; Pittsburgh, United States; Boston, United States",
-   "continent": "North America",
-   "fields": [
-    "F5 International Relations, National Security, and International Political Economy",
-    "I1 Health",
-    "I2 Education and Research Institutions"
-   ],
-   "position_types": [],
-   "section": "Full-Time Nonacademic",
-   "deadline": "2026-11-16",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478328",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-10-26"
   },
   {
    "id": "joe:111478254",
@@ -18864,26 +18871,6 @@
    "first_seen": "2026-10-30"
   },
   {
-   "id": "joe:111478245",
-   "source": "joe",
-   "institution": "Tulane University",
-   "title": "Visiting Faculty Fellow",
-   "location": "New Orleans, United States",
-   "continent": "North America",
-   "fields": [
-    "00 00 - Default: Any Field"
-   ],
-   "position_types": [],
-   "section": "US: Other Academic (Visiting or Temporary)",
-   "deadline": "2026-12-15",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478245",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-10-19"
-  },
-  {
    "id": "joe:111478540",
    "source": "joe",
    "institution": "U.S. Department of Justice",
@@ -20272,6 +20259,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-22"
+  },
+  {
+   "id": "joe:111478743",
+   "source": "joe",
+   "institution": "University of Chicago",
+   "title": "Professor and Director",
+   "location": "United States",
+   "continent": "North America",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-02-15",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478743",
+   "predoc": false,
+   "senior": true,
+   "link_status": "ok",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "joe:111478543",
@@ -24014,6 +24021,26 @@
    "first_seen": "2026-10-08"
   },
   {
+   "id": "joe:111478713",
+   "source": "joe",
+   "institution": "Zhejiang University",
+   "title": "Assistant Professor/Associate Professor/ Full Professor/ Postdoc",
+   "location": "Hangzhou, China",
+   "continent": "Asia",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-02-15",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478713",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "joe:111477844",
    "source": "joe",
    "institution": "Zhejiang University",
@@ -24118,18 +24145,18 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13111",
+   "id": "ejm:13117",
    "source": "ejm",
-   "institution": "Department of Accounting and Finance, University of Cyprus",
-   "title": "Lecturer or Assistant Professor",
-   "location": "Nicosia, CY",
+   "institution": "Department of Economics, University of Bern",
+   "title": "Postdoctoral Scholar, Behavioral Economics",
+   "location": "Bern, CH",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-03-01",
-   "posted": "2026-12-15",
-   "url": "https://econjobmarket.org/positions/13111",
+   "deadline": "2027-02-28",
+   "posted": "2026-12-16",
+   "url": "https://econjobmarket.org/positions/13117",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
@@ -24190,22 +24217,40 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "ejm:13113",
+   "id": "ejm:13070",
    "source": "ejm",
-   "institution": "Department of Economics, City University of London",
-   "title": "Assistant Professor, Economics",
-   "location": "London, GB",
+   "institution": "Department of Economics, Hamburg University",
+   "title": "Senior Lecturer, Economics",
+   "location": "Hamburg, DE",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-01-11",
-   "posted": "2026-12-15",
-   "url": "https://econjobmarket.org/positions/13113",
+   "deadline": "2026-12-02",
+   "posted": "2026-11-26",
+   "url": "https://econjobmarket.org/positions/13070",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-11-26"
+  },
+  {
+   "id": "ejm:13035",
+   "source": "ejm",
+   "institution": "Economics, University of Helsinki",
+   "title": "Postdoctoral Scholar, Applied microeconomics",
+   "location": "Helsinki, FI",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-15",
+   "posted": "2026-11-18",
+   "url": "https://econjobmarket.org/positions/13035",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-18"
   }
  ]
 }
