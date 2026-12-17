@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T02:47:27Z",
+ "generated_at": "2026-12-17T11:14:46Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 243,
    "site_listing": 229,
-   "site_extra": 4,
+   "site_extra": 3,
    "not_live": 9,
    "dead": 0
   },
@@ -3611,30 +3611,6 @@
    "first_seen": "2026-11-06"
   },
   {
-   "id": "ejm:12993",
-   "source": "ejm",
-   "institution": "University of Turku",
-   "title": "Professor or Associate/Assistant Professor in Macroeconomics",
-   "location": "Turku, FI",
-   "continent": "Europe",
-   "fields": [
-    "Macroeconomics; Monetary"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-17",
-   "posted": "2026-11-07",
-   "url": "https://econjobmarket.org/positions/12993",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-07"
-  },
-  {
    "id": "ejm:12994",
    "source": "ejm",
    "institution": "Masaryk University",
@@ -4282,28 +4258,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "ejm:13036",
-   "source": "ejm",
-   "institution": "Korea Institute for Industrial Economics & Trade",
-   "title": "Associate Research Fellow (Doctoral)",
-   "location": "Sejong, KR",
-   "continent": "Asia",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-09",
-   "posted": "2026-11-19",
-   "url": "https://econjobmarket.org/positions/13036",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-19"
-  },
-  {
    "id": "ejm:13037",
    "source": "ejm",
    "institution": "University of Milan Bicocca",
@@ -4580,28 +4534,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-23"
-  },
-  {
-   "id": "ejm:13053",
-   "source": "ejm",
-   "institution": "University of Turku",
-   "title": "Postdoctoral Researcher or Senior Researcher",
-   "location": "Turku, FI",
-   "continent": "Europe",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-17",
-   "posted": "2026-11-23",
-   "url": "https://econjobmarket.org/positions/13053",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-24"
   },
   {
    "id": "ejm:13054",
@@ -5764,6 +5696,108 @@
    "text": "Cambridge Judge Business School leverages the power of academia for real world impact to transform individuals, organisations and society. Since 1990, Cambridge Judge has forged a reputation as a centre of rigorous thinking and high-impact transformative education, situated within one of the world's most prestigious research universities, and in the heart of the Cambridge Cluster, the most successful technology entrepreneurship cluster in Europe.\n\nWe are looking to recruit a Research Assistant/Associate to work at the Cambridge Endowment for Research in Finance (CERF) based in Central Cambridge at the University of Cambridge Judge Business School. CERF was founded in 2001 as an independent endowment in the University of Cambridge. The formal objective of CERF is to promote research within the University into all aspects of finance, financial institutions and financial markets, and their relationship with economic behaviour and performance.\n\nYou will be expected to conduct theoretical finance research in areas such as corporate finance, asset pricing, banking, market microstructure, asset management, behavioural or alternative finance. This will include developing research objectives and proposals, conducting individual and collaborative research projects, presenting your research to members of the Cambridge Finance research community and publishing your research in journals of the highest international standard. In addition, you will liaise with colleagues across the Cambridge Finance community, attend weekly CERF meetings and regular seminars and build a network of contacts.\n\nYou should have a PhD in finance, or closely relevant field, and should be able to demonstrate a strong commitment to research and publications in refereed academic journals. Good time management and planning skills with a commitment to delivery are a pre-requisite of this role. In addition, you should be an enthusiastic team member who is driven and committed.\n\nPlease submit your online application form along with a cover letter, your CV, a statement covering your research (including research proposal for the next couple of years), your teaching expertise, a job market paper, and the names and contact details of three referees. Three references will be requested for candidates who are shortlisted for an interview.\n\nSalary is competitive, at a starting salary to be confirmed on offer of appointment. Salary scale is Grade 5 before PhD is awarded and Grade 7 after your PhD award. There is additional research funding of up to £10,000 over the 2- year term. Cases for higher salary may be submitted for exceptional candidates where there is a proof of offer (s) from other employers. Subsidised accommodation and other benefits are available.\n\nThis is a fixed term appointment for two years.\n\nThe starting date is negotiable but should be no later than 1 October 2027.\n\nInterviews are planned for 24 February 2027.",
    "links": [],
    "predoc": true,
+   "senior": false,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ejm:13116",
+   "source": "ejm",
+   "institution": "Aalto University",
+   "title": "Postdoctoral position in energy and environmental economics",
+   "location": "Espoo, FI",
+   "continent": "Europe",
+   "fields": [
+    "Environmental; Energy; Ag. Econ",
+    "Industrial Organization",
+    "Public Economics",
+    "Microeconomic theory",
+    "Applied microeconomics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-01-31",
+   "posted": "2026-12-16",
+   "url": "https://econjobmarket.org/positions/13116",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ejm:13117",
+   "source": "ejm",
+   "institution": "University of Bern",
+   "title": "Postdoctoral Researcher in Behavioral Economics",
+   "location": "Bern, CH",
+   "continent": "Europe",
+   "fields": [
+    "Behavioral Economics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-02-28",
+   "posted": "2026-12-16",
+   "url": "https://econjobmarket.org/positions/13117",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ejm:13118",
+   "source": "ejm",
+   "institution": "CEMFI",
+   "title": "2026-M Postdoctoral Scholar",
+   "location": "Madrid, ES",
+   "continent": "Europe",
+   "fields": [
+    "Any field"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-01-15",
+   "posted": "2026-12-16",
+   "url": "https://econjobmarket.org/positions/13118",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ejm:13119",
+   "source": "ejm",
+   "institution": "Unjournal",
+   "title": "Research Fellow, economics of AI and AI governance (part-time, remote)",
+   "location": "",
+   "continent": null,
+   "fields": [
+    "Development; Growth",
+    "Industrial Organization",
+    "Labor; Demographic Economics",
+    "Law and Economics",
+    "Public Economics",
+    "Other",
+    "Business Economics",
+    "Political Economy",
+    "Management, General"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar",
+    "Other nonacademic",
+    "Visiting Professor"
+   ],
+   "section": null,
+   "deadline": "2027-02-28",
+   "posted": "2026-12-16",
+   "url": "https://econjobmarket.org/positions/13119",
+   "link_status": "ok",
+   "predoc": false,
    "senior": false,
    "first_seen": "2026-12-16"
   },
@@ -24145,76 +24179,58 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13117",
+   "id": "ejm:12993",
    "source": "ejm",
-   "institution": "Department of Economics, University of Bern",
-   "title": "Postdoctoral Scholar, Behavioral Economics",
-   "location": "Bern, CH",
+   "institution": "School of Economics, University of Turku",
+   "title": "Assistant Professor/Associate Professor/Full Professor, Macroeconomics; Monetary",
+   "location": "Turku, FI",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-02-28",
-   "posted": "2026-12-16",
-   "url": "https://econjobmarket.org/positions/13117",
+   "deadline": "2026-12-17",
+   "posted": "2026-11-07",
+   "url": "https://econjobmarket.org/positions/12993",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-16"
+   "first_seen": "2026-11-07"
   },
   {
-   "id": "ejm:13116",
+   "id": "ejm:13036",
    "source": "ejm",
-   "institution": "Department of Economics, Aalto University",
-   "title": "Postdoctoral Scholar, Applied microeconomics/Environmental; Energy; Ag. Econ/Industrial Organization/Microeconomic theory/Public Economics",
-   "location": "Espoo, FI",
-   "continent": "Europe",
+   "institution": "Korea Institute for Industrial Economics & Trade",
+   "title": "Associate Research Fellow",
+   "location": "Sejong, KR",
+   "continent": "Asia",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-01-31",
-   "posted": "2026-12-16",
-   "url": "https://econjobmarket.org/positions/13116",
+   "deadline": "2026-12-09",
+   "posted": "2026-11-19",
+   "url": "https://econjobmarket.org/positions/13036",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-16"
+   "first_seen": "2026-11-19"
   },
   {
-   "id": "ejm:13119",
+   "id": "ejm:13053",
    "source": "ejm",
-   "institution": "Unjournal",
-   "title": "Research Fellow",
-   "location": "",
-   "continent": null,
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-02-28",
-   "posted": "2026-12-16",
-   "url": "https://econjobmarket.org/positions/13119",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "ejm:13118",
-   "source": "ejm",
-   "institution": "CEMFI",
+   "institution": "School of Economics, University of Turku",
    "title": "Postdoctoral Scholar, Economics",
-   "location": "Madrid, ES",
+   "location": "Turku, FI",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-01-15",
-   "posted": "2026-12-16",
-   "url": "https://econjobmarket.org/positions/13118",
+   "deadline": "2026-12-17",
+   "posted": "2026-11-23",
+   "url": "https://econjobmarket.org/positions/13053",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-16"
+   "first_seen": "2026-11-24"
   }
  ]
 }
