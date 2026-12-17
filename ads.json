@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T20:01:39Z",
+ "generated_at": "2026-12-17T02:47:27Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 245,
-   "site_listing": 231,
-   "site_extra": 6,
+   "count": 243,
+   "site_listing": 229,
+   "site_extra": 4,
    "not_live": 9,
    "dead": 0
   },
@@ -24215,42 +24215,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "ejm:13070",
-   "source": "ejm",
-   "institution": "Department of Economics, Hamburg University",
-   "title": "Senior Lecturer, Economics",
-   "location": "Hamburg, DE",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-02",
-   "posted": "2026-11-26",
-   "url": "https://econjobmarket.org/positions/13070",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "ejm:13035",
-   "source": "ejm",
-   "institution": "Economics, University of Helsinki",
-   "title": "Postdoctoral Scholar, Applied microeconomics",
-   "location": "Helsinki, FI",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-15",
-   "posted": "2026-11-18",
-   "url": "https://econjobmarket.org/positions/13035",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-18"
   }
  ]
 }
