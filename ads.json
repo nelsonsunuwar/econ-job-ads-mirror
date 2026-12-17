@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-17T11:14:46Z",
+ "generated_at": "2026-12-17T20:45:52Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 243,
-   "site_listing": 229,
-   "site_extra": 3,
+   "count": 244,
+   "site_listing": 230,
+   "site_extra": 4,
    "not_live": 9,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 854
+   "count": 857
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -17987,6 +17987,29 @@
    "first_seen": "2026-08-30"
   },
   {
+   "id": "joe:111478721",
+   "source": "joe",
+   "institution": "The Hong Kong Polytechnic University",
+   "title": "Dean of Faculty of Business",
+   "location": "Hong Kong",
+   "continent": "Asia",
+   "fields": [
+    "00 00 - Default: Any Field",
+    "A1 General Economics",
+    "A2 Economic Education and Teaching of Economics",
+    "M0 General"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-04-30",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478721",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "joe:111477623",
    "source": "joe",
    "institution": "The Hong Kong University of Science and Technology (Guangzhou)",
@@ -19244,6 +19267,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-11-04"
+  },
+  {
+   "id": "joe:111478723",
+   "source": "joe",
+   "institution": "Univeristy of Minnesota",
+   "title": "Assistant Professor of Natural Resource Policy &amp; Economics",
+   "location": "St. Paul, United States",
+   "continent": "North America",
+   "fields": [
+    "Q Agricultural and Natural Resource Economics; Environmental and Ecological Economics"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-25",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478723",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "joe:111478186",
@@ -21547,6 +21590,27 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-09-29"
+  },
+  {
+   "id": "joe:111478724",
+   "source": "joe",
+   "institution": "University of North Carolina at Chapel Hill",
+   "title": "Assistant Professor",
+   "location": "Chapel Hill, United States",
+   "continent": "North America",
+   "fields": [
+    "G0 General",
+    "Q0 General"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-12-20",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478724",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "joe:111477833",
@@ -24195,6 +24259,24 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-07"
+  },
+  {
+   "id": "ejm:13120",
+   "source": "ejm",
+   "institution": "Institut für Wirtschaftstheorie, -politik und -geschichte, University of Innsbruck",
+   "title": "Full Professor, Behavioral Economics",
+   "location": "Innsbruck, AT",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-11",
+   "posted": "2026-12-17",
+   "url": "https://econjobmarket.org/positions/13120",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-17"
   },
   {
    "id": "ejm:13036",
