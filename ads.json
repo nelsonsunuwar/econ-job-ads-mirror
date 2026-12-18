@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T01:44:41Z",
+ "generated_at": "2026-12-18T10:47:19Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 244,
    "site_listing": 230,
-   "site_extra": 4,
+   "site_extra": 6,
    "not_live": 9,
    "dead": 0
   },
@@ -2676,28 +2676,6 @@
    "first_seen": "2026-10-20"
   },
   {
-   "id": "ejm:12875",
-   "source": "ejm",
-   "institution": "Dartmouth College",
-   "title": "Dartmouth Globalization Post-Doctoral Fellow",
-   "location": "Hanover, US",
-   "continent": "North America",
-   "fields": [
-    "International Trade"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-18",
-   "posted": "2026-10-20",
-   "url": "https://econjobmarket.org/positions/12875",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-20"
-  },
-  {
    "id": "ejm:12877",
    "source": "ejm",
    "institution": "University of British Columbia",
@@ -5290,29 +5268,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "ejm:13097",
-   "source": "ejm",
-   "institution": "Erasmus University Rotterdam",
-   "title": "Postdoc position Inclusive Prosperity Initiative",
-   "location": "Rotterdam, NL",
-   "continent": "Europe",
-   "fields": [
-    "Other",
-    "Health; Education; Welfare"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-18",
-   "posted": "2026-12-05",
-   "url": "https://econjobmarket.org/positions/13097",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "ejm:13098",
    "source": "ejm",
    "institution": "University of Lisbon",
@@ -5361,31 +5316,6 @@
    "link_status": "ok",
    "predoc": false,
    "senior": true,
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "ejm:13100",
-   "source": "ejm",
-   "institution": "Erasmus University Rotterdam",
-   "title": "Lecturer (1+2yrs) in Applied Economics",
-   "location": "Rotterdam, NL",
-   "continent": "Europe",
-   "fields": [
-    "Behavioral Economics",
-    "Other",
-    "Health; Education; Welfare",
-    "Management, General"
-   ],
-   "position_types": [
-    "Lecturer"
-   ],
-   "section": null,
-   "deadline": "2026-12-18",
-   "posted": "2026-12-06",
-   "url": "https://econjobmarket.org/positions/13100",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
    "first_seen": "2026-12-06"
   },
   {
@@ -5800,6 +5730,28 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ejm:13120",
+   "source": "ejm",
+   "institution": "University of Innsbruck",
+   "title": "University Professor of Behavioral Economics",
+   "location": "Innsbruck, AT",
+   "continent": "Europe",
+   "fields": [
+    "Behavioral Economics"
+   ],
+   "position_types": [
+    "Full Professor"
+   ],
+   "section": null,
+   "deadline": "2027-01-11",
+   "posted": "2026-12-17",
+   "url": "https://econjobmarket.org/positions/13120",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-17"
   },
   {
    "id": "joe:111477855",
@@ -24279,24 +24231,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "ejm:13120",
-   "source": "ejm",
-   "institution": "Institut für Wirtschaftstheorie, -politik und -geschichte, University of Innsbruck",
-   "title": "Full Professor, Behavioral Economics",
-   "location": "Innsbruck, AT",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-11",
-   "posted": "2026-12-17",
-   "url": "https://econjobmarket.org/positions/13120",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-12-17"
-  },
-  {
    "id": "ejm:13124",
    "source": "ejm",
    "institution": "Warwick Business School, University of Warwick",
@@ -24313,6 +24247,60 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "ejm:13097",
+   "source": "ejm",
+   "institution": "Applied Economics, Erasmus University Rotterdam",
+   "title": "Postdoctoral Scholar, Health; Education; Welfare",
+   "location": "Rotterdam, NL",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-18",
+   "posted": "2026-12-05",
+   "url": "https://econjobmarket.org/positions/13097",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "ejm:13100",
+   "source": "ejm",
+   "institution": "Applied Economics, Erasmus University Rotterdam",
+   "title": "Lecturer, Behavioral Economics/Health; Education; Welfare/Management, General",
+   "location": "Rotterdam, NL",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-18",
+   "posted": "2026-12-06",
+   "url": "https://econjobmarket.org/positions/13100",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "ejm:12875",
+   "source": "ejm",
+   "institution": "Economics Department, Dartmouth College",
+   "title": "Postdoctoral Scholar, International Trade",
+   "location": "Hanover, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-18",
+   "posted": "2026-10-20",
+   "url": "https://econjobmarket.org/positions/12875",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-20"
   }
  ]
 }
