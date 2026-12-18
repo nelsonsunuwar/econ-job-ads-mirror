@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-18T10:47:19Z",
+ "generated_at": "2026-12-18T20:47:28Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 244,
+   "count": 242,
    "site_listing": 230,
    "site_extra": 6,
-   "not_live": 9,
+   "not_live": 7,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 857
+   "count": 860
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -5580,56 +5580,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "ejm:13114",
-   "source": "ejm",
-   "institution": "University of Cambridge",
-   "title": "Research Assistant/Associate in Empirical Finance (Fixed Term) - CERF",
-   "location": "Cambridge, GB",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Research Assistant"
-   ],
-   "section": null,
-   "deadline": "2027-02-09",
-   "posted": "2026-12-15",
-   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13114",
-   "link_status": "not_live",
-   "source_url": "https://econjobmarket.org/positions/13114",
-   "text": "Cambridge Judge Business School leverages the power of academia for real world impact to transform individuals, organisations and society. Since 1990, Cambridge Judge has forged a reputation as a centre of rigorous thinking and high-impact transformative education, situated within one of the world's most prestigious research universities, and in the heart of the Cambridge Cluster, the most successful technology entrepreneurship cluster in Europe.\n\nWe are looking to recruit a Research Assistant/Associate to work at the Cambridge Endowment for Research in Finance (CERF) based in Central Cambridge at the University of Cambridge Judge Business School. CERF was founded in 2001 as an independent endowment in the University of Cambridge. The formal objective of CERF is to promote research within the University into all aspects of finance, financial institutions and financial markets, and their relationship with economic behaviour and performance. We consider all areas in finance, and in particular, we welcome applications from candidates with an interest in foreign exchange.\n\nYou will be expected to conduct empirical finance research in areas such as corporate finance, asset pricing, banking, market microstructure, asset management, behavioural or alternative finance. This will include developing research objectives and proposals, conducting individual and collaborative research projects, presenting your research to members of the Cambridge Finance research community and publishing your research in journals of the highest international standard. In addition, you will liaise with colleagues across the Cambridge Finance community, attend weekly CERF meetings and regular seminars and build a network of contacts.\n\nYou should have a PhD in finance, or closely relevant field, and should be able to demonstrate a strong commitment to research and publications in refereed academic journals. Good time management and planning skills with a commitment to delivery are a pre-requisite of this role. In addition, you should be an enthusiastic team member who is driven and committed.\n\nPlease submit your online application form along with a cover letter, your CV, a statement covering your research (including research proposal for the next couple of years), your teaching expertise, a job market paper, and the names and contact details of three referees. Three references will be requested for candidates who are shortlisted for an interview.\n\nSalary is competitive, at a starting salary to be confirmed on offer of appointment. Salary scale is Grade 5 before PhD is awarded and Grade 7 after your PhD award. There is additional research funding of up to £10,000 over the 2- year term. Cases for higher salary may be submitted for exceptional candidates where there is a proof of offer (s) from other employers. Subsidised accommodation and other benefits are available.\n\nThis is a fixed term appointment for two years. The starting date is negotiable but should be no later than 1 October 2027.\n\nInterviews are planned for 22 and 23 February 2027.",
-   "links": [],
-   "predoc": true,
-   "senior": false,
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "ejm:13115",
-   "source": "ejm",
-   "institution": "University of Cambridge",
-   "title": "Research Assistant/Associate in Theoretical Finance (Fixed Term) - CERF",
-   "location": "Cambridge, GB",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Research Assistant"
-   ],
-   "section": null,
-   "deadline": "2027-02-09",
-   "posted": "2026-12-15",
-   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13115",
-   "link_status": "not_live",
-   "source_url": "https://econjobmarket.org/positions/13115",
-   "text": "Cambridge Judge Business School leverages the power of academia for real world impact to transform individuals, organisations and society. Since 1990, Cambridge Judge has forged a reputation as a centre of rigorous thinking and high-impact transformative education, situated within one of the world's most prestigious research universities, and in the heart of the Cambridge Cluster, the most successful technology entrepreneurship cluster in Europe.\n\nWe are looking to recruit a Research Assistant/Associate to work at the Cambridge Endowment for Research in Finance (CERF) based in Central Cambridge at the University of Cambridge Judge Business School. CERF was founded in 2001 as an independent endowment in the University of Cambridge. The formal objective of CERF is to promote research within the University into all aspects of finance, financial institutions and financial markets, and their relationship with economic behaviour and performance.\n\nYou will be expected to conduct theoretical finance research in areas such as corporate finance, asset pricing, banking, market microstructure, asset management, behavioural or alternative finance. This will include developing research objectives and proposals, conducting individual and collaborative research projects, presenting your research to members of the Cambridge Finance research community and publishing your research in journals of the highest international standard. In addition, you will liaise with colleagues across the Cambridge Finance community, attend weekly CERF meetings and regular seminars and build a network of contacts.\n\nYou should have a PhD in finance, or closely relevant field, and should be able to demonstrate a strong commitment to research and publications in refereed academic journals. Good time management and planning skills with a commitment to delivery are a pre-requisite of this role. In addition, you should be an enthusiastic team member who is driven and committed.\n\nPlease submit your online application form along with a cover letter, your CV, a statement covering your research (including research proposal for the next couple of years), your teaching expertise, a job market paper, and the names and contact details of three referees. Three references will be requested for candidates who are shortlisted for an interview.\n\nSalary is competitive, at a starting salary to be confirmed on offer of appointment. Salary scale is Grade 5 before PhD is awarded and Grade 7 after your PhD award. There is additional research funding of up to £10,000 over the 2- year term. Cases for higher salary may be submitted for exceptional candidates where there is a proof of offer (s) from other employers. Subsidised accommodation and other benefits are available.\n\nThis is a fixed term appointment for two years.\n\nThe starting date is negotiable but should be no later than 1 October 2027.\n\nInterviews are planned for 24 February 2027.",
-   "links": [],
-   "predoc": true,
-   "senior": false,
-   "first_seen": "2026-12-16"
-  },
-  {
    "id": "ejm:13116",
    "source": "ejm",
    "institution": "Aalto University",
@@ -5879,6 +5829,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-11-11"
+  },
+  {
+   "id": "joe:111478728",
+   "source": "joe",
+   "institution": "American College of Surgeons",
+   "title": "Senior Health Economist",
+   "location": "Washington DC, United States",
+   "continent": "North America",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478728",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "joe:111478555",
@@ -11902,6 +11872,26 @@
    "first_seen": "2026-10-29"
   },
   {
+   "id": "joe:111478722",
+   "source": "joe",
+   "institution": "Krea University",
+   "title": "Assistant Professor / Associate Professor / Professor",
+   "location": "Sri City, Tada, India",
+   "continent": "Asia",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478722",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "joe:111478584",
    "source": "joe",
    "institution": "Kyiv School of Economics",
@@ -14625,26 +14615,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-11-12"
-  },
-  {
-   "id": "joe:111477787",
-   "source": "joe",
-   "institution": "Opportunity Insights",
-   "title": "Predoctoral Fellow",
-   "location": "Cambridge, United States",
-   "continent": "North America",
-   "fields": [
-    "00 00 - Default: Any Field"
-   ],
-   "position_types": [],
-   "section": "US: Other Academic (Visiting or Temporary)",
-   "deadline": "2026-10-01",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477787",
-   "predoc": true,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-09-02"
   },
   {
    "id": "joe:111478720",
@@ -19144,6 +19114,26 @@
    "first_seen": "2026-11-05"
   },
   {
+   "id": "joe:111478730",
+   "source": "joe",
+   "institution": "United States Air Force Academy",
+   "title": "Bush Fellow for Economic Warfare",
+   "location": "USAFA, United States",
+   "continent": "North America",
+   "fields": [
+    "Z Other Special Topics"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-30",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478730",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "joe:111478697",
    "source": "joe",
    "institution": "United States Department of Agriculture",
@@ -20715,6 +20705,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-09-17"
+  },
+  {
+   "id": "joe:111478746",
+   "source": "joe",
+   "institution": "University of Georgia",
+   "title": "Lecturer",
+   "location": "Athens, United States",
+   "continent": "North America",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-04-30",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478746",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "joe:111478370",
