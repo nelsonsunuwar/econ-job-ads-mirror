@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:45:52Z",
+ "generated_at": "2026-12-18T01:44:41Z",
  "sources": {
   "ejm": {
    "status": "ok",
@@ -24243,22 +24243,40 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:12993",
+   "id": "ejm:13122",
    "source": "ejm",
-   "institution": "School of Economics, University of Turku",
-   "title": "Assistant Professor/Associate Professor/Full Professor, Macroeconomics; Monetary",
-   "location": "Turku, FI",
+   "institution": "CEMFI",
+   "title": "Associate Professor/Full Professor, Economics",
+   "location": "Madrid, ES",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2026-12-17",
-   "posted": "2026-11-07",
-   "url": "https://econjobmarket.org/positions/12993",
+   "deadline": "2027-01-31",
+   "posted": "2026-12-18",
+   "url": "https://econjobmarket.org/positions/13122",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "ejm:13121",
+   "source": "ejm",
+   "institution": "Economics, University of Oxford",
+   "title": "Postdoctoral Scholar, Economics",
+   "location": "Oxford, GB",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-12",
+   "posted": "2026-12-18",
+   "url": "https://econjobmarket.org/positions/13121",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-11-07"
+   "first_seen": "2026-12-18"
   },
   {
    "id": "ejm:13120",
@@ -24279,40 +24297,22 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "ejm:13036",
+   "id": "ejm:13124",
    "source": "ejm",
-   "institution": "Korea Institute for Industrial Economics & Trade",
-   "title": "Associate Research Fellow",
-   "location": "Sejong, KR",
-   "continent": "Asia",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-09",
-   "posted": "2026-11-19",
-   "url": "https://econjobmarket.org/positions/13036",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "ejm:13053",
-   "source": "ejm",
-   "institution": "School of Economics, University of Turku",
-   "title": "Postdoctoral Scholar, Economics",
-   "location": "Turku, FI",
+   "institution": "Warwick Business School, University of Warwick",
+   "title": "Postdoctoral Scholar, Applied microeconomics/Behavioral Economics/Experimental Economics",
+   "location": "Coventry, GB",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2026-12-17",
-   "posted": "2026-11-23",
-   "url": "https://econjobmarket.org/positions/13053",
+   "deadline": "2027-01-03",
+   "posted": "2026-12-18",
+   "url": "https://econjobmarket.org/positions/13124",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-11-24"
+   "first_seen": "2026-12-18"
   }
  ]
 }
