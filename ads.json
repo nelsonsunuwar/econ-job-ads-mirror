@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-19T01:40:04Z",
+ "generated_at": "2026-12-19T10:17:29Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 243,
    "site_listing": 231,
-   "site_extra": 7,
-   "not_live": 7,
+   "site_extra": 6,
+   "not_live": 6,
    "dead": 0
   },
   "joe": {
@@ -27,28 +27,6 @@
   "UGANDA"
  ],
  "ads": [
-  {
-   "id": "ejm:12271",
-   "source": "ejm",
-   "institution": "University of Zurich",
-   "title": "Pre-Doctoral Program – Global Talent Common Application",
-   "location": "Zürich, CH",
-   "continent": "Europe",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Research Assistant (Pre-Doc)"
-   ],
-   "section": null,
-   "deadline": "2026-01-31",
-   "posted": "2025-12-20",
-   "url": "https://econjobmarket.org/positions/12271",
-   "link_status": "ok",
-   "predoc": true,
-   "senior": false,
-   "first_seen": "2026-08-30"
-  },
   {
    "id": "ejm:12293",
    "source": "ejm",
@@ -4016,35 +3994,6 @@
    "first_seen": "2026-11-14"
   },
   {
-   "id": "ejm:13025",
-   "source": "ejm",
-   "institution": "Group for Applied Research in Economics (GRAPE)",
-   "title": "Research Fellow (Macroeconomics)",
-   "location": "Warszawa, PL",
-   "continent": "Europe",
-   "fields": [
-    "Macroeconomics; Monetary"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2027-02-01",
-   "posted": "2026-11-15",
-   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13025",
-   "link_status": "not_live",
-   "source_url": "https://econjobmarket.org/positions/13025",
-   "text": "We offer a full-time research position to study how measurable properties of financial intermediation shape aggregate economic outcomes. The position is financed through a research project\n\nA Sufficient Statistics Approach to Macro-Finance: SAM led by Piotr Żoch↗\n\nThis project offers several methodological contributions in the area of macro-finance: both in terms of theory and empirics. The overarching theme is that certain questions about the role of financial intermediation and financial frictions can be answered without relying on specific microfoundations. Instead, the relevant characteristics of financial intermediaries can be described in terms of observable sufficient statistics.\n\nA detailed description of the project is available here↗.\n\nTasks: This is a research-only position with no teaching obligations. The successful candidate is expected to contribute to this research agenda and collaborate with other team members, including through co-authored publications, team meetings, brainstorming sessions, seminars & workshops. The position encourages substantial intellectual autonomy, and candidates are welcome to pursue and shape their own agenda within the broad thematic scope of the project.\n\nRequirements: A completed PhD degree in economics (or a related field) is required, awarded before the start of the contract and no earlier than seven years prior to employment (special circumstances apply, in line with the funder eligibility rules). Candidates should have a strong background in macroeconomics or asset pricing. We place particular emphasis on research maturity and academic motivation, as demonstrated by completed or ongoing research projects.\n\nConditions: We offer a gross monthly salary of 10 000 PLN for a full-time position (the net salary depends on individual circumstances determining applicable social security contributions and taxes). The working hours are flexible and task-oriented. The project provides funding for international travel to workshops and conferences and support from a research assistant. The position is offered for one year, with the possibility of extension, conditional on a positive performance evaluation and depending on further third-party funding. The position is expected to start in the Fall of 2027.\n\nAbout GRAPE: GRAPE is an independent, non-governmental research center and currently ranks 6th among top economic institutes↗ in Poland. We maintain strong ties with leading European and American research institutions. Our fully equipped office is located in the center of Warsaw. We offer a friendly, supportive, and intellectually stimulating work environment.\n\nApplying & recruitment procedure: Applications received by February 1, 2027 will be given full consideration. Interviews will begin on February 17, 2027. Selected candidates will be invited for interviews, followed by presentations of their research. The recruitment process will be conducted fully remotely. An in-person visit may be arranged prior to signing a contract.",
-   "links": [
-    "https://grape.org.pl/project/sufficient-statistics-approach-macro-finance",
-    "https://pzoch.com/",
-    "https://ideas.repec.org/top/top.poland.html"
-   ],
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-16"
-  },
-  {
    "id": "ejm:13026",
    "source": "ejm",
    "institution": "Kyiv School of Economics",
@@ -4331,32 +4280,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "ejm:13041",
-   "source": "ejm",
-   "institution": "National Council of Applied Economic Research",
-   "title": "Senior Fellow / Associate Fellow",
-   "location": "New Delhi, IN",
-   "continent": "Asia",
-   "fields": [
-    "Development; Growth",
-    "Industrial Organization",
-    "Labor; Demographic Economics",
-    "Health; Education; Welfare",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-19",
-   "posted": "2026-11-20",
-   "url": "https://econjobmarket.org/positions/13041",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-21"
-  },
-  {
    "id": "ejm:13042",
    "source": "ejm",
    "institution": "LUISS Guido Carli",
@@ -4379,28 +4302,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "ejm:13043",
-   "source": "ejm",
-   "institution": "ETH Zurich",
-   "title": "Postdoctoral Position in Environmental Economics",
-   "location": "Zurich, CH",
-   "continent": "Europe",
-   "fields": [
-    "Environmental; Energy; Ag. Econ"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-19",
-   "posted": "2026-11-20",
-   "url": "https://econjobmarket.org/positions/13043",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-20"
   },
   {
    "id": "ejm:13044",
@@ -5580,6 +5481,50 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "ejm:13114",
+   "source": "ejm",
+   "institution": "University of Cambridge",
+   "title": "Research Assistant/Associate in Empirical Finance (Fixed Term) - CERF",
+   "location": "Cambridge, GB",
+   "continent": "Europe",
+   "fields": [
+    "Finance"
+   ],
+   "position_types": [
+    "Research Assistant"
+   ],
+   "section": null,
+   "deadline": "2027-02-09",
+   "posted": "2026-12-18",
+   "url": "https://econjobmarket.org/positions/13114",
+   "link_status": "ok",
+   "predoc": true,
+   "senior": false,
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ejm:13115",
+   "source": "ejm",
+   "institution": "University of Cambridge",
+   "title": "Research Assistant/Associate in Theoretical Finance (Fixed Term) - CERF",
+   "location": "Cambridge, GB",
+   "continent": "Europe",
+   "fields": [
+    "Finance"
+   ],
+   "position_types": [
+    "Research Assistant"
+   ],
+   "section": null,
+   "deadline": "2027-02-09",
+   "posted": "2026-12-18",
+   "url": "https://econjobmarket.org/positions/13115",
+   "link_status": "ok",
+   "predoc": true,
+   "senior": false,
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "ejm:13116",
    "source": "ejm",
    "institution": "Aalto University",
@@ -5702,6 +5647,75 @@
    "predoc": false,
    "senior": true,
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "ejm:13121",
+   "source": "ejm",
+   "institution": "University of Oxford",
+   "title": "Postdoctoral Research Fellow",
+   "location": "Oxford, GB",
+   "continent": "Europe",
+   "fields": [
+    "Any field"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-01-12",
+   "posted": "2026-12-18",
+   "url": "https://econjobmarket.org/positions/13121",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "ejm:13122",
+   "source": "ejm",
+   "institution": "CEMFI",
+   "title": "2026-N Associate or Full Professor",
+   "location": "Madrid, ES",
+   "continent": "Europe",
+   "fields": [
+    "Any field"
+   ],
+   "position_types": [
+    "Associate Professor",
+    "Full Professor"
+   ],
+   "section": null,
+   "deadline": "2027-01-31",
+   "posted": "2026-12-18",
+   "url": "https://econjobmarket.org/positions/13122",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "ejm:13124",
+   "source": "ejm",
+   "institution": "University of Warwick",
+   "title": "Research Fellow",
+   "location": "Coventry, GB",
+   "continent": "Europe",
+   "fields": [
+    "Experimental Economics",
+    "Behavioral Economics",
+    "Applied microeconomics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-01-03",
+   "posted": "2026-12-18",
+   "url": "https://econjobmarket.org/positions/13124",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-18"
   },
   {
    "id": "joe:111477855",
@@ -24223,24 +24237,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "ejm:13122",
-   "source": "ejm",
-   "institution": "CEMFI",
-   "title": "Associate Professor/Full Professor, Economics",
-   "location": "Madrid, ES",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-31",
-   "posted": "2026-12-18",
-   "url": "https://econjobmarket.org/positions/13122",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-12-18"
-  },
-  {
    "id": "ejm:13129",
    "source": "ejm",
    "institution": "Research School of Economics, Australian National University",
@@ -24295,40 +24291,40 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "ejm:13121",
+   "id": "ejm:13041",
    "source": "ejm",
-   "institution": "Economics, University of Oxford",
-   "title": "Postdoctoral Scholar, Economics",
-   "location": "Oxford, GB",
-   "continent": "Europe",
+   "institution": "National Council of Applied Economic Research",
+   "title": "Senior Fellow / Associate Fellow",
+   "location": "New Delhi, IN",
+   "continent": "Asia",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-01-12",
-   "posted": "2026-12-18",
-   "url": "https://econjobmarket.org/positions/13121",
+   "deadline": "2026-12-19",
+   "posted": "2026-11-20",
+   "url": "https://econjobmarket.org/positions/13041",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-11-21"
   },
   {
-   "id": "ejm:13124",
+   "id": "ejm:13043",
    "source": "ejm",
-   "institution": "Warwick Business School, University of Warwick",
-   "title": "Postdoctoral Scholar, Applied microeconomics/Behavioral Economics/Experimental Economics",
-   "location": "Coventry, GB",
+   "institution": "Department of Management, Technology, and Economics, ETH Zurich",
+   "title": "Postdoctoral Scholar, Environmental; Energy; Ag. Econ",
+   "location": "Zurich, CH",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-01-03",
-   "posted": "2026-12-18",
-   "url": "https://econjobmarket.org/positions/13124",
+   "deadline": "2026-12-19",
+   "posted": "2026-11-20",
+   "url": "https://econjobmarket.org/positions/13043",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-11-20"
   }
  ]
 }
