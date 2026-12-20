@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T19:57:25Z",
+ "generated_at": "2026-12-20T01:25:18Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 243,
-   "site_listing": 231,
-   "site_extra": 6,
+   "count": 241,
+   "site_listing": 229,
+   "site_extra": 4,
    "not_live": 6,
    "dead": 0
   },
@@ -24289,42 +24289,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-19"
-  },
-  {
-   "id": "ejm:13041",
-   "source": "ejm",
-   "institution": "National Council of Applied Economic Research",
-   "title": "Senior Fellow / Associate Fellow",
-   "location": "New Delhi, IN",
-   "continent": "Asia",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-19",
-   "posted": "2026-11-20",
-   "url": "https://econjobmarket.org/positions/13041",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "ejm:13043",
-   "source": "ejm",
-   "institution": "Department of Management, Technology, and Economics, ETH Zurich",
-   "title": "Postdoctoral Scholar, Environmental; Energy; Ag. Econ",
-   "location": "Zurich, CH",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-19",
-   "posted": "2026-11-20",
-   "url": "https://econjobmarket.org/positions/13043",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-20"
   }
  ]
 }
