@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-20T01:25:18Z",
+ "generated_at": "2026-12-20T10:23:51Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 241,
-   "site_listing": 229,
-   "site_extra": 4,
-   "not_live": 6,
+   "site_listing": 228,
+   "site_extra": 1,
+   "not_live": 7,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 860
+   "count": 859
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -667,28 +667,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-09-05"
-  },
-  {
-   "id": "ejm:12627",
-   "source": "ejm",
-   "institution": "Aix-Marseille Université",
-   "title": "Junior Professor Chair (Tenure Track) in Public Policy Evaluation",
-   "location": "Marseille, FR",
-   "continent": "Europe",
-   "fields": [
-    "Public Economics"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-09-21",
-   "posted": "2026-09-05",
-   "url": "https://econjobmarket.org/positions/12627",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-06"
   },
   {
    "id": "ejm:12631",
@@ -4370,28 +4348,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "ejm:13050",
-   "source": "ejm",
-   "institution": "Aalto University",
-   "title": "Assistant Professor (tenure track) in Finance",
-   "location": "Espoo, FI",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-20",
-   "posted": "2026-11-21",
-   "url": "https://econjobmarket.org/positions/13050",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-21"
-  },
-  {
    "id": "ejm:13052",
    "source": "ejm",
    "institution": "Hebrew University of Jerusalem",
@@ -5716,6 +5672,133 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "ejm:13129",
+   "source": "ejm",
+   "institution": "Australian National University",
+   "title": "Postdoctoral Fellow",
+   "location": "The Australian National University, AU",
+   "continent": "Oceania",
+   "fields": [
+    "Econometrics",
+    "Labor; Demographic Economics",
+    "Public Economics",
+    "Urban; Rural; Regional Economics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-01-30",
+   "posted": "2026-12-19",
+   "url": "https://econjobmarket.org/positions/13129",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "ejm:13130",
+   "source": "ejm",
+   "institution": "Centre de Recerca en Economia Internacional (CREI)",
+   "title": "Post-doctoral researcher in economics",
+   "location": "Barcelona, ES",
+   "continent": "Europe",
+   "fields": [
+    "Development; Growth",
+    "International Trade",
+    "Urban; Rural; Regional Economics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-03-31",
+   "posted": "2026-12-19",
+   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13130",
+   "link_status": "not_live",
+   "source_url": "https://econjobmarket.org/positions/13130",
+   "text": "The Centre de Recerca en Economia Internacional (CREI) welcomes applications for a postdoctoral position funded by Dávid K. Nagy's ERC Consolidator Grant INFRSPATIALDEV. The postdoc will work on topics related to international trade, economic geography, and economic development. Please visit our website: https://crei.cat/\n\n• Duration: 2 years, starting September 1, 2027 (start date negotiable)\n\n• Salary: 55,000.00 Euros/year (gross salary + employer’s social security contributions)\n\n• Research budget: funds for conference travel and research visits\n\nThe position is designed for an independent researcher. The Postdoctoral Researcher will have substantial freedom and time to pursue their own research agenda and build their publication record.\n\nIn addition, they will have the opportunity to join the PI and his team on the INFRSPATIALDEV project, collaborating on joint research and taking part in the project’s activities. Activities may include:\n\n• Pursuing their own independent research agenda in areas related to the project.\n\n• Collaborating with the PI and his co-authors on joint research within INFRSPATIALDEV, depending on mutual interest.\n\n• Empirical analysis of micro-spatial and firm-level data.\n\n• Developing quantitative models of trade and economic geography.\n\n• Presenting research at seminars, workshops, and international conferences.\n\n• Participating in the project’s workshops, reading groups, and seminars, and interacting with PhD students and research assistants on the team.\n\nCREI is an internationally recognized research center in international economics and macroeconomics, closely connected to Universitat Pompeu Fabra and the Barcelona School of Economics. It offers an active research environment with regular seminars, conferences, and visiting researchers.",
+   "links": [
+    "https://crei.cat/"
+   ],
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "ejm:13131",
+   "source": "ejm",
+   "institution": "University of St Andrews",
+   "title": "Lecturer in Economics",
+   "location": "St Andrews, GB",
+   "continent": "Europe",
+   "fields": [
+    "International Finance/Macro",
+    "International Trade",
+    "Macroeconomics; Monetary"
+   ],
+   "position_types": [
+    "Assistant Professor",
+    "Lecturer"
+   ],
+   "section": null,
+   "deadline": "2027-01-18",
+   "posted": "2026-12-19",
+   "url": "https://econjobmarket.org/positions/13131",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "ejm:13132",
+   "source": "ejm",
+   "institution": "University of St Andrews",
+   "title": "Lecturer / Senior Lecturer in Economics",
+   "location": "St Andrews, GB",
+   "continent": "Europe",
+   "fields": [
+    "Econometrics",
+    "Computational Economics"
+   ],
+   "position_types": [
+    "Assistant Professor",
+    "Associate Professor",
+    "Lecturer",
+    "Senior Lecturer"
+   ],
+   "section": null,
+   "deadline": "2027-01-21",
+   "posted": "2026-12-19",
+   "url": "https://econjobmarket.org/positions/13132",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "ejm:13133",
+   "source": "ejm",
+   "institution": "Queen's University",
+   "title": "Postdoctoral Fellow in Business Economics",
+   "location": "Kingston, CA",
+   "continent": "North America",
+   "fields": [
+    "Business Economics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-02-15",
+   "posted": "2026-12-19",
+   "url": "https://econjobmarket.org/positions/13133",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-19"
   },
   {
    "id": "joe:111477855",
@@ -13465,26 +13548,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-05"
-  },
-  {
-   "id": "joe:111478631",
-   "source": "joe",
-   "institution": "National Foreign Affairs Training Center; U.S. Department of State",
-   "title": "International Economist",
-   "location": "Arlington, United States",
-   "continent": "North America",
-   "fields": [
-    "A2 Economic Education and Teaching of Economics"
-   ],
-   "position_types": [],
-   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-12-18",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478631",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-11-24"
   },
   {
    "id": "joe:111477532",
@@ -24219,76 +24282,22 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13133",
+   "id": "ejm:13050",
    "source": "ejm",
-   "institution": "Smith School of Business, Queen's University",
-   "title": "Postdoctoral Scholar, Business Economics",
-   "location": "Kingston, CA",
-   "continent": "North America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-02-15",
-   "posted": "2026-12-19",
-   "url": "https://econjobmarket.org/positions/13133",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "ejm:13129",
-   "source": "ejm",
-   "institution": "Research School of Economics, Australian National University",
-   "title": "Postdoctoral Scholar, Econometrics/Labor; Demographic Economics/Public Economics/Urban; Rural; Regional Economics",
-   "location": "The Australian National University, AU",
-   "continent": "Oceania",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-30",
-   "posted": "2026-12-19",
-   "url": "https://econjobmarket.org/positions/13129",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "ejm:13132",
-   "source": "ejm",
-   "institution": "University of St Andrews Business School, University of St Andrews",
-   "title": "Assistant Professor/Associate Professor/Lecturer/Senior Lecturer, Computational Economics/Econometrics",
-   "location": "St Andrews, GB",
+   "institution": "Department of Finance, Aalto University",
+   "title": "Assistant Professor, Finance",
+   "location": "Espoo, FI",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-01-21",
-   "posted": "2026-12-19",
-   "url": "https://econjobmarket.org/positions/13132",
+   "deadline": "2026-12-20",
+   "posted": "2026-11-21",
+   "url": "https://econjobmarket.org/positions/13050",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "ejm:13131",
-   "source": "ejm",
-   "institution": "University of St Andrews Business School, University of St Andrews",
-   "title": "Assistant Professor/Lecturer, International Finance/Macro/International Trade/Macroeconomics; Monetary",
-   "location": "St Andrews, GB",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-18",
-   "posted": "2026-12-19",
-   "url": "https://econjobmarket.org/positions/13131",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-11-21"
   }
  ]
 }
