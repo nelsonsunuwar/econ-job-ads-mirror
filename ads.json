@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T20:17:17Z",
+ "generated_at": "2026-12-21T01:32:21Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 241,
-   "site_listing": 228,
-   "site_extra": 1,
+   "count": 240,
+   "site_listing": 227,
+   "site_extra": 0,
    "not_live": 7,
    "dead": 0
   },
@@ -24280,24 +24280,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "ejm:13050",
-   "source": "ejm",
-   "institution": "Department of Finance, Aalto University",
-   "title": "Assistant Professor, Finance",
-   "location": "Espoo, FI",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-20",
-   "posted": "2026-11-21",
-   "url": "https://econjobmarket.org/positions/13050",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-21"
   }
  ]
 }
