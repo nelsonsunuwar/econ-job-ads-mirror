@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-21T12:19:04Z",
+ "generated_at": "2026-12-21T23:14:58Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 240,
-   "site_listing": 228,
+   "count": 241,
+   "site_listing": 229,
    "site_extra": 1,
    "not_live": 6,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 859
+   "count": 865
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -5674,6 +5674,28 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "ejm:13127",
+   "source": "ejm",
+   "institution": "University of Edinburgh",
+   "title": "Lecturer",
+   "location": "Edinburgh, GB",
+   "continent": "Europe",
+   "fields": [
+    "Microeconomic theory"
+   ],
+   "position_types": [
+    "Lecturer"
+   ],
+   "section": null,
+   "deadline": "2027-01-06",
+   "posted": "2026-12-18",
+   "url": "https://econjobmarket.org/positions/13127",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "ejm:13129",
    "source": "ejm",
    "institution": "Australian National University",
@@ -7480,6 +7502,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-11-17"
+  },
+  {
+   "id": "joe:111478731",
+   "source": "joe",
+   "institution": "Central University of Finance and Economics",
+   "title": "Full Professor/Associate Professor/Assistant Professor",
+   "location": "Beijing, China",
+   "continent": "Asia",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478731",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "joe:111478102",
@@ -10021,7 +10063,7 @@
    ],
    "position_types": [],
    "section": "Full-Time Nonacademic",
-   "deadline": "2027-05-31",
+   "deadline": "2026-12-25",
    "posted": null,
    "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477695",
    "predoc": false,
@@ -11920,6 +11962,30 @@
    "first_seen": "2026-10-08"
   },
   {
+   "id": "joe:111478756",
+   "source": "joe",
+   "institution": "Korea International Trade Association (KITA)",
+   "title": "Research Fellow",
+   "location": "Seoul, Korea, Republic Of",
+   "continent": "Asia",
+   "fields": [
+    "C0 General",
+    "D0 General",
+    "E0 General",
+    "F0 General",
+    "O0 General"
+   ],
+   "position_types": [],
+   "section": "Full-Time Nonacademic",
+   "deadline": "2027-01-14",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478756",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "joe:111478352",
    "source": "joe",
    "institution": "Korea Labor Institute (KLI)",
@@ -13203,6 +13269,52 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-22"
+  },
+  {
+   "id": "joe:111478732",
+   "source": "joe",
+   "institution": "National Bureau of Economic Research",
+   "title": "Full Time Research Assistant (Pre-Doctoral)",
+   "location": "United States",
+   "continent": "North America",
+   "fields": [
+    "E2 Consumption, Saving, Production, Investment, Labor Markets, and Informal Economy",
+    "J2 Demand and Supply of Labor",
+    "J6 Mobility, Unemployment, Vacancies, and Immigrant Workers",
+    "O3 Innovation; Research and Development; Technological Change; Intellectual Property Rights"
+   ],
+   "position_types": [],
+   "section": "Full-Time Nonacademic",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478732",
+   "predoc": true,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "joe:111478733",
+   "source": "joe",
+   "institution": "National Bureau of Economic Research",
+   "title": "Post-Doc on Economic Measurement",
+   "location": "United States",
+   "continent": "North America",
+   "fields": [
+    "E2 Consumption, Saving, Production, Investment, Labor Markets, and Informal Economy",
+    "J2 Demand and Supply of Labor",
+    "J6 Mobility, Unemployment, Vacancies, and Immigrant Workers",
+    "O3 Innovation; Research and Development; Technological Change; Intellectual Property Rights"
+   ],
+   "position_types": [],
+   "section": "Full-Time Nonacademic",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478733",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "joe:111477565",
@@ -19810,6 +19922,26 @@
    "first_seen": "2026-09-08"
   },
   {
+   "id": "joe:111478734",
+   "source": "joe",
+   "institution": "University of California Agriculture and Natural Resources",
+   "title": "Statewide Director, UC ANR Policy Institute (26-20)",
+   "location": "Davis, United States",
+   "continent": "North America",
+   "fields": [
+    "Q Agricultural and Natural Resource Economics; Environmental and Ecological Economics"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-10",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478734",
+   "predoc": false,
+   "senior": true,
+   "link_status": "ok",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "joe:111478028",
    "source": "joe",
    "institution": "University of California Berkeley",
@@ -22741,6 +22873,30 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-30"
+  },
+  {
+   "id": "joe:111478757",
+   "source": "joe",
+   "institution": "University of Warwick",
+   "title": "Research Fellow in Applied Economics and Policy Evaluation",
+   "location": "Coventry, United Kingdom",
+   "continent": "Europe",
+   "fields": [
+    "C9 Design of Experiments",
+    "D1 Household Behavior and Family Economics",
+    "G5 Household Finance",
+    "I1 Health",
+    "L8 Industry Studies: Services"
+   ],
+   "position_types": [],
+   "section": "International: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-17",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478757",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "joe:111477839",
