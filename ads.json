@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-21T01:32:21Z",
+ "generated_at": "2026-12-21T12:19:04Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 240,
-   "site_listing": 227,
-   "site_extra": 0,
-   "not_live": 7,
+   "site_listing": 228,
+   "site_extra": 1,
+   "not_live": 6,
    "dead": 0
   },
   "joe": {
@@ -5697,35 +5697,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-19"
-  },
-  {
-   "id": "ejm:13130",
-   "source": "ejm",
-   "institution": "Centre de Recerca en Economia Internacional (CREI)",
-   "title": "Post-doctoral researcher in economics",
-   "location": "Barcelona, ES",
-   "continent": "Europe",
-   "fields": [
-    "Development; Growth",
-    "International Trade",
-    "Urban; Rural; Regional Economics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2027-03-31",
-   "posted": "2026-12-19",
-   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13130",
-   "link_status": "not_live",
-   "source_url": "https://econjobmarket.org/positions/13130",
-   "text": "The Centre de Recerca en Economia Internacional (CREI) welcomes applications for a postdoctoral position funded by Dávid K. Nagy's ERC Consolidator Grant INFRSPATIALDEV. The postdoc will work on topics related to international trade, economic geography, and economic development. Please visit our website: https://crei.cat/\n\n• Duration: 2 years, starting September 1, 2027 (start date negotiable)\n\n• Salary: 55,000.00 Euros/year (gross salary + employer’s social security contributions)\n\n• Research budget: funds for conference travel and research visits\n\nThe position is designed for an independent researcher. The Postdoctoral Researcher will have substantial freedom and time to pursue their own research agenda and build their publication record.\n\nIn addition, they will have the opportunity to join the PI and his team on the INFRSPATIALDEV project, collaborating on joint research and taking part in the project’s activities. Activities may include:\n\n• Pursuing their own independent research agenda in areas related to the project.\n\n• Collaborating with the PI and his co-authors on joint research within INFRSPATIALDEV, depending on mutual interest.\n\n• Empirical analysis of micro-spatial and firm-level data.\n\n• Developing quantitative models of trade and economic geography.\n\n• Presenting research at seminars, workshops, and international conferences.\n\n• Participating in the project’s workshops, reading groups, and seminars, and interacting with PhD students and research assistants on the team.\n\nCREI is an internationally recognized research center in international economics and macroeconomics, closely connected to Universitat Pompeu Fabra and the Barcelona School of Economics. It offers an active research environment with regular seminars, conferences, and visiting researchers.",
-   "links": [
-    "https://crei.cat/"
-   ],
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-20"
   },
   {
    "id": "ejm:13131",
@@ -24280,6 +24251,24 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ejm:13130",
+   "source": "ejm",
+   "institution": "Centre de Recerca en Economia Internacional (CREI)",
+   "title": "Postdoctoral Scholar, Development; Growth/International Trade/Urban; Rural; Regional Economics",
+   "location": "Barcelona, ES",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-03-31",
+   "posted": "2026-12-21",
+   "url": "https://econjobmarket.org/positions/13130",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-20"
   }
  ]
 }
