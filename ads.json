@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T23:14:58Z",
+ "generated_at": "2026-12-22T12:03:39Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 241,
-   "site_listing": 229,
-   "site_extra": 1,
+   "count": 244,
+   "site_listing": 232,
+   "site_extra": 3,
    "not_live": 6,
    "dead": 0
   },
@@ -5428,7 +5428,7 @@
     "Assistant Professor"
    ],
    "section": null,
-   "deadline": "2027-01-11",
+   "deadline": "2027-01-20",
    "posted": "2026-12-15",
    "url": "https://econjobmarket.org/positions/13113",
    "link_status": "ok",
@@ -5719,6 +5719,30 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "ejm:13130",
+   "source": "ejm",
+   "institution": "Centre de Recerca en Economia Internacional (CREI)",
+   "title": "Post-doctoral researcher in economics",
+   "location": "Barcelona, ES",
+   "continent": "Europe",
+   "fields": [
+    "Development; Growth",
+    "International Trade",
+    "Urban; Rural; Regional Economics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-03-31",
+   "posted": "2026-12-21",
+   "url": "https://econjobmarket.org/positions/13130",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-20"
   },
   {
    "id": "ejm:13131",
@@ -24409,22 +24433,58 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13130",
+   "id": "ejm:13137",
    "source": "ejm",
-   "institution": "Centre de Recerca en Economia Internacional (CREI)",
-   "title": "Postdoctoral Scholar, Development; Growth/International Trade/Urban; Rural; Regional Economics",
-   "location": "Barcelona, ES",
+   "institution": "Geneva School of Economics and Management (GSEM), Université de Genève",
+   "title": "Associate Professor/Full Professor, Economics",
+   "location": "Geneva, CH",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-03-31",
-   "posted": "2026-12-21",
-   "url": "https://econjobmarket.org/positions/13130",
+   "deadline": "2027-02-15",
+   "posted": "2026-12-22",
+   "url": "https://econjobmarket.org/positions/13137",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "ejm:13138",
+   "source": "ejm",
+   "institution": "Economics, George Mason University",
+   "title": "Assistant Professor, Economics",
+   "location": "Fairfax, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-31",
+   "posted": "2026-12-22",
+   "url": "https://econjobmarket.org/positions/13138",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "ejm:13135",
+   "source": "ejm",
+   "institution": "Warwick Business School, University of Warwick",
+   "title": "Postdoctoral Scholar, Applied microeconomics/Behavioral Economics/Computational Economics/Econometrics",
+   "location": "Coventry, GB",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-17",
+   "posted": "2026-12-22",
+   "url": "https://econjobmarket.org/positions/13135",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-22"
   }
  ]
 }
