@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-23T11:48:57Z",
+ "generated_at": "2026-12-23T21:32:48Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 248,
-   "site_listing": 238,
-   "site_extra": 7,
+   "count": 250,
+   "site_listing": 240,
+   "site_extra": 9,
    "not_live": 5,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 872
+   "count": 875
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -6212,6 +6212,28 @@
    "first_seen": "2026-09-22"
   },
   {
+   "id": "joe:111478751",
+   "source": "joe",
+   "institution": "Australian National University",
+   "title": "Postdoctoral Fellow",
+   "location": "Canberra, Australia",
+   "continent": "Oceania",
+   "fields": [
+    "H Public Economics",
+    "J Labor and Demographic Economics",
+    "R Urban, Rural, Regional, Real Estate, and Transportation Economics"
+   ],
+   "position_types": [],
+   "section": "International: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-30",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478751",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "joe:111478601",
    "source": "joe",
    "institution": "Australian National University",
@@ -10175,6 +10197,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-02"
+  },
+  {
+   "id": "joe:111478752",
+   "source": "joe",
+   "institution": "George Mason University",
+   "title": "Tenure Track Assistant Professor of Economics",
+   "location": "Fairfax, United States",
+   "continent": "North America",
+   "fields": [
+    "00 00 - Default: Any Field"
+   ],
+   "position_types": [],
+   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478752",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "joe:111477932",
@@ -21386,6 +21428,26 @@
    "first_seen": "2026-08-30"
   },
   {
+   "id": "joe:111478768",
+   "source": "joe",
+   "institution": "University of Maine",
+   "title": "Visiting Assistant Professor of Economics",
+   "location": "Orono, United States",
+   "continent": "North America",
+   "fields": [
+    "H Public Economics"
+   ],
+   "position_types": [],
+   "section": "US: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-02-11",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478768",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "joe:111478433",
    "source": "joe",
    "institution": "University of Manchester",
@@ -24579,6 +24641,24 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "ejm:13143",
+   "source": "ejm",
+   "institution": "Department of Business and Management, LUISS Guido Carli",
+   "title": "Associate Professor, Management, General",
+   "location": "Roma, IT",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-02-15",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13143",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "ejm:13142",
    "source": "ejm",
    "institution": "Centre de Recerca en Economia Internacional (CREI)",
@@ -24609,6 +24689,24 @@
    "deadline": "2027-01-22",
    "posted": "2026-12-23",
    "url": "https://econjobmarket.org/positions/13141",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ejm:13144",
+   "source": "ejm",
+   "institution": "Faculty of Economics and Management Science, Leipzig University",
+   "title": "Postdoctoral Scholar, Econometrics/Environmental; Energy; Ag. Econ/Macroeconomics; Monetary/Microeconomic theory/Urban; Rural; Regional Economics",
+   "location": "Leipzig, DE",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-18",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13144",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
