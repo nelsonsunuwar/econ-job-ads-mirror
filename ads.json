@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T02:54:11Z",
+ "generated_at": "2026-12-23T11:48:57Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 249,
+   "count": 248,
    "site_listing": 238,
-   "site_extra": 8,
+   "site_extra": 7,
    "not_live": 5,
    "dead": 0
   },
@@ -3036,28 +3036,6 @@
    "first_seen": "2026-10-30"
   },
   {
-   "id": "ejm:12941",
-   "source": "ejm",
-   "institution": "Eawag: Swiss Federal Institute of Aquatic Science and Technology",
-   "title": "Postdoctoral Fellow in Environmental Economics",
-   "location": "Dübendorf, CH",
-   "continent": "Europe",
-   "fields": [
-    "Environmental; Energy; Ag. Econ"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-11-30",
-   "posted": "2026-10-28",
-   "url": "https://econjobmarket.org/positions/12941",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-28"
-  },
-  {
    "id": "ejm:12943",
    "source": "ejm",
    "institution": "Central Bank of the Republic of China (Taiwan)",
@@ -4371,51 +4349,6 @@
    "first_seen": "2026-11-23"
   },
   {
-   "id": "ejm:13054",
-   "source": "ejm",
-   "institution": "Linnéuniversitetets",
-   "title": "Two Postdoctoral Positions in Applied Microeconomics and Economics of Crime",
-   "location": "Växjö, SE",
-   "continent": "Europe",
-   "fields": [
-    "Labor; Demographic Economics",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-16",
-   "posted": "2026-11-24",
-   "url": "https://econjobmarket.org/positions/13054",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "ejm:13055",
-   "source": "ejm",
-   "institution": "University of Oxford",
-   "title": "Predoctoral Research Fellow",
-   "location": "Oxford, GB",
-   "continent": "Europe",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Research Assistant (Pre-Doc)"
-   ],
-   "section": null,
-   "deadline": "2026-12-21",
-   "posted": "2026-11-24",
-   "url": "https://econjobmarket.org/positions/13055",
-   "link_status": "ok",
-   "predoc": true,
-   "senior": false,
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "ejm:13057",
    "source": "ejm",
    "institution": "Mohammed VI Polytechnic University",
@@ -4440,30 +4373,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-26"
-  },
-  {
-   "id": "ejm:13058",
-   "source": "ejm",
-   "institution": "Bocconi University",
-   "title": "1 Post-Doc Researcher - IGIER Research Center - Università Bocconi",
-   "location": "Milano, IT",
-   "continent": "Europe",
-   "fields": [
-    "Labor; Demographic Economics",
-    "Public Economics",
-    "Political Economy"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-19",
-   "posted": "2026-11-24",
-   "url": "https://econjobmarket.org/positions/13058",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-24"
   },
   {
    "id": "ejm:13059",
@@ -5811,6 +5720,98 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "ejm:13135",
+   "source": "ejm",
+   "institution": "University of Warwick",
+   "title": "Research Fellow in Applied Economics and Policy Evaluation",
+   "location": "Coventry, GB",
+   "continent": "Europe",
+   "fields": [
+    "Econometrics",
+    "Behavioral Economics",
+    "Computational Economics",
+    "Applied microeconomics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-01-17",
+   "posted": "2026-12-22",
+   "url": "https://econjobmarket.org/positions/13135",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "ejm:13137",
+   "source": "ejm",
+   "institution": "Université de Genève",
+   "title": "Associate or Full Professor in Economics",
+   "location": "Geneva, CH",
+   "continent": "Europe",
+   "fields": [
+    "Any field"
+   ],
+   "position_types": [
+    "Associate Professor",
+    "Full Professor"
+   ],
+   "section": null,
+   "deadline": "2027-02-15",
+   "posted": "2026-12-22",
+   "url": "https://econjobmarket.org/positions/13137",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "ejm:13138",
+   "source": "ejm",
+   "institution": "George Mason University",
+   "title": "Tenure Track Assistant Professor of Economics",
+   "location": "Fairfax, US",
+   "continent": "North America",
+   "fields": [
+    "Any field"
+   ],
+   "position_types": [
+    "Assistant Professor"
+   ],
+   "section": null,
+   "deadline": "2027-01-31",
+   "posted": "2026-12-22",
+   "url": "https://econjobmarket.org/positions/13138",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "ejm:13139",
+   "source": "ejm",
+   "institution": "Universíté de Montréal",
+   "title": "Full Professor of Applied Microeconomics",
+   "location": "Montreal, CA",
+   "continent": "North America",
+   "fields": [
+    "Applied microeconomics"
+   ],
+   "position_types": [
+    "Full Professor"
+   ],
+   "section": null,
+   "deadline": "2027-01-15",
+   "posted": "2026-12-22",
+   "url": "https://econjobmarket.org/positions/13139",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-22"
   },
   {
    "id": "joe:111477855",
@@ -24596,42 +24597,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "id": "ejm:13137",
-   "source": "ejm",
-   "institution": "Geneva School of Economics and Management (GSEM), Université de Genève",
-   "title": "Associate Professor/Full Professor, Economics",
-   "location": "Geneva, CH",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-02-15",
-   "posted": "2026-12-22",
-   "url": "https://econjobmarket.org/positions/13137",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "ejm:13138",
-   "source": "ejm",
-   "institution": "Economics, George Mason University",
-   "title": "Assistant Professor, Economics",
-   "location": "Fairfax, US",
-   "continent": "North America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-31",
-   "posted": "2026-12-22",
-   "url": "https://econjobmarket.org/positions/13138",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-22"
-  },
-  {
    "id": "ejm:13141",
    "source": "ejm",
    "institution": "Economics Department, Università degli Studi di Verona",
@@ -24648,42 +24613,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-23"
-  },
-  {
-   "id": "ejm:13135",
-   "source": "ejm",
-   "institution": "Warwick Business School, University of Warwick",
-   "title": "Postdoctoral Scholar, Applied microeconomics/Behavioral Economics/Computational Economics/Econometrics",
-   "location": "Coventry, GB",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-17",
-   "posted": "2026-12-22",
-   "url": "https://econjobmarket.org/positions/13135",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-22"
-  },
-  {
-   "id": "ejm:13139",
-   "source": "ejm",
-   "institution": "Economics, Universíté de Montréal",
-   "title": "Full Professor, Applied microeconomics",
-   "location": "Montreal, CA",
-   "continent": "North America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-15",
-   "posted": "2026-12-22",
-   "url": "https://econjobmarket.org/positions/13139",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-12-22"
   },
   {
    "id": "ejm:13145",
@@ -24720,6 +24649,60 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ejm:13058",
+   "source": "ejm",
+   "institution": "Economics, Bocconi University",
+   "title": "Postdoctoral Scholar, Labor; Demographic Economics/Political Economy/Public Economics",
+   "location": "Milano, IT",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-19",
+   "posted": "2026-11-24",
+   "url": "https://econjobmarket.org/positions/13058",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-24"
+  },
+  {
+   "id": "ejm:12941",
+   "source": "ejm",
+   "institution": "Environmental Social Sciences, Eawag: Swiss Federal Institute of Aquatic Science and Technology",
+   "title": "Postdoctoral Scholar, Environmental; Energy; Ag. Econ",
+   "location": "Dübendorf, CH",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-30",
+   "posted": "2026-10-28",
+   "url": "https://econjobmarket.org/positions/12941",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-28"
+  },
+  {
+   "id": "ejm:13054",
+   "source": "ejm",
+   "institution": "School of Business and Economics, Linnéuniversitetets",
+   "title": "Postdoctoral Scholar, Applied microeconomics/Labor; Demographic Economics",
+   "location": "Växjö, SE",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-16",
+   "posted": "2026-11-24",
+   "url": "https://econjobmarket.org/positions/13054",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-24"
   }
  ]
 }
