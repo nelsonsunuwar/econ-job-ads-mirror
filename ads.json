@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-22T21:40:28Z",
+ "generated_at": "2026-12-23T02:54:11Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 245,
-   "site_listing": 233,
-   "site_extra": 4,
-   "not_live": 6,
+   "count": 249,
+   "site_listing": 238,
+   "site_extra": 8,
+   "not_live": 5,
    "dead": 0
   },
   "joe": {
@@ -5264,13 +5264,8 @@
    "section": null,
    "deadline": "2027-01-03",
    "posted": "2026-12-13",
-   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13104",
-   "link_status": "not_live",
-   "source_url": "https://econjobmarket.org/positions/13104",
-   "text": "ECONOMIST/POST-DOCTORAL RESEARCHER WITH EXPERTISE IN TAX POLICY\n\nDeadline for applications**: Sunday 03 January 2027, 23:59 CET Expected starting date:** between March– September 2027\n\nType of contract: one-year employment contract (renewable based on funding availability)\n\nLocation: Brussels, Belgium (on-site and remote work)\n\nBruegel is looking for a post-doctoral researcher, with expertise in Taxation.\n\nThe position can be offered on either a one-year full-time basis or a part-time basis (at least 50%) for up to two years, with the possibility of extension in both cases.\n\nApplicants must hold a valid work permit or to be authorised to work in Belgium and are expected to be based in Brussels or within easy (international) commuting distance.\n\nApplicants must hold a Ph.D. in Economics from a leading university, completed by the start date.\n\nAbout Bruegel\n\nEstablished in 2005, Bruegel is the European think tank that specialises in economics. Bruegel’s mission is to improve the quality of economic policy with open and fact-based research, analysis and debate. Committed to independence, impartiality, openness and excellence, Bruegel offers a stimulating research and policy environment. Researchers contribute to Bruegel’s intellectual community and collaborate with other Fellows and the communication and development teams under the guidance of the Director. The successful candidate will have access to Bruegel’s expansive network to discuss and disseminate research findings and interact with policy makers and other stakeholders.\n\nBruegel leads EUTAX COMP, one of the two branches of the EU Tax Observatory funded by the European Commission. Bringing together seven leading research institutions, EUTAX COMP’s ambition is to become Europe’s leading knowledge hub for evidence-based tax policy, shaping tax systems that strengthen competitiveness, a fair society, and the clean transition. The successful candidate will contribute to this work.\n\nRequirements\n\n• PhD in Economics with specialisation in public economics.\n\n• A tax-focussed research record, ideally centred on economic competitiveness.\n\n• Clear writing in English.\n\n• Ability to present to non-economists.\n\n• Knowledge of the EU tax policy debates is desirable.\n\n• Relevant policy experience is a plus.\n\nWhat Bruegel offers\n\n· An annual gross salary between €80,000 - €100,000 (including 13th month and double holiday pay), for a full-time employment, depending on experience. This amount will be pro-rated for part-time employment;\n\n· Group insurance (hospitalisation and pension scheme), lunch vouchers (max. threshold) and public transport reimbursement;\n\n· A generous leave policy;\n\n· A flexible teleworking policy;\n\n· A small, international and close-knit team in the heart of Brussels.\n\nApplication procedure\n\nTo apply, please submit your application to recruitment@bruegel.org with the subject line: “Economist_Taxation_Policy_Applicant’s name”.\n\nApplications must be submitted by Sunday 03 January 2027 at 23:59 CET\n\nIt must contain the following documents, in one single PDF document (merged):\n\n1. an updated CV,\n\n2. a cover letter (including the candidate’s motivation to work in a European policy think-tank), and\n\n3. a writing sample (for example, a job market paper or a recently published paper)\n\nApplications with missing documents and/or that do not meet the above-mentioned requirements will NOT be considered.\n\nBecause of the high number of applications that we usually receive, we are unfortunately unable to reply to all applicants. Only shortlisted applicants will be contacted within a few weeks.\n\nBruegel is committed to ensure equal opportunities and treatment for all, by ensuring that no job applicant receives less favourable treatment on the grounds of race, colour, nationality, religion, ethnic or national origins, gender, marital status, caring responsibilities, sexual orientation, disability or chronic illness.\n\nBruegel is a European think tank working in the field of international economics. Established in 2005, Bruegel is independent and non-doctrinal. Its mission is to improve the quality of economic policy with open and fact-based research, analysis and debate. We are committed to impartiality, openness and excellence. Bruegel’s membership includes European Member State governments, international corporations and institutions. For more information about Bruegel, please consult: www.bruegel.org",
-   "links": [
-    "http://www.bruegel.org/"
-   ],
+   "url": "https://econjobmarket.org/positions/13104",
+   "link_status": "ok",
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-15"
@@ -24583,6 +24578,24 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "ejm:13142",
+   "source": "ejm",
+   "institution": "Centre de Recerca en Economia Internacional (CREI)",
+   "title": "Postdoctoral Scholar, Finance/Macroeconomics; Monetary",
+   "location": "Barcelona, ES",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-03-31",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13142",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "ejm:13137",
    "source": "ejm",
    "institution": "Geneva School of Economics and Management (GSEM), Université de Genève",
@@ -24619,6 +24632,24 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "ejm:13141",
+   "source": "ejm",
+   "institution": "Economics Department, Università degli Studi di Verona",
+   "title": "Postdoctoral Scholar, Behavioral Economics/Environmental; Energy; Ag. Econ/Experimental Economics",
+   "location": "Verona, IT",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-22",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13141",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "ejm:13135",
    "source": "ejm",
    "institution": "Warwick Business School, University of Warwick",
@@ -24653,6 +24684,42 @@
    "predoc": false,
    "senior": true,
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "ejm:13145",
+   "source": "ejm",
+   "institution": "Economics, Universíté de Montréal",
+   "title": "Associate Professor, International Finance/Macro/Macroeconomics; Monetary",
+   "location": "Montreal, CA",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-15",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13145",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ejm:13140",
+   "source": "ejm",
+   "institution": "Korea Rural Economic Institute",
+   "title": "Research Fellows",
+   "location": "Naju, KR",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-11",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13140",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-23"
   }
  ]
 }
