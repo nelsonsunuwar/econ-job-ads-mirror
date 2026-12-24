@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T11:55:48Z",
+ "generated_at": "2026-12-24T21:30:01Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 249,
-   "site_listing": 238,
-   "site_extra": 1,
+   "count": 250,
+   "site_listing": 239,
+   "site_extra": 2,
    "not_live": 6,
    "dead": 0
   },
@@ -24806,6 +24806,24 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ejm:13136",
+   "source": "ejm",
+   "institution": "Institut des Politiques Publiques",
+   "title": "Senior Economist",
+   "location": "Paris, FR",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-03-07",
+   "posted": "2026-12-24",
+   "url": "https://econjobmarket.org/positions/13136",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-24"
   },
   {
    "id": "ejm:13146",
