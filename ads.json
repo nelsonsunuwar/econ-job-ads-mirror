@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-24T02:55:07Z",
+ "generated_at": "2026-12-24T11:55:48Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 248,
+   "count": 249,
    "site_listing": 238,
-   "site_extra": 7,
-   "not_live": 5,
+   "site_extra": 1,
+   "not_live": 6,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 876
+   "count": 875
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -4945,6 +4945,33 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "ejm:13089",
+   "source": "ejm",
+   "institution": "Catholic University of Portugal",
+   "title": "Post-Doctoral Research Fellowship",
+   "location": "Lisbon, PT",
+   "continent": "Europe",
+   "fields": [
+    "Econometrics",
+    "Finance",
+    "Macroeconomics; Monetary"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-03-31",
+   "posted": "2026-12-23",
+   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:13089",
+   "link_status": "not_live",
+   "source_url": "https://econjobmarket.org/positions/13089",
+   "text": "Applications are invited for a Post-Doctoral Research Fellowship, financed through the research grant “FLOW – Firms and banks: reciprocal financing flows”, sponsored by Fundação para a Ciência e a Tecnologia. The projects under the grant will examine frictions that can disrupt the flow of funds in an economy, with an emphasis on bank specialization, financing conditions, and deposit behavior.\n\nThe successful candidate will directly collaborate with the research team (Eva Schliephake, Católica Lisbon SBE, Diana Bonfim, European Central Bank and Católica Lisbon SBE, Nic Kozeniauskas, Banco de Portugal and Católica Lisbon SBE). The candidate should have completed (or be about to complete) a PhD in economics or finance. Excellent data management and econometric skills are essential, as well as the ability to work autonomously.\n\nThe position offers a gross salary of €36 000-€40 000 and is available for a period of up to 24 months, on a full-time basis. The position also offers research funding for equipment and travel expenses. The host institution of the fellowship will be Católica Lisbon.\n\nAPPLICATION PROCEDURE: Potential applicants should submit:\n\n(i) a CV;\n\n(ii) a job market paper (and other research papers);\n\n(iii) three reference letters.\n\nPlease submit applications through the Econjobmarket portal.\n\nPlease address any questions to schliephake@ucp.pt.\n\nAPPLICATION DEADLINE: Review of applications will be done on a rolling basis until the position is filled. We encourage applications to be completed by January 15th.",
+   "links": [],
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "ejm:13092",
    "source": "ejm",
    "institution": "Ca' Foscari University Venice",
@@ -5812,6 +5839,148 @@
    "predoc": false,
    "senior": true,
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "ejm:13140",
+   "source": "ejm",
+   "institution": "Korea Rural Economic Institute",
+   "title": "Tenure-Track Research Fellows at Korea Rural Economic Institute (KREI)",
+   "location": "naju, KR",
+   "continent": "Asia",
+   "fields": [
+    "Environmental; Energy; Ag. Econ",
+    "International Trade",
+    "Urban; Rural; Regional Economics"
+   ],
+   "position_types": [
+    "Other nonacademic"
+   ],
+   "section": null,
+   "deadline": "2027-01-11",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13140",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ejm:13141",
+   "source": "ejm",
+   "institution": "Università degli Studi di Verona",
+   "title": "Postdoctoral Position in Behavioral and Environmental Economics",
+   "location": "Verona, IT",
+   "continent": "Europe",
+   "fields": [
+    "Environmental; Energy; Ag. Econ",
+    "Experimental Economics",
+    "Behavioral Economics"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-01-22",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13141",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ejm:13142",
+   "source": "ejm",
+   "institution": "Centre de Recerca en Economia Internacional (CREI)",
+   "title": "Post-doctoral researcher in economics",
+   "location": "Barcelona, ES",
+   "continent": "Europe",
+   "fields": [
+    "Finance",
+    "Macroeconomics; Monetary"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-03-31",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13142",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ejm:13143",
+   "source": "ejm",
+   "institution": "LUISS Guido Carli",
+   "title": "Call for Expression of Interest: Associate Professor of Management",
+   "location": "Roma, IT",
+   "continent": "Europe",
+   "fields": [
+    "Management, General"
+   ],
+   "position_types": [
+    "Associate Professor"
+   ],
+   "section": null,
+   "deadline": "2027-02-15",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13143",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ejm:13144",
+   "source": "ejm",
+   "institution": "Leipzig University",
+   "title": "Postdoctoral Researcher",
+   "location": "Leipzig, DE",
+   "continent": "Europe",
+   "fields": [
+    "Econometrics",
+    "Environmental; Energy; Ag. Econ",
+    "Macroeconomics; Monetary",
+    "Urban; Rural; Regional Economics",
+    "Microeconomic theory"
+   ],
+   "position_types": [
+    "Postdoctoral Scholar"
+   ],
+   "section": null,
+   "deadline": "2027-01-18",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13144",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ejm:13145",
+   "source": "ejm",
+   "institution": "Universíté de Montréal",
+   "title": "Associate Professor of Macroeconomics",
+   "location": "Montreal, CA",
+   "continent": "North America",
+   "fields": [
+    "International Finance/Macro",
+    "Macroeconomics; Monetary"
+   ],
+   "position_types": [
+    "Associate Professor"
+   ],
+   "section": null,
+   "deadline": "2027-01-15",
+   "posted": "2026-12-23",
+   "url": "https://econjobmarket.org/positions/13145",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-23"
   },
   {
    "id": "joe:111477855",
@@ -22389,28 +22558,6 @@
    "first_seen": "2026-11-05"
   },
   {
-   "id": "joe:111478648",
-   "source": "joe",
-   "institution": "University of Pennsylvania",
-   "title": "Postdoctoral Fellowship (AI, Labor Markets, and Policy)",
-   "location": "Philadelphia, United States",
-   "continent": "North America",
-   "fields": [
-    "F0 General",
-    "G Financial Economics",
-    "J Labor and Demographic Economics"
-   ],
-   "position_types": [],
-   "section": "US: Other Academic (Part-time or Adjunct)",
-   "deadline": "2027-03-31",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478648",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "joe:111477893",
    "source": "joe",
    "institution": "University of Pennsylvania",
@@ -24661,24 +24808,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13143",
-   "source": "ejm",
-   "institution": "Department of Business and Management, LUISS Guido Carli",
-   "title": "Associate Professor, Management, General",
-   "location": "Roma, IT",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-02-15",
-   "posted": "2026-12-23",
-   "url": "https://econjobmarket.org/positions/13143",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "ejm:13146",
    "source": "ejm",
    "institution": "Department of Agricultural and Resource Economics, University of Saskatchewan",
@@ -24695,96 +24824,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-24"
-  },
-  {
-   "id": "ejm:13142",
-   "source": "ejm",
-   "institution": "Centre de Recerca en Economia Internacional (CREI)",
-   "title": "Postdoctoral Scholar, Finance/Macroeconomics; Monetary",
-   "location": "Barcelona, ES",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-03-31",
-   "posted": "2026-12-23",
-   "url": "https://econjobmarket.org/positions/13142",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "ejm:13141",
-   "source": "ejm",
-   "institution": "Economics Department, Università degli Studi di Verona",
-   "title": "Postdoctoral Scholar, Behavioral Economics/Environmental; Energy; Ag. Econ/Experimental Economics",
-   "location": "Verona, IT",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-22",
-   "posted": "2026-12-23",
-   "url": "https://econjobmarket.org/positions/13141",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "ejm:13144",
-   "source": "ejm",
-   "institution": "Faculty of Economics and Management Science, Leipzig University",
-   "title": "Postdoctoral Scholar, Econometrics/Environmental; Energy; Ag. Econ/Macroeconomics; Monetary/Microeconomic theory/Urban; Rural; Regional Economics",
-   "location": "Leipzig, DE",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-18",
-   "posted": "2026-12-23",
-   "url": "https://econjobmarket.org/positions/13144",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "ejm:13145",
-   "source": "ejm",
-   "institution": "Economics, Universíté de Montréal",
-   "title": "Associate Professor, International Finance/Macro/Macroeconomics; Monetary",
-   "location": "Montreal, CA",
-   "continent": "North America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-15",
-   "posted": "2026-12-23",
-   "url": "https://econjobmarket.org/positions/13145",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-12-23"
-  },
-  {
-   "id": "ejm:13140",
-   "source": "ejm",
-   "institution": "Korea Rural Economic Institute",
-   "title": "Research Fellows",
-   "location": "Naju, KR",
-   "continent": "Asia",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-01-11",
-   "posted": "2026-12-23",
-   "url": "https://econjobmarket.org/positions/13140",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-23"
   }
  ]
 }
