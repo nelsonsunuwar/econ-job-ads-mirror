@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T21:30:01Z",
+ "generated_at": "2026-12-25T02:45:23Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 250,
-   "site_listing": 239,
-   "site_extra": 2,
+   "count": 251,
+   "site_listing": 240,
+   "site_extra": 3,
    "not_live": 6,
    "dead": 0
   },
@@ -24842,6 +24842,24 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "ejm:13147",
+   "source": "ejm",
+   "institution": "Faculty of Economics, University of Cambridge",
+   "title": "Assistant Professor, Economics",
+   "location": "Cambridge, GB",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-30",
+   "posted": "2026-12-25",
+   "url": "https://econjobmarket.org/positions/13147",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-25"
   }
  ]
 }
