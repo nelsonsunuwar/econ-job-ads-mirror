@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:45:23Z",
+ "generated_at": "2026-12-25T11:47:09Z",
  "sources": {
   "ejm": {
    "status": "ok",
@@ -503,29 +503,6 @@
    "deadline": "2026-11-20",
    "posted": "2026-08-25",
    "url": "https://econjobmarket.org/positions/12594",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "ejm:12595",
-   "source": "ejm",
-   "institution": "Tennessee Tech University",
-   "title": "Assistant/Associate Professor of Economics",
-   "location": "Cookeville, US",
-   "continent": "North America",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-25",
-   "posted": "2026-08-25",
-   "url": "https://econjobmarket.org/positions/12595",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
@@ -4568,28 +4545,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "ejm:13069",
-   "source": "ejm",
-   "institution": "Ghent University",
-   "title": "Postdoctoral position in macroeconomics",
-   "location": "Gent, BE",
-   "continent": "Europe",
-   "fields": [
-    "Macroeconomics; Monetary"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-08",
-   "posted": "2026-11-26",
-   "url": "https://econjobmarket.org/positions/13069",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "ejm:13072",
    "source": "ejm",
    "institution": "Universidad de San Andrés",
@@ -5774,6 +5729,34 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "ejm:13136",
+   "source": "ejm",
+   "institution": "Institut des Politiques Publiques",
+   "title": "Senior Economist at IPP",
+   "location": "Paris, FR",
+   "continent": "Europe",
+   "fields": [
+    "Environmental; Energy; Ag. Econ",
+    "Industrial Organization",
+    "Labor; Demographic Economics",
+    "Public Economics",
+    "Urban; Rural; Regional Economics",
+    "Health; Education; Welfare",
+    "Applied microeconomics"
+   ],
+   "position_types": [
+    "Other academic"
+   ],
+   "section": null,
+   "deadline": "2027-03-07",
+   "posted": "2026-12-24",
+   "url": "https://econjobmarket.org/positions/13136",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "ejm:13137",
    "source": "ejm",
    "institution": "Université de Genève",
@@ -5981,6 +5964,28 @@
    "predoc": false,
    "senior": true,
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ejm:13146",
+   "source": "ejm",
+   "institution": "University of Saskatchewan",
+   "title": "Assistant professor in international trade",
+   "location": "Saskatoon, CA",
+   "continent": "North America",
+   "fields": [
+    "International Trade"
+   ],
+   "position_types": [
+    "Assistant Professor"
+   ],
+   "section": null,
+   "deadline": "2027-02-05",
+   "posted": "2026-12-24",
+   "url": "https://econjobmarket.org/positions/13146",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-24"
   },
   {
    "id": "joe:111477855",
@@ -24808,42 +24813,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13136",
-   "source": "ejm",
-   "institution": "Institut des Politiques Publiques",
-   "title": "Senior Economist",
-   "location": "Paris, FR",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-03-07",
-   "posted": "2026-12-24",
-   "url": "https://econjobmarket.org/positions/13136",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "ejm:13146",
-   "source": "ejm",
-   "institution": "Department of Agricultural and Resource Economics, University of Saskatchewan",
-   "title": "Assistant Professor, International Trade",
-   "location": "Saskatoon, CA",
-   "continent": "North America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-02-05",
-   "posted": "2026-12-24",
-   "url": "https://econjobmarket.org/positions/13146",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-24"
-  },
-  {
    "id": "ejm:13147",
    "source": "ejm",
    "institution": "Faculty of Economics, University of Cambridge",
@@ -24860,6 +24829,42 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "ejm:13069",
+   "source": "ejm",
+   "institution": "Department of Economics, Ghent University",
+   "title": "Postdoctoral Scholar, Macroeconomics; Monetary",
+   "location": "Gent, BE",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-08",
+   "posted": "2026-11-26",
+   "url": "https://econjobmarket.org/positions/13069",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-26"
+  },
+  {
+   "id": "ejm:12595",
+   "source": "ejm",
+   "institution": "Economics, Finance, and Marketing, Tennessee Tech University",
+   "title": "Assistant Professor/Associate Professor, Economics",
+   "location": "Cookeville, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-25",
+   "posted": "2026-08-25",
+   "url": "https://econjobmarket.org/positions/12595",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-08-30"
   }
  ]
 }
