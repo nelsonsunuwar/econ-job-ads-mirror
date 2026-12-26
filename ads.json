@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T02:37:33Z",
+ "generated_at": "2026-12-26T11:15:21Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 249,
    "site_listing": 238,
-   "site_extra": 1,
+   "site_extra": 2,
    "not_live": 6,
    "dead": 0
   },
@@ -3239,31 +3239,6 @@
    "first_seen": "2026-11-02"
   },
   {
-   "id": "ejm:12970",
-   "source": "ejm",
-   "institution": "American University of Armenia",
-   "title": "Full-Time Faculty Position in Economics",
-   "location": "Yerevan, AM",
-   "continent": "Asia",
-   "fields": [
-    "Econometrics",
-    "Urban; Rural; Regional Economics",
-    "Business Economics"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-26",
-   "posted": "2026-11-03",
-   "url": "https://econjobmarket.org/positions/12970",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-04"
-  },
-  {
    "id": "ejm:12971",
    "source": "ejm",
    "institution": "Lake Lucerne Institute",
@@ -4687,28 +4662,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "ejm:13080",
-   "source": "ejm",
-   "institution": "CY Cergy Paris Université",
-   "title": "Postdoctoral Researcher – Industrial Organization (ANR Thin Markets)",
-   "location": "Cergy-Pontoise, FR",
-   "continent": "Europe",
-   "fields": [
-    "Industrial Organization"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-07",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13080",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "ejm:13081",
    "source": "ejm",
    "institution": "University of Luxembourg",
@@ -5986,6 +5939,36 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "ejm:13147",
+   "source": "ejm",
+   "institution": "University of Cambridge",
+   "title": "University Assistant Professor",
+   "location": "Cambridge, GB",
+   "continent": "Europe",
+   "fields": [
+    "Econometrics",
+    "Experimental Economics",
+    "Finance",
+    "International Finance/Macro",
+    "Macroeconomics; Monetary",
+    "Behavioral Economics",
+    "Any field",
+    "Microeconomic theory",
+    "Applied microeconomics"
+   ],
+   "position_types": [
+    "Assistant Professor"
+   ],
+   "section": null,
+   "deadline": "2027-01-30",
+   "posted": "2026-12-25",
+   "url": "https://econjobmarket.org/positions/13147",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-25"
   },
   {
    "id": "joe:111477855",
@@ -24813,22 +24796,40 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13147",
+   "id": "ejm:13080",
    "source": "ejm",
-   "institution": "Faculty of Economics, University of Cambridge",
-   "title": "Assistant Professor, Economics",
-   "location": "Cambridge, GB",
+   "institution": "THEMA (Theorie Economique, Modelisation et Applications), CY Cergy Paris Université",
+   "title": "Postdoctoral Scholar, Industrial Organization",
+   "location": "Cergy-Pontoise, FR",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-01-30",
-   "posted": "2026-12-25",
-   "url": "https://econjobmarket.org/positions/13147",
+   "deadline": "2026-12-07",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13080",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-25"
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:12970",
+   "source": "ejm",
+   "institution": "College of Business and Economics, American University of Armenia",
+   "title": "Assistant Professor/Associate Professor, Business Economics/Econometrics/Urban; Rural; Regional Economics",
+   "location": "Yerevan, AM",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-26",
+   "posted": "2026-11-03",
+   "url": "https://econjobmarket.org/positions/12970",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-04"
   }
  ]
 }
