@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T21:35:12Z",
+ "generated_at": "2026-12-26T02:37:33Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 251,
-   "site_listing": 240,
-   "site_extra": 3,
+   "count": 249,
+   "site_listing": 238,
+   "site_extra": 1,
    "not_live": 6,
    "dead": 0
   },
@@ -24829,42 +24829,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-25"
-  },
-  {
-   "id": "ejm:13069",
-   "source": "ejm",
-   "institution": "Department of Economics, Ghent University",
-   "title": "Postdoctoral Scholar, Macroeconomics; Monetary",
-   "location": "Gent, BE",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-08",
-   "posted": "2026-11-26",
-   "url": "https://econjobmarket.org/positions/13069",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "ejm:12595",
-   "source": "ejm",
-   "institution": "Economics, Finance, and Marketing, Tennessee Tech University",
-   "title": "Assistant Professor/Associate Professor, Economics",
-   "location": "Cookeville, US",
-   "continent": "North America",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-25",
-   "posted": "2026-08-25",
-   "url": "https://econjobmarket.org/positions/12595",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-08-30"
   }
  ]
 }
