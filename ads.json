@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T20:25:55Z",
+ "generated_at": "2026-12-27T01:53:47Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 249,
-   "site_listing": 238,
-   "site_extra": 2,
+   "count": 247,
+   "site_listing": 236,
+   "site_extra": 0,
    "not_live": 6,
    "dead": 0
   },
@@ -24794,42 +24794,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "ejm:13080",
-   "source": "ejm",
-   "institution": "THEMA (Theorie Economique, Modelisation et Applications), CY Cergy Paris Université",
-   "title": "Postdoctoral Scholar, Industrial Organization",
-   "location": "Cergy-Pontoise, FR",
-   "continent": "Europe",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-07",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13080",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:12970",
-   "source": "ejm",
-   "institution": "College of Business and Economics, American University of Armenia",
-   "title": "Assistant Professor/Associate Professor, Business Economics/Econometrics/Urban; Rural; Regional Economics",
-   "location": "Yerevan, AM",
-   "continent": "Asia",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2026-12-26",
-   "posted": "2026-11-03",
-   "url": "https://econjobmarket.org/positions/12970",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-04"
   }
  ]
 }
