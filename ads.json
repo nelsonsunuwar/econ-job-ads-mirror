@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T01:53:47Z",
+ "generated_at": "2026-12-27T11:26:00Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 247,
    "site_listing": 236,
-   "site_extra": 0,
+   "site_extra": 1,
    "not_live": 6,
    "dead": 0
   },
@@ -4778,32 +4778,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-29"
-  },
-  {
-   "id": "ejm:13086",
-   "source": "ejm",
-   "institution": "University of Cologne",
-   "title": "Postdoc Applied Economics",
-   "location": "Cologne, DE",
-   "continent": "Europe",
-   "fields": [
-    "Development; Growth",
-    "Industrial Organization",
-    "International Trade",
-    "Labor; Demographic Economics",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-10",
-   "posted": "2026-11-28",
-   "url": "https://econjobmarket.org/positions/13086",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-28"
   },
   {
    "id": "ejm:13087",
@@ -24794,6 +24768,24 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ejm:13086",
+   "source": "ejm",
+   "institution": "Department of Economics, University of Cologne",
+   "title": "Postdoctoral Scholar, Applied microeconomics/Development; Growth/Industrial Organization/International Trade/Labor; Demographic Economics",
+   "location": "Cologne, DE",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-10",
+   "posted": "2026-11-28",
+   "url": "https://econjobmarket.org/positions/13086",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-28"
   }
  ]
 }
