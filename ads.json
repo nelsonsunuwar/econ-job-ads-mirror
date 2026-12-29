@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:01:59Z",
+ "generated_at": "2026-12-29T22:23:57Z",
  "sources": {
   "ejm": {
    "status": "ok",
@@ -11,7 +11,7 @@
   },
   "joe": {
    "status": "ok",
-   "count": 883
+   "count": 888
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -11636,6 +11636,33 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "joe:111478775",
+   "source": "joe",
+   "institution": "International University of Japan",
+   "title": "Assistant or Associate Professor",
+   "location": "Minami-Uonuma city, Japan",
+   "continent": "Asia",
+   "fields": [
+    "C1 Econometric and Statistical Methods and Methodology:  General",
+    "C2 Single Equation Models; Single Variables",
+    "H0 General",
+    "I0 General",
+    "I1 Health",
+    "I2 Education and Research Institutions",
+    "J0 General",
+    "J2 Demand and Supply of Labor"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478775",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "joe:111478394",
    "source": "joe",
    "institution": "Iowa State University",
@@ -11861,6 +11888,26 @@
    "first_seen": "2026-09-29"
   },
   {
+   "id": "joe:111478778",
+   "source": "joe",
+   "institution": "Jinan University",
+   "title": "Professor",
+   "location": "Guangzhou, China",
+   "continent": "Asia",
+   "fields": [
+    "A1 General Economics"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-07-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478778",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "joe:111478032",
    "source": "joe",
    "institution": "John Jay College of Criminal Justice - City University of New York",
@@ -12026,6 +12073,26 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-22"
+  },
+  {
+   "id": "joe:111478779",
+   "source": "joe",
+   "institution": "Karlsruhe Institute of Technology (KIT)",
+   "title": "Tenure Track Junior Professorship-Microeconomics",
+   "location": "Karlsruhe, Germany",
+   "continent": "Europe",
+   "fields": [
+    "D Microeconomics"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-01-25",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478779",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-29"
   },
   {
    "id": "joe:111478533",
@@ -13288,6 +13355,28 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "joe:111478776",
+   "source": "joe",
+   "institution": "Morocco Innovation and Evaluation Lab, UM6P/J-PAL/CID",
+   "title": "Postdoctoral Research Fellow",
+   "location": "Rabat, Morocco",
+   "continent": "Africa",
+   "fields": [
+    "C8 Data Collection and Data Estimation Methodology; Computer Programs",
+    "C9 Design of Experiments",
+    "O1 Economic Development"
+   ],
+   "position_types": [],
+   "section": "International: Other Academic (Visiting or Temporary)",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478776",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "joe:111477606",
    "source": "joe",
    "institution": "Murray State University",
@@ -14009,6 +14098,30 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-09"
+  },
+  {
+   "id": "joe:111478773",
+   "source": "joe",
+   "institution": "National Chengchi University",
+   "title": "Assistant Professor/ Associate Professor/ Full Professor",
+   "location": "Taipei City, Taiwan",
+   "continent": "Asia",
+   "fields": [
+    "00 00 - Default: Any Field",
+    "G Financial Economics",
+    "O Economic Development, Innovation, Technological Change, and Growth",
+    "Q Agricultural and Natural Resource Economics; Environmental and Ecological Economics",
+    "R Urban, Rural, Regional, Real Estate, and Transportation Economics"
+   ],
+   "position_types": [],
+   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
+   "deadline": "2027-02-15",
+   "posted": null,
+   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478773",
+   "predoc": false,
+   "senior": false,
+   "link_status": "ok",
+   "first_seen": "2026-12-29"
   },
   {
    "id": "joe:111477555",
