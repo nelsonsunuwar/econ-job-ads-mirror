@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T02:59:25Z",
+ "generated_at": "2026-12-30T12:15:15Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 249,
    "site_listing": 238,
-   "site_extra": 3,
+   "site_extra": 6,
    "not_live": 6,
    "dead": 0
   },
@@ -949,53 +949,6 @@
    "first_seen": "2026-09-17"
   },
   {
-   "id": "ejm:12675",
-   "source": "ejm",
-   "institution": "Lebanese American University",
-   "title": "Tenure-Track Faculty Position in Economics",
-   "location": "Byblos, LB",
-   "continent": "Asia",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-30",
-   "posted": "2026-09-21",
-   "url": "https://econjobmarket.org/positions/12675",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-22"
-  },
-  {
-   "id": "ejm:12677",
-   "source": "ejm",
-   "institution": "Universidad Carlos III de Madrid",
-   "title": "Assistant Professor of Economics",
-   "location": "Getafe, Madrid, ES",
-   "continent": "Europe",
-   "fields": [
-    "Econometrics",
-    "International Trade",
-    "Macroeconomics; Monetary",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-13",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12677",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
-  },
-  {
    "id": "ejm:12679",
    "source": "ejm",
    "institution": "Keystone Strategy",
@@ -1339,28 +1292,6 @@
    "first_seen": "2026-09-30"
   },
   {
-   "id": "ejm:12724",
-   "source": "ejm",
-   "institution": "University of Konstanz",
-   "title": "Postdoctoral Position in Macroeconomics",
-   "location": "Konstanz, DE",
-   "continent": "Europe",
-   "fields": [
-    "Macroeconomics; Monetary"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-08",
-   "posted": "2026-09-29",
-   "url": "https://econjobmarket.org/positions/12724",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-29"
-  },
-  {
    "id": "ejm:12728",
    "source": "ejm",
    "institution": "Özyeğin University",
@@ -1621,30 +1552,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-04"
-  },
-  {
-   "id": "ejm:12761",
-   "source": "ejm",
-   "institution": "ESSEC Business School",
-   "title": "Assistant/Associate Professor level in Econometrics / Data Analytics",
-   "location": "Cergy-Pontoise cedex, FR",
-   "continent": "Europe",
-   "fields": [
-    "Econometrics",
-    "Statistics"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-30",
-   "posted": "2026-10-05",
-   "url": "https://econjobmarket.org/positions/12761",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-05"
   },
   {
    "id": "ejm:12765",
@@ -3805,31 +3712,6 @@
    "first_seen": "2026-11-12"
   },
   {
-   "id": "ejm:13014",
-   "source": "ejm",
-   "institution": "Bocconi University",
-   "title": "1 Post-Doc Researcher - GREEN Research Center - Università Bocconi",
-   "location": "Milano, IT",
-   "continent": "Europe",
-   "fields": [
-    "Environmental; Energy; Ag. Econ",
-    "Finance",
-    "Behavioral Economics",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-30",
-   "posted": "2026-11-12",
-   "url": "https://econjobmarket.org/positions/13014",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-12"
-  },
-  {
    "id": "ejm:13017",
    "source": "ejm",
    "institution": "Banco de Mexico",
@@ -4753,31 +4635,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:13085",
-   "source": "ejm",
-   "institution": "Bocconi University",
-   "title": "Post-Doc Researcher in Environmental & Behavioral Economics - Università Bocconi",
-   "location": "Milano, IT",
-   "continent": "Europe",
-   "fields": [
-    "Environmental; Energy; Ag. Econ",
-    "Finance",
-    "Behavioral Economics",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-30",
-   "posted": "2026-11-30",
-   "url": "https://econjobmarket.org/positions/13085",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-29"
   },
   {
    "id": "ejm:13087",
@@ -5943,6 +5800,76 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "ejm:13148",
+   "source": "ejm",
+   "institution": "Economic Research Institute for ASEAN and East Asia",
+   "title": "Programme Manager for Energy (Transition Finance)",
+   "location": "Jakarta Pusat, ID",
+   "continent": "Asia",
+   "fields": [
+    "Development; Growth",
+    "Environmental; Energy; Ag. Econ",
+    "International Finance/Macro",
+    "Macroeconomics; Monetary",
+    "Management, General"
+   ],
+   "position_types": [
+    "Other academic"
+   ],
+   "section": null,
+   "deadline": "2027-02-01",
+   "posted": "2026-12-29",
+   "url": "https://econjobmarket.org/positions/13148",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "ejm:13149",
+   "source": "ejm",
+   "institution": "Western Norway University of Applied Sciences",
+   "title": "1 permanent position as Professor of Entrepreneurship and Innovation",
+   "location": "Bergem, NO",
+   "continent": "Europe",
+   "fields": [
+    "Other"
+   ],
+   "position_types": [
+    "Full Professor"
+   ],
+   "section": null,
+   "deadline": "2027-01-20",
+   "posted": "2026-12-29",
+   "url": "https://econjobmarket.org/positions/13149",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "ejm:13150",
+   "source": "ejm",
+   "institution": "HHL Leipzig Graduate School of Management",
+   "title": "Professorship for the DHL Group Chair of AI and Operations Management",
+   "location": "Leipzig, DE",
+   "continent": "Europe",
+   "fields": [
+    "Management, Information Technology"
+   ],
+   "position_types": [
+    "Full Professor"
+   ],
+   "section": null,
+   "deadline": "2027-02-15",
+   "posted": "2026-12-29",
+   "url": "https://econjobmarket.org/positions/13150",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-12-29"
   },
   {
    "id": "joe:111477855",
@@ -25050,58 +24977,112 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ejm:13150",
+   "id": "ejm:13085",
    "source": "ejm",
-   "institution": "HHL Leipzig Graduate School of Management",
-   "title": "Full Professor, Management, Information Technology",
-   "location": "Leipzig, DE",
+   "institution": "Economics, Bocconi University",
+   "title": "Postdoctoral Scholar, Applied microeconomics/Behavioral Economics/Environmental; Energy; Ag. Econ/Finance",
+   "location": "Milano, IT",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-02-15",
-   "posted": "2026-12-29",
-   "url": "https://econjobmarket.org/positions/13150",
+   "deadline": "2026-12-30",
+   "posted": "2026-11-30",
+   "url": "https://econjobmarket.org/positions/13085",
    "link_status": "ok",
    "predoc": false,
-   "senior": true,
-   "first_seen": "2026-12-29"
+   "senior": false,
+   "first_seen": "2026-11-29"
   },
   {
-   "id": "ejm:13148",
+   "id": "ejm:12675",
    "source": "ejm",
-   "institution": "Economic Research Institute for ASEAN and East Asia",
-   "title": "Programme Manager",
-   "location": "Jakarta Pusat, ID",
+   "institution": "Department of Economics, Lebanese American University",
+   "title": "Assistant Professor, Economics",
+   "location": "Byblos, LB",
    "continent": "Asia",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-02-01",
-   "posted": "2026-12-29",
-   "url": "https://econjobmarket.org/positions/13148",
+   "deadline": "2026-12-30",
+   "posted": "2026-09-21",
+   "url": "https://econjobmarket.org/positions/12675",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-09-22"
   },
   {
-   "id": "ejm:13149",
+   "id": "ejm:12677",
    "source": "ejm",
-   "institution": "Faculty of Technology, Environmental and Social Sciences, Western Norway University of Applied Sciences",
-   "title": "Full Professor, Economics",
-   "location": "Bergem, NO",
+   "institution": "Economics, Universidad Carlos III de Madrid",
+   "title": "Assistant Professor, Applied microeconomics/Econometrics/International Trade/Macroeconomics; Monetary",
+   "location": "Getafe, Madrid, ES",
    "continent": "Europe",
    "fields": [],
    "position_types": [],
    "section": null,
-   "deadline": "2027-01-20",
-   "posted": "2026-12-29",
-   "url": "https://econjobmarket.org/positions/13149",
+   "deadline": "2026-11-13",
+   "posted": "2026-09-30",
+   "url": "https://econjobmarket.org/positions/12677",
    "link_status": "ok",
    "predoc": false,
-   "senior": true,
-   "first_seen": "2026-12-29"
+   "senior": false,
+   "first_seen": "2026-09-30"
+  },
+  {
+   "id": "ejm:12724",
+   "source": "ejm",
+   "institution": "Department of Economics, University of Konstanz",
+   "title": "Assistant Professor, Macroeconomics; Monetary",
+   "location": "Konstanz, DE",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-08",
+   "posted": "2026-09-29",
+   "url": "https://econjobmarket.org/positions/12724",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-29"
+  },
+  {
+   "id": "ejm:13014",
+   "source": "ejm",
+   "institution": "Economics, Bocconi University",
+   "title": "Postdoctoral Scholar, Applied microeconomics/Behavioral Economics/Environmental; Energy; Ag. Econ/Finance",
+   "location": "Milano, IT",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-30",
+   "posted": "2026-11-12",
+   "url": "https://econjobmarket.org/positions/13014",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-12"
+  },
+  {
+   "id": "ejm:12761",
+   "source": "ejm",
+   "institution": "Information Systems, Decision Sciences and Statistics Department, ESSEC Business School",
+   "title": "Assistant Professor/Associate Professor, Econometrics/Statistics",
+   "location": "Cergy-Pontoise Cedex, FR",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-30",
+   "posted": "2026-10-05",
+   "url": "https://econjobmarket.org/positions/12761",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-05"
   }
  ]
 }
