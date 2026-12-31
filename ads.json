@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T03:03:11Z",
+ "generated_at": "2026-12-31T12:42:33Z",
  "sources": {
   "ejm": {
    "status": "ok",
-   "count": 243,
+   "count": 225,
    "site_listing": 231,
-   "site_extra": 0,
-   "not_live": 6,
+   "site_extra": 25,
+   "not_live": 3,
    "dead": 0
   },
   "joe": {
@@ -27,113 +27,6 @@
   "UGANDA"
  ],
  "ads": [
-  {
-   "id": "ejm:12293",
-   "source": "ejm",
-   "institution": "Hong Kong University of Science and Technology (Guangzhou)",
-   "title": "Postdoctoral Position Available in Environmental Economics",
-   "location": "Guangzhou, CN",
-   "continent": "Asia",
-   "fields": [
-    "Environmental; Energy; Ag. Econ"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-06-30",
-   "posted": "2026-01-13",
-   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:12293",
-   "link_status": "not_live",
-   "source_url": "https://econjobmarket.org/positions/12293",
-   "text": "Founded in June 2022, HKUST (GZ) is located in Nansha, Guangzhou, the geometric center of the Guangdong-Hong Kong-Macao Greater Bay Area. It is perfectly placed for geographical convenience and forms part of an axis for technological progress. They call it the new Silicon Valley of the East.\n\nIt is the world’s first university to experiment with an innovative academic structure. With Hubs and Thrusts instead of Schools and Departments, it is geared to promoting interdisciplinary learning in a restless search for innovative solutions to humanity’s major challenges.\n\nThe Carbon Neutrality and Climate Change (CNCC) Thrust at HKUST(GZ) aims to address key national priorities, train next generation of leaders who face global challenges of climate change, seize opportunities of the new industrial revolution, and develop technical, institutional and policy solutions for a shared sustainable future. For more information about the CNCC Thrust, please visit: https://www.hkust-gz.edu.cn/academics/hubs-and-thrust-areas/society-hub/carbon-neutrality-and-climate-change/ .\n\nThe Carbon Neutrality and Climate Change Thrust at the Hong Kong University of Science and Technology (Guangzhou) invites applications for a Postdoctoral Researcher position at the intersection of environmental economics and empirical industrial organization. This two-year appointment offers a unique opportunity to conduct cutting-edge research on the solar energy market within an excellent academic environment.\n\nAbout the Position:\n\nThe successful candidate will work closely with Professor Wenjun Wang and Sebastien Houde. The research employs structural econometric modeling to investigate how market structures and frictions shape the adoption and diffusion of residential solar photovoltaics, with direct implications for energy and environmental policy design.\n\nResearch Team:\n\nProf. Wenjun Wang (https://wenjunwang-econ.github.io)\n\nAssistant Professor, Carbon Neutrality and Climate Change Thrust, HKUST(GZ)\n\nProf. Sebastien Houde (https://sebastien-houde.com)\n\nAssociate Professor of Environmental Economics, HEC Lausanne, University of Lausanne\n\nKey Responsibilities:\n\n1. Develop and estimate random-coefficient discrete choice models (static and dynamic) using detailed, disaggregated data on solar installations.\n\n2. Analyze the role of market structure and friction in the residential solar market and assess their implications for energy demand and social welfare distribution.\n\n3. Design and conduct policy simulations to evaluate the heterogeneous impacts of economic shocks, such as trade tariffs.\n\nRequired Qualifications:\n\n1. A Ph.D. in Economics or a closely related field completed by the appointment start date.\n\n2. Demonstrated expertise in building and estimating structural models (BLP-type, static/dynamic). Experience in environmental industrial organization is highly desirable.\n\n3. Advanced programming proficiency in Stata and MATLAB.\n\nWhat We Offer:\n\n1. Two-year appointment with a highly competitive compensation and benefits package, including: (1) A comprehensive annual salary of 200,000-480,000 RMB ($28,571–$68,571 USD) provided by the Principal Investigator; (2) A government-funded living allowance of up to 700,000 RMB ($100,000 USD); (3) A government-funded research grant of up to 200,000 RMB ($28,571 USD); (4) Full social insurance and housing provident fund contributions.\n\n2. Additional Support & Opportunities: (1) Eligibility to apply for an academic talent subsidy of 120,000 RMB ($17,143 USD); (2) Active support in applying for research grants at various levels during the appointment; (3) Postdoctoral researchers who remain in Guangdong for work after their term may apply for a settlement allowance of up to 700,000 RMB ($100,000 USD); (4) Assistance in applying for municipal and district-level talent titles and associated benefits; (5) An excellent research environment with opportunities for international collaboration and academic exchange.\n\nApplication Instructions:\n\nTo apply or inquire about the position, please email Prof. Wenjun Wang at wenjunwang@hkust-gz.edu.cn. Applications must include a CV and their job market paper, with the email subject line formatted as: “Postdoc Application – [Your Name]”. Review of applications will commence immediately and will continue until the position is filled.",
-   "links": [
-    "https://www.hkust-gz.edu.cn/academics/hubs-and-thrust-areas/society-hub/carbon-neutrality-and-climate-change/",
-    "https://wenjunwang-econ.github.io",
-    "https://sebastien-houde.com"
-   ],
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "ejm:12319",
-   "source": "ejm",
-   "institution": "Institut des Politiques Publiques",
-   "title": "Internship / Stagiaire IPP",
-   "location": "Paris, FR",
-   "continent": "Europe",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-02-02",
-   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:12319",
-   "link_status": "not_live",
-   "source_url": "https://econjobmarket.org/positions/12319",
-   "text": "Offer description in English\n\nThe Institut des politiques publiques (IPP) is a policy research institute based in Paris, sponsored by the Paris School of Economics (PSE) and the Centre for Research in Economics and Statistics (CREST). The IPP aims at promoting analyses and quantitative evaluations of public policies based on the most recent methods used in economics.\n\nFor the different projects conducted by IPP, we hire research economists, research assistants and interns. Our areas of research cover a large number of topics: taxation, environmental and social policies, labour market issues, health and elderly care, education, ageing and pension policies, as well as housing and urban policies. All the projects involve teamwork, and you will have to work closely with other IPP economists and affiliated researchers.\n\nAs an intern, you will mainly work primarily on the policy evaluations IPP is involved in, cleaning datasets, conducting surveys, helping to write reports chapters…\n\nApplicants must take a master’s degree in Economics or related field. Oral and writing skills are of paramount importance, along with fluency in both French and English, as our studies are carried out for national and international bodies.\n\nWe rarely post internship offers on our website but regularly welcome students for internships. If you would like to complete an internship at IPP, we invite you to send us an unsolicited application. Applicants are encouraged to specify their availability period and preferred areas of expertise. We prefer long internships (4 months or more).\n\nWe regularly post job offers but you can also submit an unsolicited application by applying to this listing. Applicants are encouraged to specify their availability period and preferred areas of expertise. You will be contacted if your profile matches our needs. Please, just check carefully if there are no job offers posted recently by the IPP before applying to this permanent offer.\n\nHowever, please note that for unsolicited applications, we cannot guarantee a systematic response, unlike applications for our advertised job openings.\n\nApplications should be submitted via EconJobMarket.\n\nFor more information on IPP, please consult our website: www.ipp.eu\n\nIf you have any queries, please email recrutement@ipp.eu\n\nOffre de poste en français\n\nL'Institut des politiques publiques (IPP) est un centre de recherche en économie, spécialisé dans l’évaluation des politiques publiques basé à Paris et soutenu par l'Ecole d'Economie de Paris (PSE) et le Centre de Recherche en Economie et Statistique (CREST). L'IPP vise à promouvoir l’analyse et l’évaluation quantitative des politiques publiques en s’appuyant sur les méthodes les plus récentes de la recherche en économie.\n\nPour les différents projets menés par l'IPP, nous recherchons des économistes, assitant·e·s de recherche, stagiaires. Nos domaines de recherche couvrent un grand nombre de sujets : la fiscalité, les politiques environnementales et sociales, les questions relatives au marché du travail, la santé et l’autonomie des personnes âgées, l'éducation, les politiques de vieillissement et de retraite, ainsi que les politiques de logement et les politiques urbaines. Tous les projets impliquent un travail d'équipe et vous travaillerez en étroite collaboration avec d'autres économistes de l'IPP et des chercheurs affiliés.\n\nLe poste implique de travailler principalement sur les évaluations politiques menées par l'IPP, en participant à la consolidation des bases de données, la conduite d’enquête, l’aide à la rédaction des rapports. L'IPP vous intègre à un environnement de recherche quotidien au contact de vos collègues et grâce aux liens étroits avec l'École d'économie de Paris et le CREST.\n\nLes candidats doivent suivre un master en économie ou dans un domaine proche Les compétences orales et écrites sont primordiales, ainsi que la maîtrise du français et de l'anglais, nos études étant réalisées pour des organismes nationaux et internationaux.\n\nNous publions rarement des offres de stage sur notre site mais accueillons régulièrement des stagiaires. Nous vous invitons donc à soumettre une candidature spontanée en postulant à cette annonce. Nous privilégions les stages longs (4 mois ou plus). Les candidats sont encouragés à préciser leur période de disponibilité et leurs domaines d'expertise de prédilection. Vous serez contacté·e si votre profil correspond à nos besoins. Avant de postuler à cette offre permanente, vérifiez bien qu'aucune offre d'emploi récente n'a été publiée par l'IPP.\n\nVeuillez noter par ailleurs que pour les candidatures spontanées, nous ne garantissons pas une réponse systématique, contrairement aux candidatures en réponse à nos offres d'emploi.\n\nLes candidatures doivent être soumises via EconJobMarket.\n\nPour plus d'informations sur l'IPP, veuillez consulter notre site web : www.ipp.eu\n\nPour toute question, veuillez envoyer un courriel à recrutement@ipp.eu.",
-   "links": [
-    "https://www.ipp.eu/"
-   ],
-   "predoc": true,
-   "senior": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "ejm:12320",
-   "source": "ejm",
-   "institution": "Institut des Politiques Publiques",
-   "title": "Candidature spontanée / unsolicited application",
-   "location": "Paris, FR",
-   "continent": "Europe",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-02-02",
-   "url": "https://nelsonsunuwar.github.io/econ-job-ads-mirror/ad.html#ejm:12320",
-   "link_status": "not_live",
-   "source_url": "https://econjobmarket.org/positions/12320",
-   "text": "Offer description in english\n\nThe Institut des politiques publiques (IPP) is a policy research institute based in Paris, sponsored by the Paris School of Economics (PSE) and the Centre for Research in Economics and Statistics (CREST). The IPP aims at promoting analyses and quantitative evaluations of public policies based on the most recent methods used in economics.\n\nFor the different projects conducted by IPP, we hire research economists. Our areas of research cover a large number of topics: taxation, environmental and social policies, labour market issues, health and elderly care, education, ageing and pension policies, as well as housing and urban policies. All the projects involve teamwork, and you will have to work closely with other IPP economists and affiliated researchers.\n\nThe job involves working primarily on the policy evaluations IPP is involved in, while also offering an opportunity to develop one’s own research agenda, as the Institute provides access to detailed (and often unique) administrative data, research-oriented colleagues and the research environment of both the Paris School of Economics and CREST.\n\nApplicants must have a master's degree, or a Ph.D. degree in Economics or related field at the time, or very soon after, employment begins. Oral and writing skills are of paramount importance, along with fluency in both French and English, as our studies are carried out for national and international bodies.\n\nWe regularly post job offers, advertised on LinkedIn and Bluesky. But you can also submit an unsolicited application by applying to this listing. Applicants are encouraged to specify their availability period and preferred areas of expertise. You will be contacted if your profile matches our needs. Please, just check carefully if there are no job offers posted recently by the IPP before applying to this permanent offer.\n\nHowever, please note that for unsolicited applications, we do not guarantee a systematic response, unlike applications for our advertised job openings.\n\nApplications should be submitted via EconJobMarket.\n\nFor more information on IPP, please consult our website: www.ipp.eu\n\nIf you have any queries, please email recrutement@ipp.eu\n\nOffre de poste en français\n\nL'Institut des politiques publiques (IPP) est un centre de recherche en économie, spécialisé dans l’évaluation des politiques publiques basé à Paris et soutenu par l'Ecole d'Economie de Paris (PSE) et le Centre de Recherche en Economie et Statistique (CREST). L'IPP vise à promouvoir l’analyse et l’évaluation quantitative des politiques publiques en s’appuyant sur les méthodes les plus récentes de la recherche en économie.\n\nPour les différents projets menés par l'IPP, nous recherchons des économistes. Nos domaines de recherche couvrent un grand nombre de sujets : la fiscalité, les politiques environnementales et sociales, les questions relatives au marché du travail, la santé et l’autonomie des personnes âgées, l'éducation, les politiques de vieillissement et de retraite, ainsi que les politiques de logement et les politiques urbaines. Tous les projets impliquent un travail d'équipe et vous travaillerez en étroite collaboration avec d'autres économistes de l'IPP et des chercheurs affiliés.\n\nLe poste implique de travailler principalement sur les évaluations politiques menées par l'IPP, tout en offrant la possibilité de poursuivre ses propres thèmes de recherche. L'IPP offre en effet un accès à de nombreuses données administratives très complètes (et souvent uniques), et vous intègre à un environnement de recherche quotidien au contact de vos collègues et grâce aux liens étroits avec l'École d'économie de Paris et le CREST.\n\nLes candidats doivent être titulaires d'un master ou d'un doctorat en économie ou dans un domaine proche au moment de leur entrée en fonction ou très peu de temps après. Les compétences orales et écrites sont primordiales, ainsi que la maîtrise du français et de l'anglais, nos études étant réalisées pour des organismes nationaux et internationaux.\n\nNous publions régulièrement des offres d'emploi et les diffusons sur linkedin et bluesky. Mais vous pouvez également soumettre une candidature spontanée en postulant à cette annonce. Les candidats sont encouragés à préciser leur période de disponibilité et leurs domaines d'expertise de prédilection. Vous serez contacté·e si votre profil correspond à nos besoins. Avant de postuler à cette offre permanente, vérifiez bien qu'aucune offre d'emploi récente n'a été publiée par l'IPP.\n\nVeuillez noter par ailleurs que pour les candidatures spontanées, nous ne garantissons pas une réponse systématique, contrairement aux candidatures en réponse à nos offres d'emploi.\n\nLes candidatures doivent être soumises via EconJobMarket.\n\nPour plus d'informations sur l'IPP, veuillez consulter notre site web : www.ipp.eu\n\nPour toute question, veuillez envoyer un courriel à recrutement@ipp.eu.",
-   "links": [
-    "http://www.ipp.eu/"
-   ],
-   "predoc": true,
-   "senior": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "ejm:12348",
-   "source": "ejm",
-   "institution": "Jinan University",
-   "title": "International Research Fellow",
-   "location": "Guangzhou, CN",
-   "continent": "Asia",
-   "fields": [
-    "Any field",
-    "Other",
-    "Statistics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-02-11",
-   "url": "https://econjobmarket.org/positions/12348",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-08-30"
-  },
   {
    "id": "ejm:12405",
    "source": "ejm",
@@ -210,34 +103,6 @@
    "deadline": "2026-11-01",
    "posted": "2026-04-20",
    "url": "https://econjobmarket.org/positions/12463",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "ejm:12485",
-   "source": "ejm",
-   "institution": "CY Cergy Paris Université",
-   "title": "Postdoctoral Researcher (3 Years) – Transport / Urban Economics / Data Science",
-   "location": "Cergy-Pontoise, FR",
-   "continent": "Europe",
-   "fields": [
-    "Econometrics",
-    "Environmental; Energy; Ag. Econ",
-    "Public Economics",
-    "Behavioral Economics",
-    "Any field",
-    "Urban; Rural; Regional Economics",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-05-20",
-   "url": "https://econjobmarket.org/positions/12485",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
@@ -737,29 +602,6 @@
    "first_seen": "2026-09-12"
   },
   {
-   "id": "ejm:12647",
-   "source": "ejm",
-   "institution": "University of Amsterdam",
-   "title": "Assistant or Associate Professor in Finance",
-   "location": "Amsterdam, NL",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-17",
-   "posted": "2026-09-13",
-   "url": "https://econjobmarket.org/positions/12647",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-14"
-  },
-  {
    "id": "ejm:12649",
    "source": "ejm",
    "institution": "University of Chicago",
@@ -777,28 +619,6 @@
    "deadline": "2027-03-31",
    "posted": "2026-09-15",
    "url": "https://econjobmarket.org/positions/12649",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-16"
-  },
-  {
-   "id": "ejm:12650",
-   "source": "ejm",
-   "institution": "McGill University",
-   "title": "Assistant Professor, Theory",
-   "location": "Montreal, CA",
-   "continent": "North America",
-   "fields": [
-    "Microeconomic theory"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-15",
-   "posted": "2026-09-15",
-   "url": "https://econjobmarket.org/positions/12650",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
@@ -848,52 +668,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-09-17"
-  },
-  {
-   "id": "ejm:12668",
-   "source": "ejm",
-   "institution": "Ben-Gurion University of the Negev",
-   "title": "Open-rank Tenure-Track position in Economics",
-   "location": "Be'er Sheva, IL",
-   "continent": "Asia",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-09-22",
-   "url": "https://econjobmarket.org/positions/12668",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-22"
-  },
-  {
-   "id": "ejm:12669",
-   "source": "ejm",
-   "institution": "University of Michigan",
-   "title": "Assistant Professor of Economics - Any Field",
-   "location": "Ann Arbor, US",
-   "continent": "North America",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-09-28",
-   "url": "https://econjobmarket.org/positions/12669",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-28"
   },
   {
    "id": "ejm:12670",
@@ -947,38 +721,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-09-17"
-  },
-  {
-   "id": "ejm:12679",
-   "source": "ejm",
-   "institution": "Keystone Strategy",
-   "title": "Economist",
-   "location": "London, GB",
-   "continent": "Europe",
-   "fields": [
-    "Econometrics",
-    "Experimental Economics",
-    "Industrial Organization",
-    "Behavioral Economics",
-    "Business Economics",
-    "Computational Economics",
-    "Decision Sciences",
-    "Marketing",
-    "Organizational Behavior",
-    "Microeconomic theory",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Consultant"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-09-18",
-   "url": "https://econjobmarket.org/positions/12679",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-19"
   },
   {
    "id": "ejm:12680",
@@ -1121,31 +863,6 @@
    "first_seen": "2026-09-28"
   },
   {
-   "id": "ejm:12701",
-   "source": "ejm",
-   "institution": "Columbia University",
-   "title": "Associate Professor (tenured)/Professor",
-   "location": "New York, US",
-   "continent": "North America",
-   "fields": [
-    "Finance",
-    "Labor; Demographic Economics",
-    "Macroeconomics; Monetary"
-   ],
-   "position_types": [
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-09-28",
-   "url": "https://econjobmarket.org/positions/12701",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-09-28"
-  },
-  {
    "id": "ejm:12703",
    "source": "ejm",
    "institution": "University of Lisbon",
@@ -1166,55 +883,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-08"
-  },
-  {
-   "id": "ejm:12709",
-   "source": "ejm",
-   "institution": "University of British Columbia",
-   "title": "Tenure Track Position in International Trade and/or Industrial Organization",
-   "location": "Vancouver, CA",
-   "continent": "North America",
-   "fields": [
-    "Industrial Organization",
-    "International Trade"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-09",
-   "posted": "2026-09-25",
-   "url": "https://econjobmarket.org/positions/12709",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-26"
-  },
-  {
-   "id": "ejm:12710",
-   "source": "ejm",
-   "institution": "Ashoka University",
-   "title": "Faculty Positions at Department of Economics, Ashoka University (Open Rank)",
-   "location": "Sonepat, IN",
-   "continent": "Asia",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-30",
-   "posted": "2026-09-28",
-   "url": "https://econjobmarket.org/positions/12710",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-28"
   },
   {
    "id": "ejm:12718",
@@ -1268,30 +936,6 @@
    "first_seen": "2026-09-28"
   },
   {
-   "id": "ejm:12722",
-   "source": "ejm",
-   "institution": "Reserve Bank of Australia",
-   "title": "Researcher/Senior Researcher",
-   "location": "Sydney, AU",
-   "continent": "Oceania",
-   "fields": [
-    "International Finance/Macro",
-    "Macroeconomics; Monetary",
-    "Computational Economics"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-01",
-   "posted": "2026-09-30",
-   "url": "https://econjobmarket.org/positions/12722",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-09-30"
-  },
-  {
    "id": "ejm:12728",
    "source": "ejm",
    "institution": "Özyeğin University",
@@ -1336,28 +980,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-03"
-  },
-  {
-   "id": "ejm:12738",
-   "source": "ejm",
-   "institution": "Universitat Autònoma de Barcelona",
-   "title": "Tenure-track position in applied economics",
-   "location": "Cerdanyola del Vallés (Bellaterra), ES",
-   "continent": "Europe",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-29",
-   "posted": "2026-10-01",
-   "url": "https://econjobmarket.org/positions/12738",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-01"
   },
   {
    "id": "ejm:12741",
@@ -1454,31 +1076,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-03"
-  },
-  {
-   "id": "ejm:12750",
-   "source": "ejm",
-   "institution": "Columbia University",
-   "title": "Assistant Professor/Associate Professor (tenure-track)",
-   "location": "New York, US",
-   "continent": "North America",
-   "fields": [
-    "Finance",
-    "Labor; Demographic Economics",
-    "Macroeconomics; Monetary"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-10-02",
-   "url": "https://econjobmarket.org/positions/12750",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-02"
   },
   {
    "id": "ejm:12755",
@@ -1599,28 +1196,6 @@
    "first_seen": "2026-10-06"
   },
   {
-   "id": "ejm:12767",
-   "source": "ejm",
-   "institution": "University of Zurich",
-   "title": "Pre-Doctoral Program – Global Talent Common Application",
-   "location": "Zürich, CH",
-   "continent": "Europe",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Research Assistant (Pre-Doc)"
-   ],
-   "section": null,
-   "deadline": "2026-11-15",
-   "posted": "2026-10-06",
-   "url": "https://econjobmarket.org/positions/12767",
-   "link_status": "ok",
-   "predoc": true,
-   "senior": false,
-   "first_seen": "2026-10-07"
-  },
-  {
    "id": "ejm:12768",
    "source": "ejm",
    "institution": "University of Chicago",
@@ -1712,29 +1287,6 @@
    "first_seen": "2026-10-08"
   },
   {
-   "id": "ejm:12777",
-   "source": "ejm",
-   "institution": "ESSEC Business School",
-   "title": "Faculty positions in finance",
-   "location": "Cergy-Pontoise, FR",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-20",
-   "posted": "2026-10-10",
-   "url": "https://econjobmarket.org/positions/12777",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-10"
-  },
-  {
    "id": "ejm:12782",
    "source": "ejm",
    "institution": "Universidad de Alicante",
@@ -1802,28 +1354,6 @@
    "first_seen": "2026-10-09"
   },
   {
-   "id": "ejm:12789",
-   "source": "ejm",
-   "institution": "Federal Reserve Bank of Philadelphia",
-   "title": "Senior Economist or Economic Advisor and Economist",
-   "location": "Philadelphia, US",
-   "continent": "North America",
-   "fields": [
-    "Macroeconomics; Monetary"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-01",
-   "posted": "2026-10-09",
-   "url": "https://econjobmarket.org/positions/12789",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-09"
-  },
-  {
    "id": "ejm:12795",
    "source": "ejm",
    "institution": "Monash University",
@@ -1868,57 +1398,6 @@
    "deadline": "2027-01-31",
    "posted": "2026-10-12",
    "url": "https://econjobmarket.org/positions/12805",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-13"
-  },
-  {
-   "id": "ejm:12808",
-   "source": "ejm",
-   "institution": "Indian Institute of Technology, Kanpur",
-   "title": "Faculty positions at the Department of Economic Sciences, IIT Kanpur",
-   "location": "Kanpur, IN",
-   "continent": "Asia",
-   "fields": [
-    "Finance",
-    "Industrial Organization",
-    "International Trade",
-    "Macroeconomics; Monetary",
-    "Urban; Rural; Regional Economics",
-    "Computational Economics"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-10",
-   "posted": "2026-10-14",
-   "url": "https://econjobmarket.org/positions/12808",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-14"
-  },
-  {
-   "id": "ejm:12810",
-   "source": "ejm",
-   "institution": "STATEC Research ASBL",
-   "title": "Junior Economist",
-   "location": "Belvaux, LU",
-   "continent": "Europe",
-   "fields": [
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-10-13",
-   "url": "https://econjobmarket.org/positions/12810",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
@@ -1987,28 +1466,6 @@
    "deadline": "2026-11-15",
    "posted": "2026-10-15",
    "url": "https://econjobmarket.org/positions/12825",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-15"
-  },
-  {
-   "id": "ejm:12828",
-   "source": "ejm",
-   "institution": "Federal Reserve Bank of Boston",
-   "title": "Principal Economist/Principal Economist and Policy Advisor",
-   "location": "Boston, US",
-   "continent": "North America",
-   "fields": [
-    "Macroeconomics; Monetary"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-10-15",
-   "url": "https://econjobmarket.org/positions/12828",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
@@ -2214,50 +1671,6 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "ejm:12848",
-   "source": "ejm",
-   "institution": "Capital Fund Management",
-   "title": "Quantitative economics researcher",
-   "location": "Paris, FR",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-10-16",
-   "url": "https://econjobmarket.org/positions/12848",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "ejm:12851",
-   "source": "ejm",
-   "institution": "Ludwig-Maximilians-Universitat München (LMU) (University of Munich)",
-   "title": "Assistant Professorships",
-   "location": "München, DE",
-   "continent": "Europe",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-23",
-   "posted": "2026-10-16",
-   "url": "https://econjobmarket.org/positions/12851",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-16"
-  },
-  {
    "id": "ejm:12852",
    "source": "ejm",
    "institution": "University of Victoria",
@@ -2369,51 +1782,6 @@
    "first_seen": "2026-10-17"
   },
   {
-   "id": "ejm:12863",
-   "source": "ejm",
-   "institution": "University of Guelph",
-   "title": "Assistant Professor in Empirical Applied Microeconomics",
-   "location": "Guelph, CA",
-   "continent": "North America",
-   "fields": [
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-01",
-   "posted": "2026-10-17",
-   "url": "https://econjobmarket.org/positions/12863",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-17"
-  },
-  {
-   "id": "ejm:12864",
-   "source": "ejm",
-   "institution": "University of Guelph",
-   "title": "Assistant Professor in Macroeconomics",
-   "location": "Guelph, CA",
-   "continent": "North America",
-   "fields": [
-    "International Finance/Macro",
-    "Macroeconomics; Monetary"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-01",
-   "posted": "2026-10-17",
-   "url": "https://econjobmarket.org/positions/12864",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-17"
-  },
-  {
    "id": "ejm:12865",
    "source": "ejm",
    "institution": "University of Saskatchewan",
@@ -2463,31 +1831,6 @@
    "deadline": "2027-10-19",
    "posted": "2026-10-20",
    "url": "https://econjobmarket.org/positions/12866",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-21"
-  },
-  {
-   "id": "ejm:12867",
-   "source": "ejm",
-   "institution": "University of Haifa",
-   "title": "Assistant/Associate/Full Professor",
-   "location": "Haifa, IL",
-   "continent": "Asia",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Associate Professor",
-    "Full Professor",
-    "Lecturer",
-    "Senior Lecturer"
-   ],
-   "section": null,
-   "deadline": "2026-12-01",
-   "posted": "2026-10-21",
-   "url": "https://econjobmarket.org/positions/12867",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
@@ -2606,28 +1949,6 @@
    "first_seen": "2026-10-27"
   },
   {
-   "id": "ejm:12899",
-   "source": "ejm",
-   "institution": "ESMT Berlin",
-   "title": "Predoctoral Researcher (gn)",
-   "location": "Berlin, DE",
-   "continent": "Europe",
-   "fields": [
-    "Business Economics"
-   ],
-   "position_types": [
-    "Research Assistant (Pre-Doc)"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-10-21",
-   "url": "https://econjobmarket.org/positions/12899",
-   "link_status": "ok",
-   "predoc": true,
-   "senior": false,
-   "first_seen": "2026-10-22"
-  },
-  {
    "id": "ejm:12901",
    "source": "ejm",
    "institution": "University of Maryland",
@@ -2694,72 +2015,6 @@
    "first_seen": "2026-10-24"
   },
   {
-   "id": "ejm:12906",
-   "source": "ejm",
-   "institution": "Korea Institute for International Economic Policy (KIEP)",
-   "title": "Associate Research Fellow Positions (KIEP)",
-   "location": "Sejong, KR",
-   "continent": "Asia",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-01",
-   "posted": "2026-10-27",
-   "url": "https://econjobmarket.org/positions/12906",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-27"
-  },
-  {
-   "id": "ejm:12912",
-   "source": "ejm",
-   "institution": "PGIM",
-   "title": "Associate, Portfolio Analytics | PGIM Strategic Capital Group (Hybrid/Newark,NJ)",
-   "location": "Newark, US",
-   "continent": "North America",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Other nonacademic"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-10-23",
-   "url": "https://econjobmarket.org/positions/12912",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "ejm:12914",
-   "source": "ejm",
-   "institution": "New York University",
-   "title": "Faculty Fellow",
-   "location": "New York, US",
-   "continent": "North America",
-   "fields": [
-    "Other"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-10-23",
-   "url": "https://econjobmarket.org/positions/12914",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-23"
-  },
-  {
    "id": "ejm:12915",
    "source": "ejm",
    "institution": "Cornell University",
@@ -2809,47 +2064,6 @@
    "first_seen": "2026-10-24"
   },
   {
-   "id": "ejm:12922",
-   "source": "ejm",
-   "institution": "Pontificia Universidad Católica de Chile",
-   "title": "Assistant/Associate Professor in IO/Strategy, OB/HR, Marketing, and Finance",
-   "location": "Santiago, CL",
-   "continent": "Latin America",
-   "fields": [
-    "Econometrics",
-    "Experimental Economics",
-    "Finance",
-    "Industrial Organization",
-    "International Finance/Macro",
-    "International Trade",
-    "Labor; Demographic Economics",
-    "Behavioral Economics",
-    "Any field",
-    "Business Economics",
-    "Accounting",
-    "Management, General",
-    "Management, Information Technology",
-    "Marketing",
-    "Operations Research",
-    "Organizational Behavior",
-    "Microeconomic theory",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-29",
-   "posted": "2026-10-24",
-   "url": "https://econjobmarket.org/positions/12922",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-24"
-  },
-  {
    "id": "ejm:12926",
    "source": "ejm",
    "institution": "Northeastern University",
@@ -2873,28 +2087,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-24"
-  },
-  {
-   "id": "ejm:12935",
-   "source": "ejm",
-   "institution": "University of Guelph",
-   "title": "Assistant Professor in Economics",
-   "location": "Guelph, CA",
-   "continent": "North America",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-01",
-   "posted": "2026-10-27",
-   "url": "https://econjobmarket.org/positions/12935",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-27"
   },
   {
    "id": "ejm:12936",
@@ -3068,59 +2260,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-10-30"
-  },
-  {
-   "id": "ejm:12957",
-   "source": "ejm",
-   "institution": "University of Amsterdam",
-   "title": "Assistant (tenure track) and/or Associate Professor in Financial Econometrics",
-   "location": "AMSTERDAM, NL",
-   "continent": "Europe",
-   "fields": [
-    "Econometrics"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-23",
-   "posted": "2026-10-30",
-   "url": "https://econjobmarket.org/positions/12957",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-31"
-  },
-  {
-   "id": "ejm:12958",
-   "source": "ejm",
-   "institution": "University of Amsterdam",
-   "title": "Assistant (tenure track) or Associate Professor in Macroeconomics",
-   "location": "AMSTERDAM, NL",
-   "continent": "Europe",
-   "fields": [
-    "Development; Growth",
-    "Environmental; Energy; Ag. Econ",
-    "International Finance/Macro",
-    "International Trade",
-    "Labor; Demographic Economics",
-    "Macroeconomics; Monetary",
-    "Public Economics",
-    "Political Economy"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor"
-   ],
-   "section": null,
-   "deadline": "2026-11-23",
-   "posted": "2026-10-30",
-   "url": "https://econjobmarket.org/positions/12958",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-31"
   },
   {
    "id": "ejm:12961",
@@ -3478,32 +2617,6 @@
    "first_seen": "2026-11-10"
   },
   {
-   "id": "ejm:13000",
-   "source": "ejm",
-   "institution": "IÉSEG School of Management",
-   "title": "Postdoc in Behavioral & Climate Economics and Decision-Making under Uncertainty",
-   "location": "Lille, FR",
-   "continent": "Europe",
-   "fields": [
-    "Environmental; Energy; Ag. Econ",
-    "Experimental Economics",
-    "Public Economics",
-    "Behavioral Economics",
-    "Decision Sciences"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-18",
-   "posted": "2026-11-10",
-   "url": "https://econjobmarket.org/positions/13000",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-10"
-  },
-  {
    "id": "ejm:13002",
    "source": "ejm",
    "institution": "Kiel Institute for the World Economy",
@@ -3627,39 +2740,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-11"
-  },
-  {
-   "id": "ejm:13010",
-   "source": "ejm",
-   "institution": "Shiv Nadar University Chennai",
-   "title": "Faculty Recruitment | Center for Economic Analysis and Applied Data Science",
-   "location": "Chennai, IN",
-   "continent": "Asia",
-   "fields": [
-    "Econometrics",
-    "Economic History",
-    "Finance",
-    "International Finance/Macro",
-    "Behavioral Economics",
-    "Business Economics",
-    "Computational Economics",
-    "Decision Sciences",
-    "Statistics",
-    "Applied microeconomics"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-11-12",
-   "url": "https://econjobmarket.org/positions/13010",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-12"
   },
   {
    "id": "ejm:13011",
@@ -3975,32 +3055,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "ejm:13037",
-   "source": "ejm",
-   "institution": "University of Milan Bicocca",
-   "title": "Postdoctoral Research Fellow at DEMS UniMiB: AI, Automation and Economic Growth",
-   "location": "Milano, IT",
-   "continent": "Europe",
-   "fields": [
-    "Development; Growth",
-    "Environmental; Energy; Ag. Econ",
-    "International Trade",
-    "Labor; Demographic Economics",
-    "Macroeconomics; Monetary"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-11-19",
-   "url": "https://econjobmarket.org/positions/13037",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-19"
-  },
-  {
    "id": "ejm:13038",
    "source": "ejm",
    "institution": "Aalto University",
@@ -4068,30 +3122,6 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "ejm:13042",
-   "source": "ejm",
-   "institution": "LUISS Guido Carli",
-   "title": "Expression of Interest: Postdoctoral Research Position in Economics",
-   "location": "Roma, IT",
-   "continent": "Europe",
-   "fields": [
-    "Industrial Organization",
-    "Computational Economics",
-    "Microeconomic theory"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-12-03",
-   "url": "https://econjobmarket.org/positions/13042",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-01"
   },
   {
    "id": "ejm:13044",
@@ -4426,30 +3456,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "id": "ejm:13073",
-   "source": "ejm",
-   "institution": "New York University Shanghai",
-   "title": "Tenured/Tenure-Track Position in Economics",
-   "location": "Shanghai, CN",
-   "continent": "Asia",
-   "fields": [
-    "Any field",
-    "Health; Education; Welfare"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-12-01",
-   "url": "https://econjobmarket.org/positions/13073",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "ejm:13074",
    "source": "ejm",
    "institution": "University College Dublin",
@@ -4491,78 +3497,6 @@
    "link_status": "ok",
    "predoc": false,
    "senior": true,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:13078",
-   "source": "ejm",
-   "institution": "University of Luxembourg",
-   "title": "Associate or Full Professor in Finance",
-   "location": "Luxembourg, LU",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13078",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:13079",
-   "source": "ejm",
-   "institution": "Université Libre de Bruxelles",
-   "title": "Full-Time Academic Position in Machine Learning, Data Analytics & AI",
-   "location": "Brussels, BE",
-   "continent": "Europe",
-   "fields": [
-    "Econometrics",
-    "Computational Economics",
-    "Operations Research",
-    "Statistics"
-   ],
-   "position_types": [
-    "Assistant Professor",
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13079",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ejm:13081",
-   "source": "ejm",
-   "institution": "University of Luxembourg",
-   "title": "Assistant Professor in Finance",
-   "location": "Luxembourg, LU",
-   "continent": "Europe",
-   "fields": [
-    "Finance"
-   ],
-   "position_types": [
-    "Assistant Professor"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-11-27",
-   "url": "https://econjobmarket.org/positions/13081",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
    "first_seen": "2026-11-27"
   },
   {
@@ -25021,6 +23955,456 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ejm:12789",
+   "source": "ejm",
+   "institution": "Federal Reserve Bank of Philadelphia",
+   "title": "Senior Economist or Economic Advisor and Economist",
+   "location": "Philadelphia, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-01",
+   "posted": "2026-10-09",
+   "url": "https://econjobmarket.org/positions/12789",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-09"
+  },
+  {
+   "id": "ejm:12808",
+   "source": "ejm",
+   "institution": "Department of Economic Sciences, Indian Institute of Technology, Kanpur",
+   "title": "Assistant Professor/Associate Professor/Full Professor, Computational Economics/Finance/Industrial Organization/International Trade/Macroeconomics; Monetary/Urban; Rural; Regional Economics",
+   "location": "Kanpur, IN",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-10",
+   "posted": "2026-10-14",
+   "url": "https://econjobmarket.org/positions/12808",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "ejm:12810",
+   "source": "ejm",
+   "institution": "STATEC Research ASBL",
+   "title": "Junior Researcher in Economics",
+   "location": "Belvaux, LU",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-10-13",
+   "url": "https://econjobmarket.org/positions/12810",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-13"
+  },
+  {
+   "id": "ejm:13073",
+   "source": "ejm",
+   "institution": "New York University Shanghai",
+   "title": "Assistant Professor/Associate Professor, Economics",
+   "location": "Shanghai, CN",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-12-01",
+   "url": "https://econjobmarket.org/positions/13073",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ejm:13078",
+   "source": "ejm",
+   "institution": "Faculty of Law, Economics and Finance, University of Luxembourg",
+   "title": "Associate Professor/Full Professor, Finance",
+   "location": "Luxembourg, LU",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13078",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:13079",
+   "source": "ejm",
+   "institution": "Solvay Brussels School Economics and Management, Université Libre de Bruxelles",
+   "title": "Assistant Professor/Associate Professor/Full Professor, Computational Economics/Econometrics/Operations Research/Statistics",
+   "location": "Brussels, BE",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13079",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:13081",
+   "source": "ejm",
+   "institution": "Faculty of Law, Economics and Finance, University of Luxembourg",
+   "title": "Assistant Professor, Finance",
+   "location": "Luxembourg, LU",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-11-27",
+   "url": "https://econjobmarket.org/positions/13081",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ejm:12828",
+   "source": "ejm",
+   "institution": "Federal Reserve Bank of Boston",
+   "title": "Principal Economist and Policy Advisor",
+   "location": "Boston, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-10-15",
+   "url": "https://econjobmarket.org/positions/12828",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-15"
+  },
+  {
+   "id": "ejm:12848",
+   "source": "ejm",
+   "institution": "Capital Fund Management",
+   "title": "Quantitative economics researcher",
+   "location": "Paris, FR",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-10-16",
+   "url": "https://econjobmarket.org/positions/12848",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ejm:12851",
+   "source": "ejm",
+   "institution": "Department of Economics, Ludwig-Maximilians-Universitat München (LMU) (University of Munich)",
+   "title": "Assistant Professor, Economics",
+   "location": "München, DE",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-23",
+   "posted": "2026-10-16",
+   "url": "https://econjobmarket.org/positions/12851",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-16"
+  },
+  {
+   "id": "ejm:12348",
+   "source": "ejm",
+   "institution": "Institute for Economic and  Social Research (IESR), Jinan University",
+   "title": "International Research Fellow",
+   "location": "Guangzhou, CN",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-02-11",
+   "url": "https://econjobmarket.org/positions/12348",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-08-30"
+  },
+  {
+   "id": "ejm:12863",
+   "source": "ejm",
+   "institution": "Economics and Finance, University of Guelph",
+   "title": "Assistant Professor, Applied microeconomics",
+   "location": "Guelph, CA",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-01",
+   "posted": "2026-10-17",
+   "url": "https://econjobmarket.org/positions/12863",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-17"
+  },
+  {
+   "id": "ejm:12864",
+   "source": "ejm",
+   "institution": "Economics and Finance, University of Guelph",
+   "title": "Assistant Professor, International Finance/Macro/Macroeconomics; Monetary",
+   "location": "Guelph, CA",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-01",
+   "posted": "2026-10-17",
+   "url": "https://econjobmarket.org/positions/12864",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-17"
+  },
+  {
+   "id": "ejm:12867",
+   "source": "ejm",
+   "institution": "Economics, University of Haifa",
+   "title": "Associate Professor/Full Professor/Lecturer/Senior Lecturer, Economics",
+   "location": "Haifa, IL",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-01",
+   "posted": "2026-10-21",
+   "url": "https://econjobmarket.org/positions/12867",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-21"
+  },
+  {
+   "id": "ejm:12647",
+   "source": "ejm",
+   "institution": "Amsterdam Business School, University of Amsterdam",
+   "title": "Assistant Professor/Associate Professor, Finance",
+   "location": "Amsterdam, NL",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-17",
+   "posted": "2026-09-13",
+   "url": "https://econjobmarket.org/positions/12647",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-14"
+  },
+  {
+   "id": "ejm:12650",
+   "source": "ejm",
+   "institution": "Economics, McGill University",
+   "title": "Assistant Professor, Microeconomic theory",
+   "location": "Montreal, CA",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-15",
+   "posted": "2026-09-15",
+   "url": "https://econjobmarket.org/positions/12650",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-16"
+  },
+  {
+   "id": "ejm:12906",
+   "source": "ejm",
+   "institution": "Korea Institute for International Economic Policy (KIEP)",
+   "title": "Associate Research Fellow",
+   "location": "Sejong, KR",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-01",
+   "posted": "2026-10-27",
+   "url": "https://econjobmarket.org/positions/12906",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-27"
+  },
+  {
+   "id": "ejm:12912",
+   "source": "ejm",
+   "institution": "PGIM",
+   "title": "Associate, Portfolio Analytics | PGIM Strategic Capital Group (Hybrid/Newark,NJ)",
+   "location": "Newark, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-10-23",
+   "url": "https://econjobmarket.org/positions/12912",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-23"
+  },
+  {
+   "id": "ejm:12914",
+   "source": "ejm",
+   "institution": "Center for Data Science, New York University",
+   "title": "Postdoctoral Scholar, Economics",
+   "location": "New York, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-10-23",
+   "url": "https://econjobmarket.org/positions/12914",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-23"
+  },
+  {
+   "id": "ejm:12922",
+   "source": "ejm",
+   "institution": "Business School, Pontificia Universidad Católica de Chile",
+   "title": "Assistant Professor/Associate Professor/Full Professor, Economics",
+   "location": "Santiago, CL",
+   "continent": "Latin America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-11-29",
+   "posted": "2026-10-24",
+   "url": "https://econjobmarket.org/positions/12922",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-24"
+  },
+  {
+   "id": "ejm:12668",
+   "source": "ejm",
+   "institution": "Department of Economics, Ben-Gurion University of the Negev",
+   "title": "Assistant Professor/Associate Professor/Full Professor, Economics",
+   "location": "Be'Er Sheva, IL",
+   "continent": "Asia",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-09-22",
+   "url": "https://econjobmarket.org/positions/12668",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-22"
+  },
+  {
+   "id": "ejm:12669",
+   "source": "ejm",
+   "institution": "Department of Economics, University of Michigan",
+   "title": "Assistant Professor, Economics",
+   "location": "Ann Arbor, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-09-28",
+   "url": "https://econjobmarket.org/positions/12669",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-28"
+  },
+  {
+   "id": "ejm:12679",
+   "source": "ejm",
+   "institution": "Keystone Strategy",
+   "title": "Consultant, Applied microeconomics/Behavioral Economics/Business Economics/Computational Economics/Decision Sciences/Econometrics/Experimental Economics/Industrial Organization/Marketing/Micr",
+   "location": "London, GB",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-09-18",
+   "url": "https://econjobmarket.org/positions/12679",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-09-19"
+  },
+  {
+   "id": "ejm:12935",
+   "source": "ejm",
+   "institution": "Economics and Finance, University of Guelph",
+   "title": "Assistant Professor, Economics",
+   "location": "Guelph, CA",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-01",
+   "posted": "2026-10-27",
+   "url": "https://econjobmarket.org/positions/12935",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-27"
+  },
+  {
+   "id": "ejm:12701",
+   "source": "ejm",
+   "institution": "Economics, Columbia University",
+   "title": "Associate Professor/Full Professor, Finance/Labor; Demographic Economics/Macroeconomics; Monetary",
+   "location": "New York, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-09-28",
+   "url": "https://econjobmarket.org/positions/12701",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-09-28"
   }
  ]
 }
