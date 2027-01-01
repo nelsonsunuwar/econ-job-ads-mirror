@@ -1,17 +1,17 @@
 {
- "generated_at": "2027-01-01T03:13:24Z",
+ "generated_at": "2027-01-01T13:10:23Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 202,
    "site_listing": 195,
-   "site_extra": 2,
+   "site_extra": 6,
    "not_live": 3,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 890
+   "count": 880
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -280,30 +280,6 @@
    "link_status": "ok",
    "predoc": false,
    "senior": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "ejm:12578",
-   "source": "ejm",
-   "institution": "Princeton University",
-   "title": "Associate Professor/Professor",
-   "location": "Princeton, US",
-   "continent": "North America",
-   "fields": [
-    "Industrial Organization",
-    "International Finance/Macro"
-   ],
-   "position_types": [
-    "Associate Professor",
-    "Full Professor"
-   ],
-   "section": null,
-   "deadline": "2027-01-01",
-   "posted": "2026-08-16",
-   "url": "https://econjobmarket.org/positions/12578",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": true,
    "first_seen": "2026-08-30"
   },
   {
@@ -1782,28 +1758,6 @@
    "first_seen": "2026-10-17"
   },
   {
-   "id": "ejm:12865",
-   "source": "ejm",
-   "institution": "University of Saskatchewan",
-   "title": "Hadley Van Vliet Professorship in Agricultural Economics",
-   "location": "Saskatoon, CA",
-   "continent": "North America",
-   "fields": [
-    "Environmental; Energy; Ag. Econ"
-   ],
-   "position_types": [
-    "Visiting Professor"
-   ],
-   "section": null,
-   "deadline": "2027-01-01",
-   "posted": "2026-10-21",
-   "url": "https://econjobmarket.org/positions/12865",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-22"
-  },
-  {
    "id": "ejm:12866",
    "source": "ejm",
    "institution": "Hong Kong University of Science and Technology (Guangzhou)",
@@ -2152,28 +2106,6 @@
    "deadline": "2027-02-28",
    "posted": "2026-11-02",
    "url": "https://econjobmarket.org/positions/12944",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "ejm:12948",
-   "source": "ejm",
-   "institution": "Bocconi University",
-   "title": "1 Post-Doc Researcher - Department of Economics - Università Bocconi",
-   "location": "Milano, IT",
-   "continent": "Europe",
-   "fields": [
-    "Political Economy"
-   ],
-   "position_types": [
-    "Postdoctoral Scholar"
-   ],
-   "section": null,
-   "deadline": "2027-01-01",
-   "posted": "2026-10-29",
-   "url": "https://econjobmarket.org/positions/12948",
    "link_status": "ok",
    "predoc": false,
    "senior": false,
@@ -3689,28 +3621,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "ejm:13094",
-   "source": "ejm",
-   "institution": "Universidad Torcuato Di Tella",
-   "title": "Assistant/Associate/Full Professor in Economics",
-   "location": "CABA, AR",
-   "continent": "Latin America",
-   "fields": [
-    "Any field"
-   ],
-   "position_types": [
-    "Other academic"
-   ],
-   "section": null,
-   "deadline": "2026-12-31",
-   "posted": "2026-12-02",
-   "url": "https://econjobmarket.org/positions/13094",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "ejm:13095",
    "source": "ejm",
    "institution": "University of Konstanz",
@@ -4995,26 +4905,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "joe:111478555",
-   "source": "joe",
-   "institution": "American Univeristy in Bulgaria",
-   "title": "Tenure-track Position in Economics",
-   "location": "Blagoevgrad, Bulgaria",
-   "continent": "Europe",
-   "fields": [
-    "00 00 - Default: Any Field"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2027-01-31",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478555",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-11-17"
-  },
-  {
    "id": "joe:111477892",
    "source": "joe",
    "institution": "Analysis Group",
@@ -5399,29 +5289,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-11-19"
-  },
-  {
-   "id": "joe:111478115",
-   "source": "joe",
-   "institution": "Bank for International Settlements (BIS)",
-   "title": "Economist / Senior Economist / Principal Economist",
-   "location": "Basel, Switzerland",
-   "continent": "Europe",
-   "fields": [
-    "E0 General",
-    "F3 International Finance",
-    "G1 General Financial Markets",
-    "G2 Financial Institutions and Services"
-   ],
-   "position_types": [],
-   "section": "Full-Time Nonacademic",
-   "deadline": "2026-11-08",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478115",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-10-12"
   },
   {
    "id": "joe:111478126",
@@ -8869,35 +8736,6 @@
    "first_seen": "2026-08-30"
   },
   {
-   "id": "joe:111477904",
-   "source": "joe",
-   "institution": "Federal Reserve Bank of Cleveland",
-   "title": "Economist/Senior Economist/Economic Policy Advisor",
-   "location": "Cleveland, United States",
-   "continent": "North America",
-   "fields": [
-    "00 00 - Default: Any Field",
-    "C Mathematical and Quantitative Methods",
-    "C5 Econometric Modeling",
-    "E Macroeconomics and Monetary Economics",
-    "E3 Prices, Business Fluctuations, and Cycles",
-    "H Public Economics",
-    "I Health, Education, and Welfare",
-    "J Labor and Demographic Economics",
-    "L Industrial Organization",
-    "R1 General Regional Economics"
-   ],
-   "position_types": [],
-   "section": "Full-Time Nonacademic",
-   "deadline": "2026-12-06",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477904",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-09-17"
-  },
-  {
    "id": "joe:111477937",
    "source": "joe",
    "institution": "Federal Reserve Bank of Cleveland",
@@ -9167,29 +9005,6 @@
    "first_seen": "2026-09-11"
   },
   {
-   "id": "joe:111477695",
-   "source": "joe",
-   "institution": "Freestone Grove Partners",
-   "title": "Data Scientist, Financials",
-   "location": "San Francisco, United States; New York City, United States",
-   "continent": "North America",
-   "fields": [
-    "C Mathematical and Quantitative Methods",
-    "E Macroeconomics and Monetary Economics",
-    "G Financial Economics",
-    "M Business Administration and Business Economics; Marketing; Accounting; Personnel Economics"
-   ],
-   "position_types": [],
-   "section": "Full-Time Nonacademic",
-   "deadline": "2026-12-25",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477695",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "joe:111478334",
    "source": "joe",
    "institution": "Fudan University",
@@ -9208,26 +9023,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-10-26"
-  },
-  {
-   "id": "joe:111477852",
-   "source": "joe",
-   "institution": "Fudan University",
-   "title": "Assistant Professor/Associate Professor/Full Professor",
-   "location": "Shanghai, China",
-   "continent": "Asia",
-   "fields": [
-    "00 00 - Default: Any Field"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-11-01",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477852",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-09-17"
   },
   {
    "id": "joe:111478119",
@@ -10996,34 +10791,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "joe:111477945",
-   "source": "joe",
-   "institution": "Keystone",
-   "title": "Full Time Economist 2027",
-   "location": "Boston, United States; New York, United States; San Francisco, United States; Seattle, United States; Washington, United States; London, United Kingdom",
-   "continent": "Europe / North America",
-   "fields": [
-    "C1 Econometric and Statistical Methods and Methodology:  General",
-    "C5 Econometric Modeling",
-    "C7 Game Theory and Bargaining Theory",
-    "D4 Market Structure, Pricing, and Design",
-    "D9 Micro-Based Behavioral Economics",
-    "G4 Behavioral Finance",
-    "L0 General",
-    "L1 Market Structure, Firm Strategy, and Market Performance",
-    "L2 Firm Objectives, Organization, and Behavior"
-   ],
-   "position_types": [],
-   "section": "Full-Time Nonacademic",
-   "deadline": "2026-12-31",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477945",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-09-18"
-  },
-  {
    "id": "joe:111478465",
    "source": "joe",
    "institution": "Khatam University",
@@ -11150,26 +10917,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-11-17"
-  },
-  {
-   "id": "joe:111478385",
-   "source": "joe",
-   "institution": "Korea Institute for International Economic Policy (KIEP)",
-   "title": "Associate Research Fellow",
-   "location": "Sejong, Korea, Republic Of",
-   "continent": "Asia",
-   "fields": [
-    "00 00 - Default: Any Field"
-   ],
-   "position_types": [],
-   "section": "Full-Time Nonacademic",
-   "deadline": "2026-12-01",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478385",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-10-30"
   },
   {
    "id": "joe:111478109",
@@ -18573,27 +18320,6 @@
    "first_seen": "2026-11-19"
   },
   {
-   "id": "joe:111477699",
-   "source": "joe",
-   "institution": "U.S. Equal Employment Opportunity Commission",
-   "title": "Economist",
-   "location": "United States",
-   "continent": "North America",
-   "fields": [
-    "D Microeconomics",
-    "J Labor and Demographic Economics"
-   ],
-   "position_types": [],
-   "section": "Full-Time Nonacademic",
-   "deadline": "2026-10-07",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477699",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-08-30"
-  },
-  {
    "id": "joe:111478429",
    "source": "joe",
    "institution": "U.S. Food and Drug Administration",
@@ -19208,26 +18934,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-12-08"
-  },
-  {
-   "id": "joe:111478299",
-   "source": "joe",
-   "institution": "University College London",
-   "title": "Assistant/Associate/Full Professor",
-   "location": "London, United Kingdom",
-   "continent": "Europe",
-   "fields": [
-    "G Financial Economics"
-   ],
-   "position_types": [],
-   "section": "International: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-11-13",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478299",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-10-22"
   },
   {
    "id": "joe:111478174",
@@ -20975,26 +20681,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-11-18"
-  },
-  {
-   "id": "joe:111477906",
-   "source": "joe",
-   "institution": "University of Michigan",
-   "title": "Assistant Professor of Economics - Any Field",
-   "location": "Ann Arbor, United States",
-   "continent": "North America",
-   "fields": [
-    "00 00 - Default: Any Field"
-   ],
-   "position_types": [],
-   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477906",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-09-29"
   },
   {
    "id": "joe:111478285",
@@ -23991,6 +23677,78 @@
    "predoc": false,
    "senior": false,
    "first_seen": "2027-01-01"
+  },
+  {
+   "id": "ejm:12578",
+   "source": "ejm",
+   "institution": "Economics, Princeton University",
+   "title": "Associate Professor/Full Professor, Industrial Organization/International Finance/Macro",
+   "location": "Princeton, US",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-01",
+   "posted": "2026-08-16",
+   "url": "https://econjobmarket.org/positions/12578",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": true,
+   "first_seen": "2026-08-30"
+  },
+  {
+   "id": "ejm:13094",
+   "source": "ejm",
+   "institution": "Economics Department, Universidad Torcuato Di Tella",
+   "title": "Assistant/Associate/Full Professors in Economics",
+   "location": "Caba, AR",
+   "continent": "Latin America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2026-12-31",
+   "posted": "2026-12-02",
+   "url": "https://econjobmarket.org/positions/13094",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ejm:12865",
+   "source": "ejm",
+   "institution": "Department of Agricultural and Resource Economics, University of Saskatchewan",
+   "title": "Visiting Professor, Environmental; Energy; Ag. Econ",
+   "location": "Saskatoon, CA",
+   "continent": "North America",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-01",
+   "posted": "2026-10-21",
+   "url": "https://econjobmarket.org/positions/12865",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-22"
+  },
+  {
+   "id": "ejm:12948",
+   "source": "ejm",
+   "institution": "Economics, Bocconi University",
+   "title": "Postdoctoral Scholar, Political Economy",
+   "location": "Milano, IT",
+   "continent": "Europe",
+   "fields": [],
+   "position_types": [],
+   "section": null,
+   "deadline": "2027-01-01",
+   "posted": "2026-10-29",
+   "url": "https://econjobmarket.org/positions/12948",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2026-10-30"
   }
  ]
 }
