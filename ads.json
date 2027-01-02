@@ -1,17 +1,17 @@
 {
- "generated_at": "2027-01-02T02:55:03Z",
+ "generated_at": "2027-01-02T11:44:38Z",
  "sources": {
   "ejm": {
    "status": "ok",
    "count": 198,
    "site_listing": 191,
-   "site_extra": 2,
+   "site_extra": 0,
    "not_live": 3,
    "dead": 0
   },
   "joe": {
    "status": "ok",
-   "count": 880
+   "count": 878
   },
   "econjobs": {
    "status": "error: HTTPError: HTTP Error 429: Too Many Requests",
@@ -4714,6 +4714,50 @@
    "predoc": false,
    "senior": true,
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": "ejm:13152",
+   "source": "ejm",
+   "institution": "Economic Research Institute for ASEAN and East Asia",
+   "title": "(Senior) Economist – Environment",
+   "location": "Jakarta Pusat, ID",
+   "continent": "Asia",
+   "fields": [
+    "Environmental; Energy; Ag. Econ"
+   ],
+   "position_types": [
+    "Other nonacademic"
+   ],
+   "section": null,
+   "deadline": "2027-02-01",
+   "posted": "2027-01-01",
+   "url": "https://econjobmarket.org/positions/13152",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "ejm:13153",
+   "source": "ejm",
+   "institution": "Economic Research Institute for ASEAN and East Asia",
+   "title": "(Senior) Economist – Macroeconomic Policy",
+   "location": "Jakarta Pusat, ID",
+   "continent": "Asia",
+   "fields": [
+    "Macroeconomics; Monetary"
+   ],
+   "position_types": [
+    "Other nonacademic"
+   ],
+   "section": null,
+   "deadline": "2027-02-01",
+   "posted": "2027-01-01",
+   "url": "https://econjobmarket.org/positions/13153",
+   "link_status": "ok",
+   "predoc": false,
+   "senior": false,
+   "first_seen": "2027-01-01"
   },
   {
    "id": "joe:111477855",
@@ -14419,47 +14463,6 @@
    "first_seen": "2026-10-02"
   },
   {
-   "id": "joe:111477687",
-   "source": "joe",
-   "institution": "Princeton University",
-   "title": "Assistant Professor",
-   "location": "Princeton, United States",
-   "continent": "North America",
-   "fields": [
-    "00 00 - Default: Any Field"
-   ],
-   "position_types": [],
-   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-11-15",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477687",
-   "predoc": false,
-   "senior": false,
-   "link_status": "ok",
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "joe:111477688",
-   "source": "joe",
-   "institution": "Princeton University",
-   "title": "Associate Professor or Professor",
-   "location": "Princeton, United States",
-   "continent": "North America",
-   "fields": [
-    "F0 General",
-    "L0 General"
-   ],
-   "position_types": [],
-   "section": "US: Full-Time Academic (Permanent, Tenure Track or Tenured)",
-   "deadline": "2026-12-31",
-   "posted": null,
-   "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477688",
-   "predoc": false,
-   "senior": true,
-   "link_status": "ok",
-   "first_seen": "2026-08-30"
-  },
-  {
    "id": "joe:111477770",
    "source": "joe",
    "institution": "Princeton University",
@@ -23641,42 +23644,6 @@
    "senior": false,
    "link_status": "ok",
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "ejm:13152",
-   "source": "ejm",
-   "institution": "Economic Research Institute for ASEAN and East Asia",
-   "title": "(Senior) Environmental Economist",
-   "location": "Jakarta Pusat, ID",
-   "continent": "Asia",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-02-01",
-   "posted": "2027-01-01",
-   "url": "https://econjobmarket.org/positions/13152",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2027-01-01"
-  },
-  {
-   "id": "ejm:13153",
-   "source": "ejm",
-   "institution": "Economic Research Institute for ASEAN and East Asia",
-   "title": "(Senior) Economist",
-   "location": "Jakarta Pusat, ID",
-   "continent": "Asia",
-   "fields": [],
-   "position_types": [],
-   "section": null,
-   "deadline": "2027-02-01",
-   "posted": "2027-01-01",
-   "url": "https://econjobmarket.org/positions/13153",
-   "link_status": "ok",
-   "predoc": false,
-   "senior": false,
-   "first_seen": "2027-01-01"
   }
  ]
 }
